@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "vbc-docs",
+      "type": "skill-md",
+      "description": "Teaches an agent how to navigate VBC campus documentation. Covers getting started, campus services, data services, research computing (CBE.next workflows, Slurm, software, and storage), business administration (SAP, SAGE DPW, MidPoint IAM), hosting and publishing, and support.",
+      "url": "https://vbc-it.github.io/docs.vbc.ac.at/.well-known/agent-skills/vbc-docs/SKILL.md",
+      "digest": "sha256:306d19ffb205abfef22ff348975c5c21ab7ced4017514b6df0fdb2e1c9bb65ca"
+    }
+  ]
+}

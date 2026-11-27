@@ -1,0 +1,6 @@
+# Security contact for the VBC documentation site (RFC 9116).
+# Renew Expires before it passes; keep it less than a year ahead.
+Contact: mailto:security@vbc.ac.at
+Expires: 2027-11-25T00:00:00.000Z
+Preferred-Languages: en, de
+Canonical: https://vbc-it.github.io/docs.vbc.ac.at/.well-known/security.txt

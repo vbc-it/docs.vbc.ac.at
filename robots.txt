@@ -1,0 +1,13 @@
+# All crawlers, including AI training and retrieval bots, are welcome.
+User-agent: *
+Allow: /
+
+# Content Signals declare how AI systems may use this content.
+# This is an emerging proposal (not yet a ratified standard) from the IETF AI
+# Preferences WG and IAB Tech Lab. Validators such as isitagentready.com
+# already check for it. Three signals are defined: search (indexing), ai-input
+# (live retrieval / RAG), and ai-train (inclusion in training corpora).
+# References:
+#   https://contentsignals.org/
+#   https://specification.website/spec/agent-readiness/content-signals/
+Content-Signal: search=yes, ai-input=yes, ai-train=yes

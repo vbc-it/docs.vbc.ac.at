@@ -1,0 +1,394 @@
+:root {
+  --md-primary-fg-color: #2f85bd;
+  --md-primary-fg-color--light: #5aa9d6;
+  --md-primary-fg-color--dark: #1f5f89;
+  --md-accent-fg-color: #82bc3f;
+  --md-accent-fg-color--transparent: #82bc3f1a;
+  /* Text-safe shades of the brand blue and green: >= 4.5:1 against white (WCAG AA) */
+  --vbc-link-color: #2871a0; /* 5.30:1 */
+  --vbc-link-hover-color: #527728; /* 5.21:1, also as background behind white text */
+  --md-status--deprecated: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 6H2V2h18zm-3.5 6H15v5l3.61 2.16.75-1.22-2.86-1.69zm6.5 4c0 3.87-3.13 7-7 7-2.38 0-4.47-1.19-5.74-3H3V7h16v2.68c2.36 1.13 4 3.53 4 6.32M8 12h2.26c.57-.81 1.3-1.5 2.15-2H8.5c-.28 0-.5.22-.5.5zm13 4c0-2.76-2.24-5-5-5s-5 2.24-5 5 2.24 5 5 5 5-2.24 5-5"/></svg>');
+  --md-status--legacy: url('data:image/svg+xml;charset=utf-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 21H4V10h2v9h12v-9h2zM3 3h18v6H3zm2 2v2h14V5zm4.5 6h5c.28 0 .5.22.5.5V13H9v-1.5c0-.28.22-.5.5-.5"/></svg>');
+}
+
+[data-md-color-scheme="default"] {
+  --md-typeset-a-color: var(--vbc-link-color);
+  --md-default-fg-color--light: #4f565c;
+}
+
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+  height: 2rem;
+}
+
+.md-header__button.md-logo {
+  padding-block: 0.2rem;
+}
+
+/* Header: darker shades of the brand gradient, so white text meets AA
+   (5.1-5.4:1 across the gradient; the light brand gradient gave 2.3-2.5:1). */
+.md-header {
+  background: linear-gradient(100deg, #4f7a12 0%, #4c7740 38%, #3f7377 70%, #2f6f9c 100%);
+}
+
+/* Section tabs: white bar with brand-blue links (5.3:1) below the header */
+.md-tabs {
+  background-color: #ffffff;
+  border-bottom: 1px solid rgb(0 0 0 / 12%);
+}
+
+.md-header {
+  box-shadow: none;
+}
+
+.md-header__title-link {
+  text-decoration: none;
+}
+
+.md-header__title-link:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+.md-header,
+.md-header a,
+.md-header button,
+.md-header .md-icon,
+.md-header .md-ellipsis,
+.md-header__title,
+.md-header__topic,
+.md-header__button,
+.md-search__input,
+.md-search__input::placeholder {
+  color: #ffffff;
+}
+
+.md-header .md-icon svg,
+.md-header__button svg,
+.md-search__icon svg {
+  fill: currentcolor;
+}
+
+/* Lucide icons (menu, mobile search) are outlines: a fill turns the search
+   lens into a solid disc */
+.md-header svg.lucide {
+  fill: none;
+  stroke: currentcolor;
+}
+
+.md-tabs__link {
+  color: var(--vbc-link-color);
+  opacity: 1;
+}
+
+.md-tabs__link:hover,
+.md-tabs__link:focus-visible {
+  color: var(--vbc-link-hover-color);
+}
+
+/* Active tab: bold dark-green text (6.5:1) on a light green pill. Bold is the
+   non-colour cue; the pill only adds emphasis. */
+.md-tabs__item--active .md-tabs__link {
+  margin: 0.6rem -0.6rem 0;
+  padding: 0.2rem 0.6rem;
+  border-radius: 1rem;
+  background-color: #e4eddc;
+  color: #3d5a1d;
+  font-weight: bolder;
+}
+
+/* Keyboard focus: the theme's accent green outline is 2.3:1 on white; the
+   brand green is 5.2:1. On the dark header, a white outline is >= 5:1. */
+.md-tabs__link:focus-visible {
+  outline: 2px solid var(--vbc-link-hover-color);
+  outline-offset: 4px;
+}
+
+.md-search__button:focus-visible,
+.md-header__button:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+/* The theme also draws a 1px line under the active tab item */
+.md-tabs__item--active {
+  border-bottom-color: transparent;
+}
+
+/* The theme's ".md-nav__item .md-nav__link--active" (#2f85bd, 4:1) would win otherwise */
+.md-nav__link--active,
+.md-nav__item .md-nav__link--active,
+.md-nav__link:hover,
+.md-typeset a {
+  color: var(--vbc-link-color);
+}
+
+.md-typeset a:hover {
+  color: var(--vbc-link-hover-color);
+}
+
+/* Inline code inside links sits on the grey code background (#2871a0: 4.86:1) */
+.md-typeset a code {
+  color: inherit;
+}
+
+.md-typeset a[href*="biocenterat.sharepoint.com"]::after {
+  background-color: #eef6ff;
+  border: 1px solid #2f85bd;
+  border-radius: 0.2rem;
+  color: #1f5f89;
+  content: "intranet";
+  display: inline-block;
+  font-size: 0.65em;
+  font-weight: 700;
+  line-height: 1;
+  margin-left: 0.35em;
+  padding: 0.12em 0.35em;
+  text-transform: uppercase;
+  vertical-align: 0.12em;
+}
+
+/* Search button in the header: darker than the header, so the white label
+   and icon keep >= 7:1. The theme draws the icon in 87% black and the ⌘K
+   hint as white on 70% white (1.3:1); both are recoloured here. */
+.md-search__button {
+  background-color: rgb(0 0 0 / 20%);
+}
+
+.md-search__button:hover,
+.md-search__button:focus-visible {
+  background-color: rgb(0 0 0 / 30%);
+}
+
+.md-search__button::before {
+  background-color: currentcolor;
+}
+
+.md-search__button::after {
+  background-color: #ffffff;
+  color: #2b4a1f;
+}
+
+.md-button,
+.md-typeset .md-button {
+  border-color: var(--vbc-link-color);
+  color: var(--vbc-link-color);
+}
+
+.md-button:hover,
+.md-typeset .md-button:hover,
+.md-typeset .md-button--primary {
+  background-color: var(--vbc-link-hover-color);
+  border-color: var(--vbc-link-hover-color);
+  color: #ffffff;
+}
+
+/* Content screenshots: keep inline previews compact; glightbox opens the full-size image */
+.md-typeset figure img {
+  max-height: 28rem;
+  width: auto;
+  border: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset figure .glightbox {
+  cursor: zoom-in;
+}
+
+.md-typeset figure .glightbox:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 2px;
+}
+
+/* Version selector (mike previews): the dropdown has a light background, so
+   undo the white header link colour inside it. */
+.md-header .md-version__link {
+  color: var(--md-default-fg-color);
+}
+
+.md-header .md-version__link:hover,
+.md-header .md-version__link:focus {
+  color: var(--md-primary-fg-color--dark);
+}
+
+/* Icon for "status: legacy"; the theme only ships rules for new and deprecated */
+.md-status--legacy::after {
+  -webkit-mask-image: var(--md-status--legacy);
+  mask-image: var(--md-status--legacy);
+}
+
+/* App store QR codes: fixed size, and a white quiet zone so they scan in dark mode */
+.md-typeset img.qr-code {
+  display: block;
+  width: 10rem;
+  height: auto;
+  padding: 0.4rem;
+  background-color: #fff;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.4rem;
+}
+
+/* Links that leave the docs: icon added by link-indicators.js, with hidden
+   text for screen readers. Icons: Material Design "open-in-new" for links
+   that open a new tab, "arrow-top-right" for other external links. */
+.md-typeset .link-indicator {
+  display: inline-block;
+  width: 0.8em;
+  height: 0.8em;
+  margin-left: 0.25em;
+  vertical-align: -0.05em;
+  background-color: currentcolor;
+}
+
+.md-typeset .link-indicator--new-tab {
+  -webkit-mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3m-2 16H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2z"/></svg>') center / contain no-repeat;
+  mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3m-2 16H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2z"/></svg>') center / contain no-repeat;
+}
+
+.md-typeset .link-indicator--external {
+  -webkit-mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 17.59 15.59 7H9V5h10v10h-2V8.41L6.41 19z"/></svg>') center / contain no-repeat;
+  mask: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M5 17.59 15.59 7H9V5h10v10h-2V8.41L6.41 19z"/></svg>') center / contain no-repeat;
+}
+
+.md-typeset .link-indicator__text {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Sidebar groups: headings larger and darker than their entries, a visible
+   divider, and more space between groups than within them. No uppercase: it
+   would misspell names such as CBE.next. Desktop sidebar only; the mobile
+   drawer keeps the theme layout. Heading colour (87% black): 16:1. */
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary .md-nav__item--section + .md-nav__item--section,
+  .md-nav--primary .md-nav__item:not(.md-nav__item--section) + .md-nav__item--section {
+    margin-top: 1em;
+    padding-top: 1em;
+    border-top: 1px solid rgb(0 0 0 / 18%);
+  }
+
+  .md-nav--primary .md-nav__item--section > .md-nav__link {
+    margin-bottom: 0.2em;
+    color: var(--md-default-fg-color);
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+}
+
+/* Current page in the sidebar: the theme uses the accent green (#82bc3f,
+   2.3:1). A darker brand green keeps the look and meets AA: 5.4:1 on the
+   highlight background. */
+.md-nav--primary .md-nav__item .md-nav__link--active {
+  color: #467018;
+}
+
+/* Inline code in tables (paths, commands, node names): wrap only at spaces,
+   never inside a word such as /users/$US-ER. A table that gets too wide
+   scrolls inside its own container, which WCAG 1.4.10 allows for data tables. */
+.md-typeset table:not([class]) code {
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+/* Menu and search buttons that mobile-keyboard.js puts in place of the theme's
+   <label> toggles: look like the labels, and repeat the theme's breakpoints
+   (it hides the labels with [for=__drawer] and [for=__search]). */
+button.md-header__button {
+  border: 0;
+  background: none;
+  font: inherit;
+  line-height: inherit;
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-header__button[data-toggle="__drawer"] {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 60em) {
+  .md-header__button[data-toggle="__search"] {
+    display: none;
+  }
+}
+
+/* Focus ring on wide tables that scrolls with the arrow keys
+   (scrollable-tables.js makes them focusable) */
+.md-typeset__scrollwrap:focus-visible {
+  outline: 2px solid var(--vbc-link-hover-color);
+  outline-offset: 2px;
+}
+
+/* Homepage: section cards */
+.md-typeset .home-sections.grid.cards > ul > li {
+  border-radius: 0.4rem;
+}
+.md-typeset .home-sections .lg {
+  color: #2871a0;
+  vertical-align: middle;
+  margin-right: 0.3em;
+}
+.md-typeset .home-sections .lg svg.lucide {
+  fill: none;
+  stroke: currentcolor;
+}
+/* Whole card is the link target; the visible link text stays the accessible name */
+.md-typeset .home-sections.grid.cards > ul > li {
+  position: relative;
+}
+.md-typeset .home-sections.grid.cards > ul > li a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.md-typeset .home-sections.grid.cards > ul > li:hover,
+.md-typeset .home-sections.grid.cards > ul > li:focus-within {
+  border-color: #2871a0;
+}
+@media screen and (min-width: 76.25em) {
+  .md-typeset .home-sections.grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+/* Homepage: common tasks in columns */
+.md-typeset .home-tasks > ul {
+  columns: 3 14rem;
+  column-gap: 2rem;
+}
+.md-typeset .home-tasks > ul > li {
+  break-inside: avoid;
+}
+
+/* Step-by-step screenshot grids, for example the MFA registration flow */
+.md-typeset .grid.screenshot-steps {
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+}
+.md-typeset .grid.screenshot-steps figure {
+  margin: 0;
+}
+.md-typeset figure.phone-screenshot img {
+  max-width: 16rem;
+}
+
+/* Tighten the theme's 1.25em gap under page titles; the next paragraph's margin sets the floor */
+.md-typeset h1 {
+  margin-bottom: 0.5em;
+}
+
+/* Table rows marked with **...**{ .path-change }: tinted row and a left bar.
+   The icon and bold label carry the meaning; the colour only adds emphasis. */
+.md-typeset tr:has(.path-change) > td {
+  background-color: #fff4e5;
+}
+.md-typeset tr:has(.path-change) > td:first-child {
+  box-shadow: inset 4px 0 0 #b45309;
+}
+.md-typeset .path-change {
+  color: #8a3c00;
+}
+.md-typeset tr:has(.path-change) .twemoji {
+  color: #b45309;
+}
