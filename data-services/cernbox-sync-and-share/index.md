@@ -1,8 +1,8 @@
 ---
 title: CERNBox sync and share
 description: Use CERNBox file sync and sharing for high-energy physics data.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/cernbox-sync-and-share/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/cernbox-sync-and-share/index.md
+canonical_url: https://docs.vbc.ac.at/data-services/cernbox-sync-and-share/
+markdown_url: https://docs.vbc.ac.at/data-services/cernbox-sync-and-share/index.md
 last_updated: '2026-07-10'
 section: Data services
 audience:
@@ -54,4 +54,4 @@ Select only the directories that you need on your client machine. You can choose
 
 ## Related pages
 
-- [Choose storage and transfer data on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md>)
+- [Choose storage and transfer data on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md>)

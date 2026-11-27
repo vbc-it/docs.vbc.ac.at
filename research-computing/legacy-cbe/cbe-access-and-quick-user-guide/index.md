@@ -1,8 +1,8 @@
 ---
 title: 'Legacy CBE: access'
 description: Connect to the legacy CBE cluster over SSH until its shutdown.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/legacy-cbe/cbe-access-and-quick-user-guide/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/legacy-cbe/cbe-access-and-quick-user-guide/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/legacy-cbe/cbe-access-and-quick-user-guide/
+markdown_url: https://docs.vbc.ac.at/research-computing/legacy-cbe/cbe-access-and-quick-user-guide/index.md
 last_updated: '2026-10-13'
 section: Research computing
 audience:
@@ -24,12 +24,12 @@ status: legacy
 >
 > This page describes legacy CBE, the previous HPC cluster. It accepts no new users and shuts down on 2026-12-18.
 >
-> - **New users:** start on [CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/index.md>).
-> - **Existing users:** move your data, software, and job scripts with [Migrate from CBE to CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>) before the shutdown date.
+> - **New users:** start on [CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/index.md>).
+> - **Existing users:** move your data, software, and job scripts with [Migrate from CBE to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>) before the shutdown date.
 
 ## Connect to legacy CBE
 
-You reach legacy CBE through SSH with your institute account. The login nodes are reachable from the campus network. From another location, [connect to the network through VPN first](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md>).
+You reach legacy CBE through SSH with your institute account. The login nodes are reachable from the campus network. From another location, [connect to the network through VPN first](<https://docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md>).
 
 ```bash
 ssh cbe.vbc.ac.at
@@ -49,9 +49,9 @@ Preventive maintenance runs on the first Thursday of every month at 10 a.m. unti
 
 ## Slurm basics
 
-Submit jobs with `sbatch`, list them with `squeue -u $USER`, and cancel them with `scancel`. For partitions and QOS on legacy CBE, see the [Slurm reference](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/legacy-cbe/cbe-slurm-user-s-advanced-guide/index.md>). For current Slurm usage, see [Slurm jobs on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>).
+Submit jobs with `sbatch`, list them with `squeue -u $USER`, and cancel them with `scancel`. For partitions and QOS on legacy CBE, see the [Slurm reference](<https://docs.vbc.ac.at/research-computing/legacy-cbe/cbe-slurm-user-s-advanced-guide/index.md>). For current Slurm usage, see [Slurm jobs on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>).
 
 ## Next steps
 
-- [Copy your data](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/legacy-cbe/cbe-storage-user-s-guide/index.md>) to CBE.next.
-- [Migrate from CBE to CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>).
+- [Copy your data](<https://docs.vbc.ac.at/research-computing/legacy-cbe/cbe-storage-user-s-guide/index.md>) to CBE.next.
+- [Migrate from CBE to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>).

@@ -1,8 +1,8 @@
 ---
 title: OneDrive
 description: Use OneDrive for personal file synchronization, sharing, and backup-aware cloud storage.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/onedrive/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/onedrive/index.md
+canonical_url: https://docs.vbc.ac.at/campus-services/onedrive/
+markdown_url: https://docs.vbc.ac.at/campus-services/onedrive/index.md
 last_updated: '2026-06-19'
 section: Campus services
 audience:

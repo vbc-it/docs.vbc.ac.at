@@ -1,8 +1,8 @@
 ---
 title: AI tools
 description: Overview of the AI services IT provides at the VBC (Abacus AI, Claude, and cortecs.ai) and how to get a seat.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/ai-tools/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/ai-tools/index.md
+canonical_url: https://docs.vbc.ac.at/campus-services/ai-tools/
+markdown_url: https://docs.vbc.ac.at/campus-services/ai-tools/index.md
 last_updated: '2026-10-13'
 section: Campus services
 audience:
@@ -28,7 +28,7 @@ IT provides three AI services. Each one needs a seat, which IT assigns to you.
 
 ## Get a seat
 
-Contact the [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>) to get a seat in each product you want to use. Do not sign up on your own: accounts you create yourself are not covered by the VBC contracts.
+Contact the [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>) to get a seat in each product you want to use. Do not sign up on your own: accounts you create yourself are not covered by the VBC contracts.
 
 > [!NOTE]
 >
@@ -83,9 +83,9 @@ Claude Science is a desktop app for scientific work. It combines chat, data anal
 
 To submit jobs on CBE.next, you need a cluster account:
 
-1. Request an account as described in [Research computing](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/index.md>).
-2. Set up access as described in [Access CBE.next with SSH](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>).
-3. Read the [CBE.next quick start](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/quick-start/index.md>) to see how jobs are submitted.
+1. Request an account as described in [Research computing](<https://docs.vbc.ac.at/research-computing/index.md>).
+2. Set up access as described in [Access CBE.next with SSH](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>).
+3. Read the [CBE.next quick start](<https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md>) to see how jobs are submitted.
 
 ## cortecs.ai for API access and programming
 
@@ -104,5 +104,5 @@ OpenAI-compatible does not mean that every OpenAI-specific feature is available.
 
 ## Related
 
-- [Research computing](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/index.md>): CBE.next and how to request a cluster account.
-- [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>): Request a seat or ask a question.
+- [Research computing](<https://docs.vbc.ac.at/research-computing/index.md>): CBE.next and how to request a cluster account.
+- [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>): Request a seat or ask a question.

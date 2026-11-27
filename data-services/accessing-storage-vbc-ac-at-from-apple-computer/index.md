@@ -1,8 +1,8 @@
 ---
 title: Access storage.vbc.ac.at from an Apple computer
 description: Connect to storage.vbc.ac.at from macOS using supported file-sharing settings.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/accessing-storage-vbc-ac-at-from-apple-computer/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/accessing-storage-vbc-ac-at-from-apple-computer/index.md
+canonical_url: https://docs.vbc.ac.at/data-services/accessing-storage-vbc-ac-at-from-apple-computer/
+markdown_url: https://docs.vbc.ac.at/data-services/accessing-storage-vbc-ac-at-from-apple-computer/index.md
 last_updated: '2026-10-14'
 section: Data services
 audience:

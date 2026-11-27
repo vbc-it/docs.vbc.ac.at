@@ -1,8 +1,8 @@
 ---
 title: Remote access with RustDesk
 description: Use the RustDesk web client on campus or through the VBC VPN to connect to campus computers, including the BioOptics computers.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/support/remote-assistance-rustdesk/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/support/remote-assistance-rustdesk/index.md
+canonical_url: https://docs.vbc.ac.at/support/remote-assistance-rustdesk/
+markdown_url: https://docs.vbc.ac.at/support/remote-assistance-rustdesk/index.md
 last_updated: '2026-11-25'
 section: Support
 audience:
@@ -25,7 +25,7 @@ You use RustDesk in your web browser, with the RustDesk web client. You do not n
 >
 > **Only on campus or through the VPN**
 >
-> RustDesk works only on the campus network: on campus, or from elsewhere through the VBC VPN (see [Network access and VPN](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md>)). Without the VPN, you cannot use it from outside the campus.
+> RustDesk works only on the campus network: on campus, or from elsewhere through the VBC VPN (see [Network access and VPN](<https://docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md>)). Without the VPN, you cannot use it from outside the campus.
 
 ## Sign in to the web client
 
@@ -34,7 +34,7 @@ You use RustDesk in your web browser, with the RustDesk web client. You do not n
 
 The web client opens the **Address book** tab. It lists the computers you can connect to, grouped in address books.
 
-If you sign in for the first time, IT can only give you access to further computers after this first sign-in. If an address book you need is missing, contact the [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>).
+If you sign in for the first time, IT can only give you access to further computers after this first sign-in. If an address book you need is missing, contact the [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>).
 
 ## Connect to a computer
 
@@ -56,8 +56,8 @@ Access to the BioOptics computers is preconfigured for VBC users through the **B
 2. In the **Address book** tab, select **BioOptics** in the dropdown list.
 3. Click the computer you want to use.
 
-[![RustDesk web client with the Address book tab open and the BioOptics address book selected in the dropdown list, showing four BioOptics computers as cards with their device IDs hidden](<https://vbc-it.github.io/docs.vbc.ac.at/support/assets/remote-assistance-rustdesk/web-client-biooptics-address-book.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/support/assets/remote-assistance-rustdesk/web-client-biooptics-address-book.png>)
+[![RustDesk web client with the Address book tab open and the BioOptics address book selected in the dropdown list, showing four BioOptics computers as cards with their device IDs hidden](<https://docs.vbc.ac.at/support/assets/remote-assistance-rustdesk/web-client-biooptics-address-book.png>)](<https://docs.vbc.ac.at/support/assets/remote-assistance-rustdesk/web-client-biooptics-address-book.png>)
 
 The BioOptics address book in the RustDesk web client
 
-If **BioOptics** is not in the dropdown list, contact the [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>).
+If **BioOptics** is not in the dropdown list, contact the [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>).

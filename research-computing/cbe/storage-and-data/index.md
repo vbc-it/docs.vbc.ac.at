@@ -1,8 +1,8 @@
 ---
 title: Choose storage on CBE.next
 description: Place CBE.next data on the right filesystem, check quotas, restore files from snapshots, and stage data for jobs.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/
+markdown_url: https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md
 last_updated: '2026-10-22'
 section: Research computing
 audience:
@@ -18,13 +18,13 @@ status: current
 
 # Choose storage on CBE.next
 
-Choose storage by data lifetime, sharing needs, and I/O pattern before you start a workload. This page lists the filesystems on CBE.next and explains quotas, snapshots, and staging. To move data in and out, see [Transfer data to and from CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/transfer-data/index.md>).
+Choose storage by data lifetime, sharing needs, and I/O pattern before you start a workload. This page lists the filesystems on CBE.next and explains quotas, snapshots, and staging. To move data in and out, see [Transfer data to and from CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/transfer-data/index.md>).
 
 > [!NOTE]
 >
 > **Coming from legacy CBE?**
 >
-> Some paths changed. Legacy `/scratch` is now `/clustertmp`, and legacy `/scratch-cbe` is gone. See [Migrate from CBE to CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>) for the full path mapping.
+> Some paths changed. Legacy `/scratch` is now `/clustertmp`, and legacy `/scratch-cbe` is gone. See [Migrate from CBE to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>) for the full path mapping.
 
 ## Storage overview
 
@@ -42,15 +42,15 @@ The following table lists the storage locations on CBE.next:
 | `/programs` | SBGrid structural biology software | Persistent | Not applicable |
 
 - Your home directory is `/users/$USER`, and `$SCRATCHDIR` is `/scratch/users/$USER`. Both exist automatically after your first login, and both variables are also set inside jobs.
-- More reference data is in CVMFS. See [Software sources](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md#software-sources>).
+- More reference data is in CVMFS. See [Software sources](<https://docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md#software-sources>).
 - For where the snapshots are and how to use them, see [Restore files from snapshots](<#restore-files-from-snapshots>).
 - To check how much space you use, see [Check your storage usage](<#check-your-storage-usage>).
 
-For campus storage and lifecycle policies, see [Data services](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/index.md>) and [Storage](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage/index.md>).
+For campus storage and lifecycle policies, see [Data services](<https://docs.vbc.ac.at/data-services/index.md>) and [Storage](<https://docs.vbc.ac.at/data-services/storage/index.md>).
 
 ### Scratch
 
-`/scratch` is an all-flash BeeGFS parallel filesystem with about 1,200 TB capacity. Every node reaches it over the RDMA-capable network. Use it for data that jobs read or write heavily. For measured performance, see [Cluster resources](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md>).
+`/scratch` is an all-flash BeeGFS parallel filesystem with about 1,200 TB capacity. Every node reaches it over the RDMA-capable network. Use it for data that jobs read or write heavily. For measured performance, see [Cluster resources](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md>).
 
 > [!CAUTION]
 >
@@ -58,7 +58,7 @@ For campus storage and lifecycle policies, see [Data services](<https://vbc-it.g
 >
 > Scratch is not an archive. Copy results to `/groups` or another persistent location before they expire, and never keep the only copy of important data on `/scratch`.
 
-By default, each file lives on one storage target (stripe count 1). This setting suits many small and medium files. Very large files that many nodes read or write at the same time, such as MPI-IO output or multi-node checkpoints, can benefit from wider striping. You cannot change striping yourself. Ask the [CBE.next support team](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>) to set a wider stripe pattern on a directory.
+By default, each file lives on one storage target (stripe count 1). This setting suits many small and medium files. Very large files that many nodes read or write at the same time, such as MPI-IO output or multi-node checkpoints, can benefit from wider striping. You cannot change striping yourself. Ask the [CBE.next support team](<https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>) to set a wider stripe pattern on a directory.
 
 ### Per-job temporary storage
 
@@ -141,7 +141,7 @@ ls /users/.snapshot
 cp /users/.snapshot/<snapshot-name>/$USER/<path>/analysis.R ~/<path>/analysis.R
 ```
 
-Snapshot names show when they were taken, for example `hourly.2026-10-13_0905`, `daily.2026-10-13_0010`, or `weekly.2026-10-11_0015`. Replace `<snapshot-name>` with one of the names that `ls` shows. Home directories are also backed up, and backups are kept for 180 days. If a file is older than the oldest snapshot, ask the [HPC Servicedesk](<https://vbc.atlassian.net/servicedesk/customer/portal/5/group/6>) to restore it from backup. Snapshots are read-only, and the oldest snapshot is replaced as new ones are created. Restore deleted data soon after you notice the loss. If you cannot find what you need, contact [CBE.next support](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>).
+Snapshot names show when they were taken, for example `hourly.2026-10-13_0905`, `daily.2026-10-13_0010`, or `weekly.2026-10-11_0015`. Replace `<snapshot-name>` with one of the names that `ls` shows. Home directories are also backed up, and backups are kept for 180 days. If a file is older than the oldest snapshot, ask the [HPC Servicedesk](<https://vbc.atlassian.net/servicedesk/customer/portal/5/group/6>) to restore it from backup. Snapshots are read-only, and the oldest snapshot is replaced as new ones are created. Restore deleted data soon after you notice the loss. If you cannot find what you need, contact [CBE.next support](<https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>).
 
 ## Stage a job safely
 
@@ -153,7 +153,7 @@ Snapshot names show when they were taken, for example `hourly.2026-10-13_0905`, 
 6. Archive completed results when they no longer need active storage.
 7. Remove disposable intermediates.
 
-For many jobs that share one dataset, submit separate stage-in and stage-out jobs and connect them with [Slurm job dependencies](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>).
+For many jobs that share one dataset, submit separate stage-in and stage-out jobs and connect them with [Slurm job dependencies](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>).
 
 ## Copy folders with rclone
 
@@ -175,7 +175,7 @@ If you run the same `rclone copy` command again, it copies only new or changed f
 
 - **Permissions:** `rclone` keeps modification times and permissions. `/clustertmp` reports every file as readable, writable, and executable for everyone, so a copy from there is world-writable. Remove write access for others after the copy, for example with `chmod -R go-w $SCRATCHDIR/run42`. `stage` does this for you.
 - **Symbolic links:** `rclone` skips symbolic links and prints a notice for each one. If the folder contains links that you need, use [`stage`](<#copy-large-folders-with-stage>) instead.
-- **Login nodes:** run only short copies on a login node. For anything that takes more than a few minutes, run the same command in a [batch job](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/transfer-data/index.md#copy-with-rclone>), or use `stage`.
+- **Login nodes:** run only short copies on a login node. For anything that takes more than a few minutes, run the same command in a [batch job](<https://docs.vbc.ac.at/research-computing/cbe/transfer-data/index.md#copy-with-rclone>), or use `stage`.
 
 > [!WARNING]
 >
@@ -263,9 +263,9 @@ Choose the method by source and size.
 | Your laptop or a campus workstation, small or medium data | `rsync` or `scp` through the login nodes |
 | Cloud and remote storage (S3, Azure Blob, SharePoint/OneDrive, WebDAV, SFTP) | `rclone` |
 | Large transfers into or out of the campus, or to other institutes | Globus |
-| Azure Storage archives | [AzCopy](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>) |
+| Azure Storage archives | [AzCopy](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>) |
 
-See [Transfer data to and from CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/transfer-data/index.md>) for the commands, running transfers as batch jobs, and checking a copy before you delete the source.
+See [Transfer data to and from CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/transfer-data/index.md>) for the commands, running transfers as batch jobs, and checking a copy before you delete the source.
 
 ## Reduce avoidable I/O problems
 
@@ -275,4 +275,4 @@ See [Transfer data to and from CBE.next](<https://vbc-it.github.io/docs.vbc.ac.a
 - Write each array task to a distinct output path.
 - Check available capacity before a large run.
 
-If a job reports quota, permission, or I/O errors, collect the path, job ID, timestamp, and exact error message for [CBE.next support](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>).
+If a job reports quota, permission, or I/O errors, collect the path, job ID, timestamp, and exact error message for [CBE.next support](<https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>).

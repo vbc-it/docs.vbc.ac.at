@@ -1,8 +1,8 @@
 ---
 title: Microsoft Office
 description: Install and use Microsoft Office and Microsoft 365 services for campus work.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/microsoft-office/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/microsoft-office/index.md
+canonical_url: https://docs.vbc.ac.at/campus-services/microsoft-office/
+markdown_url: https://docs.vbc.ac.at/campus-services/microsoft-office/index.md
 last_updated: '2026-06-19'
 section: Campus services
 audience:
@@ -31,6 +31,6 @@ After installing Office locally, activate it during first startup with your emai
 - [Microsoft 365 portal](<https://portal.office.com/>)
 - [Office software download page](<https://portal.office.com/OLS/MySoftware.aspx>)
 
-![Microsoft 365 portal page with Install Office button](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/microsoft-office/Legacy-image.png>)
+![Microsoft 365 portal page with Install Office button](<https://docs.vbc.ac.at/campus-services/assets/microsoft-office/Legacy-image.png>)
 
 *Microsoft 365 portal page with the Install Office button highlighted*

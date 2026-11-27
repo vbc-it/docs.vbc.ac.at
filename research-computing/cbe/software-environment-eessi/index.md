@@ -1,8 +1,8 @@
 ---
 title: Use software on CBE.next
 description: Find and load scientific software on CBE.next with environment modules, SBGrid, and CVMFS repositories, and record it reproducibly.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/
+markdown_url: https://docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md
 last_updated: '2026-10-22'
 section: Research computing
 audience:
@@ -22,8 +22,8 @@ Upstream documentation (external): [EESSI](<https://www.eessi.io/docs/>), [Lmod]
 
 - **Environment modules:** compiled scientific software from the European Environment for Scientific Software Installations (EESSI) and the CBE site stack. You load it with the `module` command of Lmod.
 - **Software collections:** SBGrid and repositories in CVMFS, available on all nodes.
-- **[Containers](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/containers/index.md>):** images that you run with Apptainer.
-- **[Python and conda environments](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/python-and-conda/index.md>):** environments with packages that you install yourself.
+- **[Containers](<https://docs.vbc.ac.at/research-computing/cbe/containers/index.md>):** images that you run with Apptainer.
+- **[Python and conda environments](<https://docs.vbc.ac.at/research-computing/cbe/python-and-conda/index.md>):** environments with packages that you install yourself.
 
 On this page, *module* always means an Lmod environment module, not a Python module or a conda package.
 
@@ -35,10 +35,10 @@ Environment modules from EESSI and the CBE site stack are one way to get softwar
 | --- | --- | --- |
 | EESSI and CBE environment modules | `module avail` | Compiled scientific software, loaded with `module load`. |
 | SBGrid | `/programs` | Structural biology software collection. |
-| Galaxy BioContainers | `/cvmfs/singularity.galaxyproject.org` | Apptainer images for more than 100,000 Bioconda tool versions. See [Galaxy BioContainers](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/containers/index.md#galaxy-biocontainers>). |
+| Galaxy BioContainers | `/cvmfs/singularity.galaxyproject.org` | Apptainer images for more than 100,000 Bioconda tool versions. See [Galaxy BioContainers](<https://docs.vbc.ac.at/research-computing/cbe/containers/index.md#galaxy-biocontainers>). |
 | Galaxy reference data | `/cvmfs/data.galaxyproject.org` | Reference genomes and prebuilt indexes for common aligners. |
 | Refgenie reference genomes | `/cvmfs/refgenomes-databio.galaxyproject.org` | Reference genome assets managed with Refgenie. |
-| CERN unpacked images | `/cvmfs/unpacked.cern.ch` | Container images mirrored from Docker Hub, GitHub, Quay, NVIDIA, and other registries. See [Container images from public registries](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/containers/index.md#container-images-from-public-registries>). |
+| CERN unpacked images | `/cvmfs/unpacked.cern.ch` | Container images mirrored from Docker Hub, GitHub, Quay, NVIDIA, and other registries. See [Container images from public registries](<https://docs.vbc.ac.at/research-computing/cbe/containers/index.md#container-images-from-public-registries>). |
 | Grid experiment repositories | `/cvmfs/<repository>` | Software and conditions data of grid experiments, for example `alice.cern.ch`, `atlas.cern.ch`, `belle.cern.ch`, `cms.cern.ch`, `lhcb.cern.ch`, and `sft.cern.ch`. |
 
 CernVM-FS (CVMFS) mounts a repository the first time you access it, so `ls /cvmfs` can show fewer repositories than are available. List the repository path directly, for example `ls /cvmfs/singularity.galaxyproject.org`.
@@ -59,7 +59,7 @@ Use `/programs/sbgrid.cshrc` if your shell is `csh` or `tcsh`.
 
 ### Grid experiment software
 
-The grid experiments publish their software stacks and conditions data in CVMFS repositories under `/cvmfs`. Follow your experiment's documentation for the setup scripts. Grid jobs run in the partition `grid`, which only the grid experiment groups can use; see [Grid, EOS, XRootD, and VOMS](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/transfer-data/index.md#grid-eos-xrootd-and-voms>).
+The grid experiments publish their software stacks and conditions data in CVMFS repositories under `/cvmfs`. Follow your experiment's documentation for the setup scripts. Grid jobs run in the partition `grid`, which only the grid experiment groups can use; see [Grid, EOS, XRootD, and VOMS](<https://docs.vbc.ac.at/research-computing/cbe/transfer-data/index.md#grid-eos-xrootd-and-voms>).
 
 ## Environment modules (Lmod)
 
@@ -161,7 +161,7 @@ Record:
 
 - the exact environment module names and versions;
 - output from the application's version command;
-- environment files or lock files for uv, conda, R, or similar tools (see [Export and re-create an environment](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/python-and-conda/index.md#export-and-re-create-an-environment>));
+- environment files or lock files for uv, conda, R, or similar tools (see [Export and re-create an environment](<https://docs.vbc.ac.at/research-computing/cbe/python-and-conda/index.md#export-and-re-create-an-environment>));
 - the container image reference and digest, when using a container; and
 - the date on which the workflow was validated.
 

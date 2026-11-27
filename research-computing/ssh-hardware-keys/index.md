@@ -1,8 +1,8 @@
 ---
 title: Use hardware keys for SSH
 description: Register a Touch ID or YubiKey secure hardware key as an alternative to certificate-based SSH authentication.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-hardware-keys/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-hardware-keys/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/ssh-hardware-keys/
+markdown_url: https://docs.vbc.ac.at/research-computing/ssh-hardware-keys/index.md
 last_updated: '2026-10-30'
 section: Research computing
 audience:
@@ -18,7 +18,7 @@ status: current
 
 # Use hardware keys for SSH
 
-Secure hardware keys (Touch ID / secure enclave, YubiKey, etc.) may be used instead of the regular certificate-based flow described in [Set up SSH access](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md>), but support may vary by hardware. The snippets below are for advanced users only.
+Secure hardware keys (Touch ID / secure enclave, YubiKey, etc.) may be used instead of the regular certificate-based flow described in [Set up SSH access](<https://docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md>), but support may vary by hardware. The snippets below are for advanced users only.
 
 Both examples below add a `Match tagged <name>` block to your SSH config. A tagged block only applies when you explicitly select it with `ssh -P <name> example.com` — it does not affect your regular certificate-based connections. This lets you register a hardware key identity without changing default SSH behavior. You can also reuse a tag inside a `Host` block with a plain `Tag <tagname>` line; see the `ssh_config` man page for the full syntax.
 
@@ -44,7 +44,7 @@ sc_auth create-ctk-identity -l vbc_touchid -k p-256-ne -t bio
 >
 > **Non-exportable by design**
 >
-> This key type cannot be backed up or copied to another machine — that's intentional, since a key that could be exported would also be a key that could be stolen. Setting up a new Mac is just as simple: create a new identity there and register its public key the same way you registered this one (see the registration step in your target system's guide, for example [Access CBE.next with SSH](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md#good-to-know>)).
+> This key type cannot be backed up or copied to another machine — that's intentional, since a key that could be exported would also be a key that could be stolen. Setting up a new Mac is just as simple: create a new identity there and register its public key the same way you registered this one (see the registration step in your target system's guide, for example [Access CBE.next with SSH](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md#good-to-know>)).
 
 Confirm the identity was created:
 
@@ -146,7 +146,7 @@ The first number in the output is the version, for example:
 OpenSSH_9.6p1 Ubuntu-3ubuntu13.20, OpenSSL 3.0.13 30 Jan 2024
 ```
 
-Debian 11 and later, Ubuntu 22.04 and later, RHEL 9 and later, Fedora, and openSUSE meet this requirement. Older releases, such as Ubuntu 20.04 and RHEL 8, do not. If your version is older than 8.4, update your distribution. If you cannot update, open an [IT Servicedesk ticket](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>).
+Debian 11 and later, Ubuntu 22.04 and later, RHEL 9 and later, Fedora, and openSUSE meet this requirement. Older releases, such as Ubuntu 20.04 and RHEL 8, do not. If your version is older than 8.4, update your distribution. If you cannot update, open an [IT Servicedesk ticket](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>).
 
 **Create the key (first time).** Unlike Touch ID, a YubiKey has no pre-existing identity to build on — generate a new resident key directly on the device. `-O resident` stores the key handle on the YubiKey itself (so it can be recovered on another machine later), and `-O application=ssh:vbc_yubi` gives it a distinct label. Because this is a normal key-generation call (not a `-K` download), `-f` and `-C` take effect immediately, so the file is already correctly named with no rename step needed:
 
@@ -157,7 +157,7 @@ ssh-keygen -t ed25519-sk -O resident -O application=ssh:vbc_yubi -O verify-requi
 
 This prompts you to touch the YubiKey (and enter its PIN, if `verify-required` is honored) and writes `~/.ssh/id_ed25519_sk_rk_vbc_yubi` and `.pub` directly.
 
-If the command fails with `internal security key support not enabled`, your distribution built OpenSSH without YubiKey support. Update your distribution or open an [IT Servicedesk ticket](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>).
+If the command fails with `internal security key support not enabled`, your distribution built OpenSSH without YubiKey support. Update your distribution or open an [IT Servicedesk ticket](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>).
 
 **Recover the key on a new machine.** If the resident key already exists on the YubiKey from a previous setup, download it instead of creating a new one — using the same protective pattern as Touch ID: export into a scratch subdirectory first, so an existing `id_*_sk_rk*` file from another setup isn't silently overwritten, then rename and set a comment. (The download may already use an application-specific filename rather than the plain `id_ed25519_sk_rk` — rename whatever file `ssh-keygen -K` actually produced.)
 

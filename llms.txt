@@ -3,134 +3,134 @@
 > VBC campus documentation covering getting started, campus services, data services, research computing (CBE.next, legacy CBE, CryoSPARC, and related services), business administration (SAP, SAGE DPW), hosting and publishing, and support.
 
 Every page is available as Markdown at `index.md` under its canonical URL
-(e.g. `https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/quick-start/index.md`),
+(e.g. `https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md`),
 or by sending `Accept: text/markdown` to the canonical HTML URL.
 
 For the full content of all pages in one file, see
-<https://vbc-it.github.io/docs.vbc.ac.at/llms-full.txt>.
+<https://docs.vbc.ac.at/llms-full.txt>.
 
 This site declares open content signals (search=yes, ai-input=yes, ai-train=yes)
 in robots.txt. See <https://contentsignals.org/> for the specification.
 
 ## About this site
 
-- [VBC documentation](<https://vbc-it.github.io/docs.vbc.ac.at/index.md>): Entry point for VBC campus services, data services, research computing, business administration, hosting, and support documentation.
-- [Agent access to this documentation](<https://vbc-it.github.io/docs.vbc.ac.at/agent-access/index.md>): How AI agents and MCP-enabled tools can consume this site programmatically
+- [VBC documentation](<https://docs.vbc.ac.at/index.md>): Entry point for VBC campus services, data services, research computing, business administration, hosting, and support documentation.
+- [Agent access to this documentation](<https://docs.vbc.ac.at/agent-access/index.md>): How AI agents and MCP-enabled tools can consume this site programmatically
 
 ## Getting started
 
-- [Getting started](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/index.md>): Set up your account, MFA, Wi-Fi, VPN, and first access to campus and research computing services.
-- [Your account](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/accounts-and-identity/index.md>): Understand VBC account services, passwords, groups, and identity-related support.
-- [Onboarding information for external research computing users](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/external-research-computing-users/index.md>): Set up identity, MFA, and CBE.next access as an external research computing user.
-- [IT onboarding](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/it-onboarding/index.md>): Everything you need from IT in your first days at the VBC, including account, password, MFA, support contacts, and everyday services.
-- [Set up multi-factor authentication (MFA)](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/mfa/index.md>): Set up multi-factor authentication for your campus account and related services.
-- [Network access and VPN](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md>): Connect to campus network services, Wi-Fi, and VPN access from managed and remote devices.
-- [WiFi networks](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/wifi-networks/index.md>): Connect to VBC campus Wi-Fi networks and understand available wireless access options.
+- [Getting started](<https://docs.vbc.ac.at/getting-started/index.md>): Set up your account, MFA, Wi-Fi, VPN, and first access to campus and research computing services.
+- [Your account](<https://docs.vbc.ac.at/getting-started/accounts-and-identity/index.md>): Understand VBC account services, passwords, groups, and identity-related support.
+- [Onboarding information for external research computing users](<https://docs.vbc.ac.at/getting-started/external-research-computing-users/index.md>): Set up identity, MFA, and CBE.next access as an external research computing user.
+- [IT onboarding](<https://docs.vbc.ac.at/getting-started/it-onboarding/index.md>): Everything you need from IT in your first days at the VBC, including account, password, MFA, support contacts, and everyday services.
+- [Set up multi-factor authentication (MFA)](<https://docs.vbc.ac.at/getting-started/mfa/index.md>): Set up multi-factor authentication for your campus account and related services.
+- [Network access and VPN](<https://docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md>): Connect to campus network services, Wi-Fi, and VPN access from managed and remote devices.
+- [WiFi networks](<https://docs.vbc.ac.at/getting-started/wifi-networks/index.md>): Connect to VBC campus Wi-Fi networks and understand available wireless access options.
 
 ## Campus services
 
-- [Campus services](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/index.md>): Find common campus services for everyday work, including email, printing, room booking, office software, phones, and collaboration tools.
-- [Adobe license manager](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/adobe-license-manager/index.md>): Request and manage Adobe Creative Cloud licenses with the campus license manager.
-- [AI tools](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/ai-tools/index.md>): Overview of the AI services IT provides at the VBC (Abacus AI, Claude, and cortecs.ai) and how to get a seat.
-- [Dropbox Business](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/dropbox-business/index.md>): Set up and use Dropbox Business for institute-supported file synchronization and sharing.
-- [Email](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/email/index.md>): Use campus email with Outlook or another supported client, and find the campus email lists.
-- [Hardware and devices](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/hardware-and-devices/index.md>): Request IT hardware and manage campus Windows devices, including admin rights and cleanup.
-- [Microsoft Office](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/microsoft-office/index.md>): Install and use Microsoft Office and Microsoft 365 services for campus work.
-- [OneDrive](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/onedrive/index.md>): Use OneDrive for personal file synchronization, sharing, and backup-aware cloud storage.
-- [Forward your phone](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/phones/index.md>): Configure phone forwarding for campus telephone extensions.
-- [Printing](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/printing/index.md>): Use campus printing services and configure printer access on supported devices.
-- [Remote Apps](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/remote-apps/index.md>): Access Remote Apps for campus applications and managed Windows software.
-- [Room booking and calendars](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/room-booking-and-calendars/index.md>): Book campus meeting rooms in Outlook and subscribe to the VBC seminar calendar.
-- [Time tracking](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/time-tracking/index.md>): Find SAGE DPW time tracking for institute staff under Business administration.
+- [Campus services](<https://docs.vbc.ac.at/campus-services/index.md>): Find common campus services for everyday work, including email, printing, room booking, office software, phones, and collaboration tools.
+- [Adobe license manager](<https://docs.vbc.ac.at/campus-services/adobe-license-manager/index.md>): Request and manage Adobe Creative Cloud licenses with the campus license manager.
+- [AI tools](<https://docs.vbc.ac.at/campus-services/ai-tools/index.md>): Overview of the AI services IT provides at the VBC (Abacus AI, Claude, and cortecs.ai) and how to get a seat.
+- [Dropbox Business](<https://docs.vbc.ac.at/campus-services/dropbox-business/index.md>): Set up and use Dropbox Business for institute-supported file synchronization and sharing.
+- [Email](<https://docs.vbc.ac.at/campus-services/email/index.md>): Use campus email with Outlook or another supported client, and find the campus email lists.
+- [Hardware and devices](<https://docs.vbc.ac.at/campus-services/hardware-and-devices/index.md>): Request IT hardware and manage campus Windows devices, including admin rights and cleanup.
+- [Microsoft Office](<https://docs.vbc.ac.at/campus-services/microsoft-office/index.md>): Install and use Microsoft Office and Microsoft 365 services for campus work.
+- [OneDrive](<https://docs.vbc.ac.at/campus-services/onedrive/index.md>): Use OneDrive for personal file synchronization, sharing, and backup-aware cloud storage.
+- [Forward your phone](<https://docs.vbc.ac.at/campus-services/phones/index.md>): Configure phone forwarding for campus telephone extensions.
+- [Printing](<https://docs.vbc.ac.at/campus-services/printing/index.md>): Use campus printing services and configure printer access on supported devices.
+- [Remote Apps](<https://docs.vbc.ac.at/campus-services/remote-apps/index.md>): Access Remote Apps for campus applications and managed Windows software.
+- [Room booking and calendars](<https://docs.vbc.ac.at/campus-services/room-booking-and-calendars/index.md>): Book campus meeting rooms in Outlook and subscribe to the VBC seminar calendar.
+- [Time tracking](<https://docs.vbc.ac.at/campus-services/time-tracking/index.md>): Find SAGE DPW time tracking for institute staff under Business administration.
 
 ## Data services
 
-- [Data services](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/index.md>): Manage, store, archive, transfer, and request access to research and campus data services.
-- [Access storage.vbc.ac.at from an Apple computer](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/accessing-storage-vbc-ac-at-from-apple-computer/index.md>): Connect to storage.vbc.ac.at from macOS using supported file-sharing settings.
-- [How to transfer data with ACOnet FileSender](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/aconet-filesender/index.md>): Transfer large files with ACOnet FileSender when email attachments are not suitable.
-- [Azure archive](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/azure-archive/index.md>): Use Azure Archive storage for long-term data retention workflows.
-- [CERNBox sync and share](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/cernbox-sync-and-share/index.md>): Use CERNBox file sync and sharing for high-energy physics data.
-- [Permissions on group folders](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/group-folder-permissions/index.md>): Understand the five permission groups of a group folder, how permissions are inherited, why access is granted to groups, and how group admins change permissions.
-- [Group folder structure](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/group-folder-structure/index.md>): Learn how group folders on the campus storage are usually organised and where to put which data.
-- [Keep files and folders manageable](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage-best-practices/index.md>): Learn why folders should hold fewer than 10,000 files, why very large files are unwieldy, why paths must stay short, and how to reduce the number of files.
-- [Spread your data across the storage](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage-parallelization/index.md>): Split large datasets into subfolders so the campus storage spreads the load and stays fast for you, your colleagues, and cluster jobs.
-- [Storage quotas](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage-quotas/index.md>): View group folder storage quotas and subscribe to quota alert emails through apps.vbc.ac.at.
-- [Storage](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage/index.md>): Understand campus storage services, group folders, archive options, and access methods.
-- [Use AzCopy on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>): Use AzCopy from CBE.next to transfer data to and from Azure Storage.
-- [Use Azure Storage Explorer](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md>): Use Azure Storage Explorer to browse and transfer data in Azure Storage accounts.
+- [Data services](<https://docs.vbc.ac.at/data-services/index.md>): Manage, store, archive, transfer, and request access to research and campus data services.
+- [Access storage.vbc.ac.at from an Apple computer](<https://docs.vbc.ac.at/data-services/accessing-storage-vbc-ac-at-from-apple-computer/index.md>): Connect to storage.vbc.ac.at from macOS using supported file-sharing settings.
+- [How to transfer data with ACOnet FileSender](<https://docs.vbc.ac.at/data-services/aconet-filesender/index.md>): Transfer large files with ACOnet FileSender when email attachments are not suitable.
+- [Azure archive](<https://docs.vbc.ac.at/data-services/azure-archive/index.md>): Use Azure Archive storage for long-term data retention workflows.
+- [CERNBox sync and share](<https://docs.vbc.ac.at/data-services/cernbox-sync-and-share/index.md>): Use CERNBox file sync and sharing for high-energy physics data.
+- [Permissions on group folders](<https://docs.vbc.ac.at/data-services/group-folder-permissions/index.md>): Understand the five permission groups of a group folder, how permissions are inherited, why access is granted to groups, and how group admins change permissions.
+- [Group folder structure](<https://docs.vbc.ac.at/data-services/group-folder-structure/index.md>): Learn how group folders on the campus storage are usually organised and where to put which data.
+- [Keep files and folders manageable](<https://docs.vbc.ac.at/data-services/storage-best-practices/index.md>): Learn why folders should hold fewer than 10,000 files, why very large files are unwieldy, why paths must stay short, and how to reduce the number of files.
+- [Spread your data across the storage](<https://docs.vbc.ac.at/data-services/storage-parallelization/index.md>): Split large datasets into subfolders so the campus storage spreads the load and stays fast for you, your colleagues, and cluster jobs.
+- [Storage quotas](<https://docs.vbc.ac.at/data-services/storage-quotas/index.md>): View group folder storage quotas and subscribe to quota alert emails through apps.vbc.ac.at.
+- [Storage](<https://docs.vbc.ac.at/data-services/storage/index.md>): Understand campus storage services, group folders, archive options, and access methods.
+- [Use AzCopy on CBE.next](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>): Use AzCopy from CBE.next to transfer data to and from Azure Storage.
+- [Use Azure Storage Explorer](<https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md>): Use Azure Storage Explorer to browse and transfer data in Azure Storage accounts.
 
 ## Research computing
 
-- [Research computing](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/index.md>): Use CBE.next for high-performance computing, migrate from legacy CBE, or find additional scientific computing services and support.
-- [Acknowledge CLIP HPC cluster](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/acknowledgements/index.md>): Find the current acknowledgement guidance for VBC research infrastructure and services.
-- [Use AI assistants with CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ai-agent-skills/index.md>): Use, check, or install the CLIP-HPC agent plugins that teach Claude Code, Codex, and OpenCode how to work on CBE.next and the Vienna Tier-2.
-- [Bring your own software license](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/bring-your-own-license/index.md>): Use proprietary software such as MATLAB on CBE.next with your own license file or license server.
-- [CBE.next change notes](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/change-notes/index.md>): Track user-facing changes to CBE.next, including system configuration, maintenance outcomes, and documentation.
-- [CBE.next cluster resources and scheduling](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md>): Reference for CBE.next compute nodes, GPUs, network, scratch storage, partitions, QOS, job priority, backfill, the interactive QOS and reservations, and maintenance.
-- [Use containers on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/containers/index.md>): Run software in containers on CBE.next with Apptainer, from Galaxy BioContainers, the CERN image mirror, and public registries.
-- [Submit GPU jobs on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md>): Request NVIDIA B200, NVIDIA A100, or Quadro RTX 6000 GPUs, whole or as MIG slices, on the CBE.next GPU nodes and verify your allocation.
-- [Grid computing and the Vienna Tier-2](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/grid/index.md>): Run ALICE, CMS, and Belle II work on the Vienna Tier-2, set up a grid certificate and VOMS proxy, and access EOS with XRootD from CBE.next.
-- [CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/index.md>): Guides for CBE.next, the HPC cluster at the Vienna BioCenter.
-- [Migrate from CBE to CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>): Ten essential steps to move workloads from the legacy CLIP Batch Environment to CBE.next.
-- [OpenOnDemand web applications](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>): Access CBE.next web applications, shell sessions, and filesystem tools through OpenOnDemand.
-- [Python and conda environments on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/python-and-conda/index.md>): Create Python environments with uv and conda environments with Miniforge on CBE.next, use them in jobs, and export and re-create them.
-- [CBE.next quick start](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/quick-start/index.md>): Connect to CBE.next, inspect the cluster, submit a small Slurm job, and find the next guide.
-- [Submit and manage Slurm jobs](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>): Write, submit, monitor, cancel, and troubleshoot batch, interactive, and array jobs on CBE.next.
-- [Use the Slurm REST API on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-rest-api/index.md>): Query and submit CBE.next Slurm jobs over HTTPS with the Slurm REST API (slurmrestd) and a token from scontrol token.
-- [Use software on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md>): Find and load scientific software on CBE.next with environment modules, SBGrid, and CVMFS repositories, and record it reproducibly.
-- [Access CBE.next with SSH](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>): Set up SSH on a managed or personal device and connect to CBE.next, on the campus network and from anywhere else.
-- [Choose storage on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md>): Place CBE.next data on the right filesystem, check quotas, restore files from snapshots, and stage data for jobs.
-- [Transfer data to and from CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/transfer-data/index.md>): Move data to and from CBE.next with rsync, scp, rclone, Globus, and grid tools such as XRootD and VOMS.
-- [Troubleshoot CBE.next and get support](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>): Diagnose common CBE.next access, scheduling, software, and storage problems and prepare a useful support request.
-- [CBE.next workflow](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/workflow/index.md>): Follow the CBE.next user journey from access and data placement through software, jobs, results, and support.
-- [External research computing resources](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/external-resources/index.md>): Find authoritative upstream documentation for common research computing tools and workflows.
-- [Access internal service systems](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/internal-jump-host/index.md>): Reach approved internal core-facility service systems through certificate-based SSH access.
-- [Legacy CBE: access](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/legacy-cbe/cbe-access-and-quick-user-guide/index.md>): Connect to the legacy CBE cluster over SSH until its shutdown.
-- [Legacy CBE: Slurm reference](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/legacy-cbe/cbe-slurm-user-s-advanced-guide/index.md>): Legacy CBE partitions, QOS, and node types, for translating old job scripts to CBE.next.
-- [Legacy CBE: storage](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/legacy-cbe/cbe-storage-user-s-guide/index.md>): Legacy CBE file systems, quota commands, and which data you must copy to CBE.next before shutdown.
-- [Legacy CBE](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/legacy-cbe/index.md>): Essential information for existing users of legacy CBE, the previous CLIP Batch Environment HPC cluster, until its shutdown.
-- [Get started with MUSICA](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/musica/index.md>): Sign up for MUSICA, create or join a project, set up ASC SSH access alongside VBC SSH access, and find EuroHPC access modes such as LEONARDO for larger projects.
-- [CryoSPARC](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/services/cryosparc/index.md>): Configure CryoSPARC CBE.next lane jobs and tune resource requests.
-- [Scientific computing services](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/services/index.md>): Overview of additional scientific computing web and data services.
-- [UCSC Genome Browser](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/services/ucsc-genome-browser/index.md>): Use the central UCSC Genome Browser and locally mirrored genomes.
-- [Set up SSH access](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md>): Set up certificate-based SSH access for VBC systems and choose the appropriate access route.
-- [How SSH certificates work](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-certificates-explained/index.md>): Understand how VBC SSH certificates, the Step CA, and jump hosts work together when you connect with SSH.
-- [Use hardware keys for SSH](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-hardware-keys/index.md>): Register a Touch ID or YubiKey secure hardware key as an alternative to certificate-based SSH authentication.
-- [Troubleshoot SSH access](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md>): Fix common problems with certificate-based SSH access, such as expired certificates, agent issues, and blocked jump host connections.
+- [Research computing](<https://docs.vbc.ac.at/research-computing/index.md>): Use CBE.next for high-performance computing, migrate from legacy CBE, or find additional scientific computing services and support.
+- [Acknowledge CLIP HPC cluster](<https://docs.vbc.ac.at/research-computing/acknowledgements/index.md>): Find the current acknowledgement guidance for VBC research infrastructure and services.
+- [Use AI assistants with CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/ai-agent-skills/index.md>): Use, check, or install the CLIP-HPC agent plugins that teach Claude Code, Codex, and OpenCode how to work on CBE.next and the Vienna Tier-2.
+- [Bring your own software license](<https://docs.vbc.ac.at/research-computing/cbe/bring-your-own-license/index.md>): Use proprietary software such as MATLAB on CBE.next with your own license file or license server.
+- [CBE.next change notes](<https://docs.vbc.ac.at/research-computing/cbe/change-notes/index.md>): Track user-facing changes to CBE.next, including system configuration, maintenance outcomes, and documentation.
+- [CBE.next cluster resources and scheduling](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md>): Reference for CBE.next compute nodes, GPUs, network, scratch storage, partitions, QOS, job priority, backfill, the interactive QOS and reservations, and maintenance.
+- [Use containers on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/containers/index.md>): Run software in containers on CBE.next with Apptainer, from Galaxy BioContainers, the CERN image mirror, and public registries.
+- [Submit GPU jobs on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md>): Request NVIDIA B200, NVIDIA A100, or Quadro RTX 6000 GPUs, whole or as MIG slices, on the CBE.next GPU nodes and verify your allocation.
+- [Grid computing and the Vienna Tier-2](<https://docs.vbc.ac.at/research-computing/cbe/grid/index.md>): Run ALICE, CMS, and Belle II work on the Vienna Tier-2, set up a grid certificate and VOMS proxy, and access EOS with XRootD from CBE.next.
+- [CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/index.md>): Guides for CBE.next, the HPC cluster at the Vienna BioCenter.
+- [Migrate from CBE to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>): Ten essential steps to move workloads from the legacy CLIP Batch Environment to CBE.next.
+- [OpenOnDemand web applications](<https://docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>): Access CBE.next web applications, shell sessions, and filesystem tools through OpenOnDemand.
+- [Python and conda environments on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/python-and-conda/index.md>): Create Python environments with uv and conda environments with Miniforge on CBE.next, use them in jobs, and export and re-create them.
+- [CBE.next quick start](<https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md>): Connect to CBE.next, inspect the cluster, submit a small Slurm job, and find the next guide.
+- [Submit and manage Slurm jobs](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>): Write, submit, monitor, cancel, and troubleshoot batch, interactive, and array jobs on CBE.next.
+- [Use the Slurm REST API on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/slurm-rest-api/index.md>): Query and submit CBE.next Slurm jobs over HTTPS with the Slurm REST API (slurmrestd) and a token from scontrol token.
+- [Use software on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md>): Find and load scientific software on CBE.next with environment modules, SBGrid, and CVMFS repositories, and record it reproducibly.
+- [Access CBE.next with SSH](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>): Set up SSH on a managed or personal device and connect to CBE.next, on the campus network and from anywhere else.
+- [Choose storage on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md>): Place CBE.next data on the right filesystem, check quotas, restore files from snapshots, and stage data for jobs.
+- [Transfer data to and from CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/transfer-data/index.md>): Move data to and from CBE.next with rsync, scp, rclone, Globus, and grid tools such as XRootD and VOMS.
+- [Troubleshoot CBE.next and get support](<https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>): Diagnose common CBE.next access, scheduling, software, and storage problems and prepare a useful support request.
+- [CBE.next workflow](<https://docs.vbc.ac.at/research-computing/cbe/workflow/index.md>): Follow the CBE.next user journey from access and data placement through software, jobs, results, and support.
+- [External research computing resources](<https://docs.vbc.ac.at/research-computing/external-resources/index.md>): Find authoritative upstream documentation for common research computing tools and workflows.
+- [Access internal service systems](<https://docs.vbc.ac.at/research-computing/internal-jump-host/index.md>): Reach approved internal core-facility service systems through certificate-based SSH access.
+- [Legacy CBE: access](<https://docs.vbc.ac.at/research-computing/legacy-cbe/cbe-access-and-quick-user-guide/index.md>): Connect to the legacy CBE cluster over SSH until its shutdown.
+- [Legacy CBE: Slurm reference](<https://docs.vbc.ac.at/research-computing/legacy-cbe/cbe-slurm-user-s-advanced-guide/index.md>): Legacy CBE partitions, QOS, and node types, for translating old job scripts to CBE.next.
+- [Legacy CBE: storage](<https://docs.vbc.ac.at/research-computing/legacy-cbe/cbe-storage-user-s-guide/index.md>): Legacy CBE file systems, quota commands, and which data you must copy to CBE.next before shutdown.
+- [Legacy CBE](<https://docs.vbc.ac.at/research-computing/legacy-cbe/index.md>): Essential information for existing users of legacy CBE, the previous CLIP Batch Environment HPC cluster, until its shutdown.
+- [Get started with MUSICA](<https://docs.vbc.ac.at/research-computing/musica/index.md>): Sign up for MUSICA, create or join a project, set up ASC SSH access alongside VBC SSH access, and find EuroHPC access modes such as LEONARDO for larger projects.
+- [CryoSPARC](<https://docs.vbc.ac.at/research-computing/services/cryosparc/index.md>): Configure CryoSPARC CBE.next lane jobs and tune resource requests.
+- [Scientific computing services](<https://docs.vbc.ac.at/research-computing/services/index.md>): Overview of additional scientific computing web and data services.
+- [UCSC Genome Browser](<https://docs.vbc.ac.at/research-computing/services/ucsc-genome-browser/index.md>): Use the central UCSC Genome Browser and locally mirrored genomes.
+- [Set up SSH access](<https://docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md>): Set up certificate-based SSH access for VBC systems and choose the appropriate access route.
+- [How SSH certificates work](<https://docs.vbc.ac.at/research-computing/ssh-certificates-explained/index.md>): Understand how VBC SSH certificates, the Step CA, and jump hosts work together when you connect with SSH.
+- [Use hardware keys for SSH](<https://docs.vbc.ac.at/research-computing/ssh-hardware-keys/index.md>): Register a Touch ID or YubiKey secure hardware key as an alternative to certificate-based SSH authentication.
+- [Troubleshoot SSH access](<https://docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md>): Fix common problems with certificate-based SSH access, such as expired certificates, agent issues, and blocked jump host connections.
 
 ## Business administration
 
-- [Business administration](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/index.md>): Use SAP, SAGE DPW, approvals, purchasing, and other business administration workflows.
-- [Important links](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/important-links/index.md>): Quick links to business, collaboration, intranet, and institute service portals.
-- [SAGE DPW time tracking](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sage-dpw/time-tracking/index.md>): Record your vacation, sick leave, overtime, hazard allowance time, and project time in SAGE DPW Web Access.
-- [How to Approve Roles inside SAP](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/how-to-approve-roles-inside-sap/index.md>): Approve or decline SAP role requests from the SAP portal task list.
-- [How to delegate approvals](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/how-to-delegate-approvals/index.md>): Create a delegate for SAP approvals through the cockpit interface.
-- [How to proceed when you receive a Shopping Cart rejection](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/how-to-proceed-when-you-receive-a-shopping-cart-rejection/index.md>): Review and resubmit a rejected shopping cart through the cockpit interface.
-- [Set up team shopping carts](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/how-to-setup-team-shopping-carts/index.md>): Configure SAP team shopping carts so a substitute can view selected carts.
-- [Set up Prisma Browser](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/prisma-browser/index.md>): Install and sign in to Prisma Browser to access Boehringer Ingelheim services, such as SAP, from a non-Boehringer device.
-- [SAP User Guide](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/sap-user-guide/index.md>): Guide to accessing SAP with Prisma Browser, getting help, and using team shopping carts
+- [Business administration](<https://docs.vbc.ac.at/business-administration/index.md>): Use SAP, SAGE DPW, approvals, purchasing, and other business administration workflows.
+- [Important links](<https://docs.vbc.ac.at/business-administration/important-links/index.md>): Quick links to business, collaboration, intranet, and institute service portals.
+- [SAGE DPW time tracking](<https://docs.vbc.ac.at/business-administration/sage-dpw/time-tracking/index.md>): Record your vacation, sick leave, overtime, hazard allowance time, and project time in SAGE DPW Web Access.
+- [How to Approve Roles inside SAP](<https://docs.vbc.ac.at/business-administration/sap/how-to-approve-roles-inside-sap/index.md>): Approve or decline SAP role requests from the SAP portal task list.
+- [How to delegate approvals](<https://docs.vbc.ac.at/business-administration/sap/how-to-delegate-approvals/index.md>): Create a delegate for SAP approvals through the cockpit interface.
+- [How to proceed when you receive a Shopping Cart rejection](<https://docs.vbc.ac.at/business-administration/sap/how-to-proceed-when-you-receive-a-shopping-cart-rejection/index.md>): Review and resubmit a rejected shopping cart through the cockpit interface.
+- [Set up team shopping carts](<https://docs.vbc.ac.at/business-administration/sap/how-to-setup-team-shopping-carts/index.md>): Configure SAP team shopping carts so a substitute can view selected carts.
+- [Set up Prisma Browser](<https://docs.vbc.ac.at/business-administration/sap/prisma-browser/index.md>): Install and sign in to Prisma Browser to access Boehringer Ingelheim services, such as SAP, from a non-Boehringer device.
+- [SAP User Guide](<https://docs.vbc.ac.at/business-administration/sap/sap-user-guide/index.md>): Guide to accessing SAP with Prisma Browser, getting help, and using team shopping carts
 
 ## Hosting and publishing
 
-- [Hosting and publishing](<https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/index.md>): Publish, host, and build digital services, including webspace, virtual machines, hosted applications, Shiny apps, and developer workflows such as container image builds.
-- [Docker image builds](<https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/build-automation/docker-image-builds/index.md>): Build Docker images with the campus build automation workflow.
-- [Build automation](<https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/build-automation/index.md>): Overview of build automation services for container, Docker, and Singularity image builds.
-- [Singularity image builds](<https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/build-automation/singularity-image-builds/index.md>): Build Singularity images for research computing environments.
-- [HiGlass server](<https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/higlass-server/index.md>): Request and use hosted HiGlass servers for interactive genomic data visualization.
-- [Shiny R Servers](<https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/shiny-r-servers/index.md>): Request hosted Shiny applications on intranet-only infrastructure.
-- [Virtual machine hosting](<https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/virtual-machine-hosting/index.md>): Request and manage IT-hosted virtual machines for campus services and projects.
-- [Webspace hosting](<https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/webspace-hosting/index.md>): Request and manage static or dynamic webspace hosting through IT.
+- [Hosting and publishing](<https://docs.vbc.ac.at/hosting-publishing/index.md>): Publish, host, and build digital services, including webspace, virtual machines, hosted applications, Shiny apps, and developer workflows such as container image builds.
+- [Docker image builds](<https://docs.vbc.ac.at/hosting-publishing/build-automation/docker-image-builds/index.md>): Build Docker images with the campus build automation workflow.
+- [Build automation](<https://docs.vbc.ac.at/hosting-publishing/build-automation/index.md>): Overview of build automation services for container, Docker, and Singularity image builds.
+- [Singularity image builds](<https://docs.vbc.ac.at/hosting-publishing/build-automation/singularity-image-builds/index.md>): Build Singularity images for research computing environments.
+- [HiGlass server](<https://docs.vbc.ac.at/hosting-publishing/higlass-server/index.md>): Request and use hosted HiGlass servers for interactive genomic data visualization.
+- [Shiny R Servers](<https://docs.vbc.ac.at/hosting-publishing/shiny-r-servers/index.md>): Request hosted Shiny applications on intranet-only infrastructure.
+- [Virtual machine hosting](<https://docs.vbc.ac.at/hosting-publishing/virtual-machine-hosting/index.md>): Request and manage IT-hosted virtual machines for campus services and projects.
+- [Webspace hosting](<https://docs.vbc.ac.at/hosting-publishing/webspace-hosting/index.md>): Request and manage static or dynamic webspace hosting through IT.
 
 ## Support
 
-- [Support](<https://vbc-it.github.io/docs.vbc.ac.at/support/index.md>): Get help, request services, troubleshoot issues, and find offboarding or special support workflows.
-- [Custom software projects](<https://vbc-it.github.io/docs.vbc.ac.at/support/custom-software-projects/index.md>): Request custom software development and project support from the IT Department.
-- [VBC campus departure procedures](<https://vbc-it.github.io/docs.vbc.ac.at/support/departure-procedures/index.md>): Prepare account, data, and IT service changes when leaving the VBC campus.
-- [What's new in the documentation](<https://vbc-it.github.io/docs.vbc.ac.at/support/documentation-changes/index.md>): Notable changes to this documentation site, newest first.
-- [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>): Contact the IT Servicedesk and submit support requests for campus IT services.
-- [Analyze Wi-Fi performance problems](<https://vbc-it.github.io/docs.vbc.ac.at/support/network-diagnostics/index.md>): Collect diagnostics and analyze Wi-Fi performance problems on campus networks.
-- [Remote access with RustDesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/remote-assistance-rustdesk/index.md>): Use the RustDesk web client on campus or through the VBC VPN to connect to campus computers, including the BioOptics computers.
+- [Support](<https://docs.vbc.ac.at/support/index.md>): Get help, request services, troubleshoot issues, and find offboarding or special support workflows.
+- [Custom software projects](<https://docs.vbc.ac.at/support/custom-software-projects/index.md>): Request custom software development and project support from the IT Department.
+- [VBC campus departure procedures](<https://docs.vbc.ac.at/support/departure-procedures/index.md>): Prepare account, data, and IT service changes when leaving the VBC campus.
+- [What's new in the documentation](<https://docs.vbc.ac.at/support/documentation-changes/index.md>): Notable changes to this documentation site, newest first.
+- [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>): Contact the IT Servicedesk and submit support requests for campus IT services.
+- [Analyze Wi-Fi performance problems](<https://docs.vbc.ac.at/support/network-diagnostics/index.md>): Collect diagnostics and analyze Wi-Fi performance problems on campus networks.
+- [Remote access with RustDesk](<https://docs.vbc.ac.at/support/remote-assistance-rustdesk/index.md>): Use the RustDesk web client on campus or through the VBC VPN to connect to campus computers, including the BioOptics computers.
 
 ## Optional
 
-- [Documentation](<https://vbc-it.github.io/docs.vbc.ac.at/poster/index.md>): Printable A4 poster with a QR code linking to the documentation site.
+- [Documentation](<https://docs.vbc.ac.at/poster/index.md>): Printable A4 poster with a QR code linking to the documentation site.

@@ -1,8 +1,8 @@
 ---
 title: Printing
 description: Use campus printing services and configure printer access on supported devices.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/printing/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/printing/index.md
+canonical_url: https://docs.vbc.ac.at/campus-services/printing/
+markdown_url: https://docs.vbc.ac.at/campus-services/printing/index.md
 last_updated: '2026-06-19'
 section: Campus services
 audience:
@@ -28,13 +28,13 @@ On Windows and Mac computers, the default printer queue `PrintFollowMe` is alrea
 
 Open **Additional Printer Settings** in the printer settings window:
 
-[![Ubuntu Additional Printer Settings window with configuration options](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/printing/printer-settings.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/printing/printer-settings.png>)
+[![Ubuntu Additional Printer Settings window with configuration options](<https://docs.vbc.ac.at/campus-services/assets/printing/printer-settings.png>)](<https://docs.vbc.ac.at/campus-services/assets/printing/printer-settings.png>)
 
 Ubuntu Additional Printer Settings window for configuring network printers
 
 Select the green **Add** icon to add a printer.
 
-[![Add printer dialog with green add icon and LPD/LPR network printer option](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/printing/add-printer.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/printing/add-printer.png>)
+[![Add printer dialog with green add icon and LPD/LPR network printer option](<https://docs.vbc.ac.at/campus-services/assets/printing/add-printer.png>)](<https://docs.vbc.ac.at/campus-services/assets/printing/add-printer.png>)
 
 Add printer dialog with green add icon and the LPD/LPR network printer option
 
@@ -45,7 +45,7 @@ Select **Network Printer** \> **LPD/LPR Host or Printer** and use the following 
 
 Choose **Generic** \> **PCL-6** (Generic PCL 6 Printer wide margin) and specify a name and description for the printer.
 
-[![Generic PCL 6 Printer driver selection in printer setup dialog](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/printing/printer-driver.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/printing/printer-driver.png>)
+[![Generic PCL 6 Printer driver selection in printer setup dialog](<https://docs.vbc.ac.at/campus-services/assets/printing/printer-driver.png>)](<https://docs.vbc.ac.at/campus-services/assets/printing/printer-driver.png>)
 
 Generic PCL 6 Printer driver selection in the printer setup dialog
 

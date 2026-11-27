@@ -1,8 +1,8 @@
 ---
 title: Hardware and devices
 description: Request IT hardware and manage campus Windows devices, including admin rights and cleanup.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/hardware-and-devices/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/hardware-and-devices/index.md
+canonical_url: https://docs.vbc.ac.at/campus-services/hardware-and-devices/
+markdown_url: https://docs.vbc.ac.at/campus-services/hardware-and-devices/index.md
 last_updated: '2026-10-19'
 section: Campus services
 audience:
@@ -20,7 +20,7 @@ Request IT hardware and manage campus devices.
 
 ## Borrow IT hardware
 
-The IT Department has stock equipment that can be borrowed by campus users. Contact the [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>) for available models.
+The IT Department has stock equipment that can be borrowed by campus users. Contact the [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>) for available models.
 
 ## Order IT hardware
 

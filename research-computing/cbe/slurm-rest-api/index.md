@@ -1,8 +1,8 @@
 ---
 title: Use the Slurm REST API on CBE.next
 description: Query and submit CBE.next Slurm jobs over HTTPS with the Slurm REST API (slurmrestd) and a token from scontrol token.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-rest-api/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-rest-api/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/cbe/slurm-rest-api/
+markdown_url: https://docs.vbc.ac.at/research-computing/cbe/slurm-rest-api/index.md
 last_updated: '2026-11-10'
 section: Research computing
 audience:
@@ -16,7 +16,7 @@ status: current
 
 # Use the Slurm REST API on CBE.next
 
-The Slurm REST API lets scripts, web applications, and workflow tools talk to the CBE.next scheduler over HTTPS instead of running `sbatch`, `squeue`, or `sacct` on a login node. Use it when a program on your computer or a VBC server needs to check or submit jobs automatically. For everyday work on the cluster, the Slurm commands in [Submit and manage Slurm jobs](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>) are simpler.
+The Slurm REST API lets scripts, web applications, and workflow tools talk to the CBE.next scheduler over HTTPS instead of running `sbatch`, `squeue`, or `sacct` on a login node. Use it when a program on your computer or a VBC server needs to check or submit jobs automatically. For everyday work on the cluster, the Slurm commands in [Submit and manage Slurm jobs](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>) are simpler.
 
 Upstream documentation (external): [slurmrestd](<https://slurm.schedmd.com/slurmrestd.html>), [Slurm REST API reference](<https://slurm.schedmd.com/rest_api.html>), [Slurm JSON Web Token authentication](<https://slurm.schedmd.com/jwt.html>).
 
@@ -25,12 +25,12 @@ Upstream documentation (external): [slurmrestd](<https://slurm.schedmd.com/slurm
 | Item | Value |
 | --- | --- |
 | Base URL | `https://api.cbe.vbc.ac.at` |
-| Network | VBC network only; from elsewhere, connect to the [VPN](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md>) first. The CBE.next login and compute nodes cannot reach this URL. |
+| Network | VBC network only; from elsewhere, connect to the [VPN](<https://docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md>) first. The CBE.next login and compute nodes cannot reach this URL. |
 | Authentication | A token from `scontrol token` in the `X-SLURM-USER-TOKEN` header |
 | API paths | `/slurm/<version>/` for the scheduler, `/slurmdb/<version>/` for accounting |
 | API versions | `v0.0.42` to `v0.0.45` (Slurm 26.05) |
 
-Every request runs as the user the token belongs to, and the same [submit rules](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md>) apply as for `sbatch`.
+Every request runs as the user the token belongs to, and the same [submit rules](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md>) apply as for `sbatch`.
 
 ## Get a token
 
@@ -52,7 +52,7 @@ To use the token on your computer, copy it into an environment variable there. T
 export SLURM_JWT=$(ssh cbe.next scontrol token lifespan=3600 | sed -n 's/^SLURM_JWT=//p')
 ```
 
-The command uses the `cbe.next` SSH configuration from [Connect to CBE.next with SSH](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>).
+The command uses the `cbe.next` SSH configuration from [Connect to CBE.next with SSH](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>).
 
 > [!WARNING]
 >
@@ -76,7 +76,7 @@ curl -s -H "X-SLURM-USER-TOKEN: $SLURM_JWT" \
 /slurm/v0.0.45/
 ```
 
-Use the newest version and pin it in your own code, so that an upgrade does not change the response format without notice. Watch the [change notes](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/change-notes/index.md>) for Slurm upgrades.
+Use the newest version and pin it in your own code, so that an upgrade does not change the response format without notice. Watch the [change notes](<https://docs.vbc.ac.at/research-computing/cbe/change-notes/index.md>) for Slurm upgrades.
 
 ## Examples
 
@@ -165,7 +165,7 @@ Do not poll faster than once a minute.
 | `Authentication failure` (HTTP 401) | The `X-SLURM-USER-TOKEN` header is missing or empty. Check the header name and that `$SLURM_JWT` is set. |
 | `Protocol authentication error` (HTTP 511) | The token is not valid or has expired. [Get a new token](<#get-a-token>). |
 | HTTP 404 for every path of one version | The scheduler does not support that API version, for example after a Slurm upgrade. [Check the API version](<#check-the-api-version>). |
-| `Could not resolve host` or a timeout | You are outside the VBC network or on a CBE.next node. Connect to the [VPN](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md>), or use the Slurm commands on the cluster. |
+| `Could not resolve host` or a timeout | You are outside the VBC network or on a CBE.next node. Connect to the [VPN](<https://docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md>), or use the Slurm commands on the cluster. |
 | A job's state does not change | The response came from the cache. Send `Cache-Control: no-cache`. |
 
 If a request still fails, open an [HPC Servicedesk](<https://vbc.atlassian.net/servicedesk/customer/portal/5/group/6>) request with the URL you called (without the token), the time, and the error message.

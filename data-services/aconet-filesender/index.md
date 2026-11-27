@@ -1,8 +1,8 @@
 ---
 title: How to transfer data with ACOnet FileSender
 description: Transfer large files with ACOnet FileSender when email attachments are not suitable.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/aconet-filesender/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/aconet-filesender/index.md
+canonical_url: https://docs.vbc.ac.at/data-services/aconet-filesender/
+markdown_url: https://docs.vbc.ac.at/data-services/aconet-filesender/index.md
 last_updated: '2026-06-22'
 section: Data services
 audience:
@@ -36,13 +36,13 @@ FileSender supports both sending files to colleagues or external collaborators a
 
 1. Open [filesender.aco.net](<https://filesender.aco.net/>) and choose your home institution from the dropdown list.
 
-[![FileSender institution selection dropdown on the ACOnet website](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/assets/aconet-filesender/Legacy-image.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/assets/aconet-filesender/Legacy-image.png>)
+[![FileSender institution selection dropdown on the ACOnet website](<https://docs.vbc.ac.at/data-services/assets/aconet-filesender/Legacy-image.png>)](<https://docs.vbc.ac.at/data-services/assets/aconet-filesender/Legacy-image.png>)
 
 FileSender institution selection dropdown on the ACOnet website
 
 1. On the ACOnet FileSender main page, add files to the upload area by dragging and dropping them or by selecting **Select files**.
 
-[![FileSender main upload interface with file selection, expiry date, and encryption options](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/assets/aconet-filesender/Legacy-image-3.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/assets/aconet-filesender/Legacy-image-3.png>)
+[![FileSender main upload interface with file selection, expiry date, and encryption options](<https://docs.vbc.ac.at/data-services/assets/aconet-filesender/Legacy-image-3.png>)](<https://docs.vbc.ac.at/data-services/assets/aconet-filesender/Legacy-image-3.png>)
 
 FileSender main upload interface with file selection, expiry date, and encryption options
 
@@ -54,6 +54,6 @@ Select an expiry date after which the uploaded files are automatically removed f
 
 1. Open the **Guests** area and enter an external email address. The recipient can upload files to FileSender without signing in. After the upload finishes, you receive an email notification with a download link.
 
-[![FileSender Guests area for receiving files from external users](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/assets/aconet-filesender/Legacy-image-4.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/assets/aconet-filesender/Legacy-image-4.png>)
+[![FileSender Guests area for receiving files from external users](<https://docs.vbc.ac.at/data-services/assets/aconet-filesender/Legacy-image-4.png>)](<https://docs.vbc.ac.at/data-services/assets/aconet-filesender/Legacy-image-4.png>)
 
 FileSender Guests area for receiving files from external users

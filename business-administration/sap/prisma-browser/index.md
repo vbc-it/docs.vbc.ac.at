@@ -1,8 +1,8 @@
 ---
 title: Set up Prisma Browser
 description: Install and sign in to Prisma Browser to access Boehringer Ingelheim services, such as SAP, from a non-Boehringer device.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/prisma-browser/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/prisma-browser/index.md
+canonical_url: https://docs.vbc.ac.at/business-administration/sap/prisma-browser/
+markdown_url: https://docs.vbc.ac.at/business-administration/sap/prisma-browser/index.md
 last_updated: '2026-10-09'
 section: Business administration
 audience:
@@ -28,7 +28,7 @@ You need:
 - your Boehringer Ingelheim email address and password
 - the authentication method set up for your Boehringer Ingelheim account
 
-For screenshots and details of the following steps, see the [Boehringer Ingelheim Prisma Browser setup guide](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/assets/prisma-browser/set-up-prisma-browser.pdf>) (PDF, 7 pages, 2.5 MB).
+For screenshots and details of the following steps, see the [Boehringer Ingelheim Prisma Browser setup guide](<https://docs.vbc.ac.at/business-administration/sap/assets/prisma-browser/set-up-prisma-browser.pdf>) (PDF, 7 pages, 2.5 MB).
 
 ## Install Prisma Browser
 
@@ -72,4 +72,4 @@ Some websites are blocked by default. If you need a blocked website for work, se
 
 ## Get help
 
-For help with Prisma Browser, use the support options listed at the end of the [Prisma Browser setup guide](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/assets/prisma-browser/set-up-prisma-browser.pdf>).
+For help with Prisma Browser, use the support options listed at the end of the [Prisma Browser setup guide](<https://docs.vbc.ac.at/business-administration/sap/assets/prisma-browser/set-up-prisma-browser.pdf>).

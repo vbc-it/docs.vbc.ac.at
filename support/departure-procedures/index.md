@@ -1,8 +1,8 @@
 ---
 title: VBC campus departure procedures
 description: Prepare account, data, and IT service changes when leaving the VBC campus.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/support/departure-procedures/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/support/departure-procedures/index.md
+canonical_url: https://docs.vbc.ac.at/support/departure-procedures/
+markdown_url: https://docs.vbc.ac.at/support/departure-procedures/index.md
 last_updated: '2026-06-19'
 section: Support
 audience:

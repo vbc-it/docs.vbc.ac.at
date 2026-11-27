@@ -1,8 +1,8 @@
 ---
 title: Set up SSH access
 description: Set up certificate-based SSH access for VBC systems and choose the appropriate access route.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/
+markdown_url: https://docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md
 last_updated: '2026-11-11'
 section: Research computing
 audience:
@@ -23,17 +23,17 @@ status: current
 >
 > **Connecting to CBE.next?**
 >
-> Use [Access CBE.next with SSH](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>) instead. It has the complete setup for CBE.next, from start to finish.
+> Use [Access CBE.next with SSH](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>) instead. It has the complete setup for CBE.next, from start to finish.
 
 Upstream documentation (external): [step CLI](<https://smallstep.com/docs/step-cli/>).
 
-This page sets up SSH for the other VBC systems, such as the [internal service hosts](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/internal-jump-host/index.md>). VBC systems accept only short-lived SSH certificates and registered [hardware keys](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-hardware-keys/index.md>), no passwords or keys in `~/.ssh/authorized_keys`. `step ssh login` gets a certificate and puts it into your SSH agent. SSH then uses it automatically. [How SSH certificates work](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-certificates-explained/index.md>) explains the details.
+This page sets up SSH for the other VBC systems, such as the [internal service hosts](<https://docs.vbc.ac.at/research-computing/internal-jump-host/index.md>). VBC systems accept only short-lived SSH certificates and registered [hardware keys](<https://docs.vbc.ac.at/research-computing/ssh-hardware-keys/index.md>), no passwords or keys in `~/.ssh/authorized_keys`. `step ssh login` gets a certificate and puts it into your SSH agent. SSH then uses it automatically. [How SSH certificates work](<https://docs.vbc.ac.at/research-computing/ssh-certificates-explained/index.md>) explains the details.
 
 > [!WARNING]
 >
 > **Never accept a host key prompt**
 >
-> SSH never asks you to verify a host key for a VBC host. If it does, stop and see [Troubleshoot SSH access](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md>).
+> SSH never asks you to verify a host key for a VBC host. If it does, stop and see [Troubleshoot SSH access](<https://docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md>).
 
 ---
 
@@ -157,7 +157,7 @@ A successful login ends like this:
 ✔ SSH Agent: yes
 ```
 
-![Browser tab showing "Success — OAuth Request Successful. Look for the token on the command line."](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/assets/ssh-step-ca-login-success.png>)
+![Browser tab showing "Success — OAuth Request Successful. Look for the token on the command line."](<https://docs.vbc.ac.at/research-computing/assets/ssh-step-ca-login-success.png>)
 
 External users enter their user principal name (UPN) `firstname.lastname@services.vbc.ac.at` on the Microsoft sign-in page, not their email address.
 
@@ -167,8 +167,8 @@ The certificate is valid for 16 hours. Then connect as the guide for your destin
 
 | Destination | Guide |
 | --- | --- |
-| CBE.next | [Access CBE.next with SSH](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>) |
-| An approved internal core-facility service host | [Access internal service systems](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/internal-jump-host/index.md>) |
+| CBE.next | [Access CBE.next with SSH](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>) |
+| An approved internal core-facility service host | [Access internal service systems](<https://docs.vbc.ac.at/research-computing/internal-jump-host/index.md>) |
 
 Jump hosts only forward connections: your VBC account must be in a group that may reach the target, and you get no shell on the jump host itself.
 

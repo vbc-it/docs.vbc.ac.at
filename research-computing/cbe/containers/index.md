@@ -1,8 +1,8 @@
 ---
 title: Use containers on CBE.next
 description: Run software in containers on CBE.next with Apptainer, from Galaxy BioContainers, the CERN image mirror, and public registries.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/containers/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/containers/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/cbe/containers/
+markdown_url: https://docs.vbc.ac.at/research-computing/cbe/containers/index.md
 last_updated: '2026-10-23'
 section: Research computing
 audience:
@@ -87,7 +87,7 @@ apptainer exec --nv image.sif nvidia-smi
 >
 > **Do not use `--cleanenv` on GPU nodes**
 >
-> The option removes `CUDA_VISIBLE_DEVICES` from the container. See [GPU jobs](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md>) for details and the workaround.
+> The option removes `CUDA_VISIBLE_DEVICES` from the container. See [GPU jobs](<https://docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md>) for details and the workaround.
 
 ## Use your own image
 
@@ -170,4 +170,4 @@ Apptainer runs images from any OCI registry, such as Docker Hub, GitHub, or Quay
 apptainer pull my-tool_1.0.sif docker://<registry>/<namespace>/my-tool:1.0
 ```
 
-IT can build images for you from a Git repository. See [Singularity image builds](<https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/build-automation/singularity-image-builds/index.md>) and [Docker image builds](<https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/build-automation/docker-image-builds/index.md>).
+IT can build images for you from a Git repository. See [Singularity image builds](<https://docs.vbc.ac.at/hosting-publishing/build-automation/singularity-image-builds/index.md>) and [Docker image builds](<https://docs.vbc.ac.at/hosting-publishing/build-automation/docker-image-builds/index.md>).

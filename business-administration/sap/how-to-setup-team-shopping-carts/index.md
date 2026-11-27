@@ -1,8 +1,8 @@
 ---
 title: Set up team shopping carts
 description: Configure SAP team shopping carts so a substitute can view selected carts.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/how-to-setup-team-shopping-carts/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/how-to-setup-team-shopping-carts/index.md
+canonical_url: https://docs.vbc.ac.at/business-administration/sap/how-to-setup-team-shopping-carts/
+markdown_url: https://docs.vbc.ac.at/business-administration/sap/how-to-setup-team-shopping-carts/index.md
 last_updated: '2026-11-25'
 section: Business administration
 audience:
@@ -29,13 +29,13 @@ Select a screenshot to open it at full size. The screenshots show an example fro
 4. Click **Check** to validate the data.
 5. If there is no error, click **Save**.
 
-[![myGBS Personalization page in edit mode with substitute user ID X00000RE01, Team Purchasing selected, and validity dates](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image.png>)
+[![myGBS Personalization page in edit mode with substitute user ID X00000RE01, Team Purchasing selected, and validity dates](<https://docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image.png>)](<https://docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image.png>)
 
 Figure 1: Add the substitute in myGBS Personalization
 
 After you save, the substitute appears under **I am substituted by**.
 
-[![myGBS Personalization page in display mode listing X00000RE01 under I am substituted by](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image-2.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image-2.png>)
+[![myGBS Personalization page in display mode listing X00000RE01 under I am substituted by](<https://docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image-2.png>)](<https://docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image-2.png>)
 
 Figure 2: The saved substitution under "I am substituted by"
 
@@ -43,7 +43,7 @@ Figure 2: The saved substitution under "I am substituted by"
 
 In the substitute's own **Personalization** settings, your user ID now appears under **I am substitute of**.
 
-[![I am substitute of table listing user X00000RE03 with Team Purchasing selected](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image-3.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image-3.png>)
+[![I am substitute of table listing user X00000RE03 with Team Purchasing selected](<https://docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image-3.png>)](<https://docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image-3.png>)
 
 Figure 3: The substitute sees your user ID under "I am substitute of"
 
@@ -55,7 +55,7 @@ Only carts that you explicitly share are visible to your substitute.
 2. Under **General Data**, select **Make available to my purchasing substitutes**.
 3. Save or order the shopping cart.
 
-[![Create Shopping Cart page for cart 10000001 with Make available to my purchasing substitutes selected](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image-4.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image-4.png>)
+[![Create Shopping Cart page for cart 10000001 with Make available to my purchasing substitutes selected](<https://docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image-4.png>)](<https://docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image-4.png>)
 
 Figure 4: Share a shopping cart with your purchasing substitutes
 
@@ -63,6 +63,6 @@ Figure 4: Share a shopping cart with your purchasing substitutes
 
 Your substitute can now open the **Team Carts last 30 days** tab on their myGBS home page to see the shared carts.
 
-[![myGBS home page with the Team Carts last 30 days tab listing shopping cart 10000001](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image-5.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image-5.png>)
+[![myGBS home page with the Team Carts last 30 days tab listing shopping cart 10000001](<https://docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image-5.png>)](<https://docs.vbc.ac.at/business-administration/sap/assets/how-to-setup-team-shopping-carts/Legacy-image-5.png>)
 
 Figure 5: Shared carts on the "Team Carts last 30 days" tab

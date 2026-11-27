@@ -1,8 +1,8 @@
 ---
 title: Dropbox Business
 description: Set up and use Dropbox Business for institute-supported file synchronization and sharing.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/dropbox-business/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/dropbox-business/index.md
+canonical_url: https://docs.vbc.ac.at/campus-services/dropbox-business/
+markdown_url: https://docs.vbc.ac.at/campus-services/dropbox-business/index.md
 last_updated: '2026-06-19'
 section: Campus services
 audience:
@@ -46,13 +46,13 @@ Before you can access your Dropbox Business account, complete these steps:
 
 1. **Accept the Dropbox invitation** When your group is eligible for the VBC Dropbox Business account, you receive an email with an invitation link to **Join your team**.
 
-[![Dropbox invitation email with Join your team link](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/dropbox-business/dp-1.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/dropbox-business/dp-1.png>)
+[![Dropbox invitation email with Join your team link](<https://docs.vbc.ac.at/campus-services/assets/dropbox-business/dp-1.png>)](<https://docs.vbc.ac.at/campus-services/assets/dropbox-business/dp-1.png>)
 
 Dropbox invitation email with the Join your team link
 
 Next, create a Dropbox Business account.
 
-[![Dropbox Business account creation form](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/dropbox-business/dp-2.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/dropbox-business/dp-2.png>)
+[![Dropbox Business account creation form](<https://docs.vbc.ac.at/campus-services/assets/dropbox-business/dp-2.png>)](<https://docs.vbc.ac.at/campus-services/assets/dropbox-business/dp-2.png>)
 
 Dropbox Business account creation form
 
@@ -61,10 +61,10 @@ Dropbox Business account creation form
 
 Your personal link code is displayed on a webpage. Copy this code, paste it into the Dropbox client window, and select **Submit**.
 
-[![Dropbox client window with link code entry field](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/dropbox-business/dp-4.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/dropbox-business/dp-4.png>)
+[![Dropbox client window with link code entry field](<https://docs.vbc.ac.at/campus-services/assets/dropbox-business/dp-4.png>)](<https://docs.vbc.ac.at/campus-services/assets/dropbox-business/dp-4.png>)
 
 Dropbox client window with link code entry field
 
-[![Webpage displaying personal Dropbox link code to copy into client](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/dropbox-business/dp-5.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/dropbox-business/dp-5.png>)
+[![Webpage displaying personal Dropbox link code to copy into client](<https://docs.vbc.ac.at/campus-services/assets/dropbox-business/dp-5.png>)](<https://docs.vbc.ac.at/campus-services/assets/dropbox-business/dp-5.png>)
 
 Webpage displaying personal Dropbox link code to copy into client

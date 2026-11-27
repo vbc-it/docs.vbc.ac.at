@@ -1,8 +1,8 @@
 ---
 title: CryoSPARC
 description: Configure CryoSPARC CBE.next lane jobs and tune resource requests.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/services/cryosparc/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/services/cryosparc/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/services/cryosparc/
+markdown_url: https://docs.vbc.ac.at/research-computing/services/cryosparc/index.md
 last_updated: '2026-10-13'
 section: Research computing
 audience:
@@ -99,5 +99,5 @@ Include the following information when available:
 
 ## Related pages
 
-- [Submit and manage Slurm jobs on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>)
-- [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>)
+- [Submit and manage Slurm jobs on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>)
+- [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>)

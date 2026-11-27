@@ -1,8 +1,8 @@
 ---
 title: Access CBE.next with SSH
 description: Set up SSH on a managed or personal device and connect to CBE.next, on the campus network and from anywhere else.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/
+markdown_url: https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md
 last_updated: '2026-11-19'
 section: Research computing
 audience:
@@ -21,7 +21,7 @@ status: current
 
 Upstream documentation (external): [step CLI](<https://smallstep.com/docs/step-cli/>).
 
-CBE.next accepts only short-lived SSH certificates and registered [hardware keys](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-hardware-keys/index.md>), no passwords or keys in `~/.ssh/authorized_keys`. `step ssh login` gets a certificate that is valid for 16 hours and puts it into your SSH agent. SSH then uses it automatically.
+CBE.next accepts only short-lived SSH certificates and registered [hardware keys](<https://docs.vbc.ac.at/research-computing/ssh-hardware-keys/index.md>), no passwords or keys in `~/.ssh/authorized_keys`. `step ssh login` gets a certificate that is valid for 16 hours and puts it into your SSH agent. SSH then uses it automatically.
 
 Follow the section for your device: [Managed device](<#managed-device>) (set up by VBC IT) or [Personal or unmanaged device](<#personal-or-unmanaged-device>).
 
@@ -216,12 +216,12 @@ ssh cbe.next
 
 ## Good to know
 
-- **External users:** when `step ssh login` opens the Microsoft sign-in page, enter your user principal name (UPN) `firstname.lastname@services.vbc.ac.at`, not your email address. See [Onboarding information for external research computing users](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/external-research-computing-users/index.md>).
+- **External users:** when `step ssh login` opens the Microsoft sign-in page, enter your user principal name (UPN) `firstname.lastname@services.vbc.ac.at`, not your email address. See [Onboarding information for external research computing users](<https://docs.vbc.ac.at/getting-started/external-research-computing-users/index.md>).
 - **Did it work?** A successful `step ssh login` ends with `✔ CA` and `✔ SSH Agent: yes`. The browser page only confirms your Microsoft sign-in. If a valid certificate is already in your agent, `step` only says that the key `is already present in the SSH agent`.
 - **Renew:** run `step ssh login` again when the certificate expires after 16 hours. `ssh-add -l` lists it with the comment `vbc-cbe`.
 - **Graphical applications:** add `-Y`, for example `ssh -Y cbe.next`.
-- **Hardware keys:** to register one, ask in the CBE.next MS Teams channel or open a support ticket. See [Use hardware keys for SSH](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-hardware-keys/index.md>).
-- **Other clusters:** if you also use `step` for MUSICA/ASC, switch between them as described in [Context switching](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md#context-switching>).
-- **Problems:** see [SSH access fails](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md#ssh-access-fails>).
+- **Hardware keys:** to register one, ask in the CBE.next MS Teams channel or open a support ticket. See [Use hardware keys for SSH](<https://docs.vbc.ac.at/research-computing/ssh-hardware-keys/index.md>).
+- **Other clusters:** if you also use `step` for MUSICA/ASC, switch between them as described in [Context switching](<https://docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md#context-switching>).
+- **Problems:** see [SSH access fails](<https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md#ssh-access-fails>).
 
-Next: run your first job with the [CBE.next quick start](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/quick-start/index.md#2-inspect-the-scheduler-and-software>).
+Next: run your first job with the [CBE.next quick start](<https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md#2-inspect-the-scheduler-and-software>).

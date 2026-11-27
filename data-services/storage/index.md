@@ -1,8 +1,8 @@
 ---
 title: Storage
 description: Understand campus storage services, group folders, archive options, and access methods.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage/index.md
+canonical_url: https://docs.vbc.ac.at/data-services/storage/
+markdown_url: https://docs.vbc.ac.at/data-services/storage/index.md
 last_updated: '2026-10-22'
 section: Data services
 audience:
@@ -24,7 +24,7 @@ GMI, IMP, IMBA, and VBCF share a common storage system. This page provides an ov
 
 Your group directory (`\\storage.vbc.ac.at\groups\[group]`) is the primary storage location on campus. It is accessible from both the HPC cluster (CBE.next) and end-user devices on campus.
 
-Use the group directory for permanent storage of research data. Most groups organise it in the same way, see [Group folder structure](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/group-folder-structure/index.md>). Access is restricted to members of your group by default, see [Permissions on group folders](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/group-folder-permissions/index.md>). To keep the storage fast, follow the recommendations for [files and folders](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage-best-practices/index.md>). This directory is backed up regularly, with historical data available for the past 180 days. The available storage capacity is determined by your group membership. View your current quota and usage in the [storage quota overview](<https://apps.vbc.ac.at/quotas/>).
+Use the group directory for permanent storage of research data. Most groups organise it in the same way, see [Group folder structure](<https://docs.vbc.ac.at/data-services/group-folder-structure/index.md>). Access is restricted to members of your group by default, see [Permissions on group folders](<https://docs.vbc.ac.at/data-services/group-folder-permissions/index.md>). To keep the storage fast, follow the recommendations for [files and folders](<https://docs.vbc.ac.at/data-services/storage-best-practices/index.md>). This directory is backed up regularly, with historical data available for the past 180 days. The available storage capacity is determined by your group membership. View your current quota and usage in the [storage quota overview](<https://apps.vbc.ac.at/quotas/>).
 
 ### Data exchange
 
@@ -59,7 +59,7 @@ Replace `[group]` with the name of your group folder.
 
 #### macOS
 
-In Finder, select **Go** > **Connect to Server**, enter the path, and select **Connect**. For connection settings and troubleshooting, see [Storage on macOS](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/accessing-storage-vbc-ac-at-from-apple-computer/index.md>).
+In Finder, select **Go** > **Connect to Server**, enter the path, and select **Connect**. For connection settings and troubleshooting, see [Storage on macOS](<https://docs.vbc.ac.at/data-services/accessing-storage-vbc-ac-at-from-apple-computer/index.md>).
 
 | Location | Path |
 | --- | --- |
@@ -88,6 +88,6 @@ On CBE.next, the storage is mounted directly. Use these paths in the shell and i
 >
 > **For cluster jobs: use /scratch, the fastest storage on campus**
 >
-> `/scratch` on CBE.next is the highest-performance filesystem on campus. It is an all-flash parallel filesystem that every cluster node reaches over a fast network. Copy the input data of your compute jobs to `/scratch` before they run: jobs that read and write there can run significantly faster than jobs that work directly on the group folder. See [Stage a job safely](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md#stage-a-job-safely>).
+> `/scratch` on CBE.next is the highest-performance filesystem on campus. It is an all-flash parallel filesystem that every cluster node reaches over a fast network. Copy the input data of your compute jobs to `/scratch` before they run: jobs that read and write there can run significantly faster than jobs that work directly on the group folder. See [Stage a job safely](<https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md#stage-a-job-safely>).
 >
 > Files on `/scratch` are deleted after 28 days. Copy your results back to your group folder. Do not confuse `/scratch` with `/scratch` on the legacy CBE, which is now `/clustertmp`.

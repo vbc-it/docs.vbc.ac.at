@@ -1,8 +1,8 @@
 ---
 title: SAGE DPW time tracking
 description: Record your vacation, sick leave, overtime, hazard allowance time, and project time in SAGE DPW Web Access.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sage-dpw/time-tracking/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sage-dpw/time-tracking/index.md
+canonical_url: https://docs.vbc.ac.at/business-administration/sage-dpw/time-tracking/
+markdown_url: https://docs.vbc.ac.at/business-administration/sage-dpw/time-tracking/index.md
 last_updated: '2026-10-14'
 section: Business administration
 audience:

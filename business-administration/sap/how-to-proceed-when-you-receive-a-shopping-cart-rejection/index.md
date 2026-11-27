@@ -1,8 +1,8 @@
 ---
 title: How to proceed when you receive a Shopping Cart rejection
 description: Review and resubmit a rejected shopping cart through the cockpit interface.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/how-to-proceed-when-you-receive-a-shopping-cart-rejection/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/how-to-proceed-when-you-receive-a-shopping-cart-rejection/index.md
+canonical_url: https://docs.vbc.ac.at/business-administration/sap/how-to-proceed-when-you-receive-a-shopping-cart-rejection/
+markdown_url: https://docs.vbc.ac.at/business-administration/sap/how-to-proceed-when-you-receive-a-shopping-cart-rejection/index.md
 last_updated: '2026-10-09'
 section: Business administration
 audience:

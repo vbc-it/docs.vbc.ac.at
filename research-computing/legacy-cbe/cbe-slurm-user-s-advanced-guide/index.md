@@ -1,8 +1,8 @@
 ---
 title: 'Legacy CBE: Slurm reference'
 description: Legacy CBE partitions, QOS, and node types, for translating old job scripts to CBE.next.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/legacy-cbe/cbe-slurm-user-s-advanced-guide/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/legacy-cbe/cbe-slurm-user-s-advanced-guide/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/legacy-cbe/cbe-slurm-user-s-advanced-guide/
+markdown_url: https://docs.vbc.ac.at/research-computing/legacy-cbe/cbe-slurm-user-s-advanced-guide/index.md
 last_updated: '2026-11-11'
 section: Research computing
 audience:
@@ -23,8 +23,8 @@ status: legacy
 >
 > This page describes legacy CBE, the previous HPC cluster. It accepts no new users and shuts down on 2026-12-18.
 >
-> - **New users:** start on [CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/index.md>).
-> - **Existing users:** move your data, software, and job scripts with [Migrate from CBE to CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>) before the shutdown date.
+> - **New users:** start on [CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/index.md>).
+> - **Existing users:** move your data, software, and job scripts with [Migrate from CBE to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>) before the shutdown date.
 
 This page records how legacy CBE was configured so you can translate existing job scripts.
 
@@ -66,6 +66,6 @@ Always set `--time` accurately. It helps the scheduler start your job sooner.
 
 ## On CBE.next
 
-- CBE.next has the partitions `c` (default), `g`, and `m`. Use `m` for high-memory jobs. GPU jobs request B200, A100, or RTX 6000 GPUs or MIG slices by their CBE.next type names; P100 and V100 GPUs are not part of CBE.next. See [GPU jobs](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md>).
-- Replace QOS and time-limit settings as described in [Migrate from CBE to CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>).
-- For current Slurm usage and utilities such as `jobinfo`, see [Slurm jobs](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>). For hardware and limits, see [Cluster resources](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md>).
+- CBE.next has the partitions `c` (default), `g`, and `m`. Use `m` for high-memory jobs. GPU jobs request B200, A100, or RTX 6000 GPUs or MIG slices by their CBE.next type names; P100 and V100 GPUs are not part of CBE.next. See [GPU jobs](<https://docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md>).
+- Replace QOS and time-limit settings as described in [Migrate from CBE to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>).
+- For current Slurm usage and utilities such as `jobinfo`, see [Slurm jobs](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>). For hardware and limits, see [Cluster resources](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md>).

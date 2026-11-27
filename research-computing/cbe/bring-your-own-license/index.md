@@ -1,8 +1,8 @@
 ---
 title: Bring your own software license
 description: Use proprietary software such as MATLAB on CBE.next with your own license file or license server.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/bring-your-own-license/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/bring-your-own-license/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/cbe/bring-your-own-license/
+markdown_url: https://docs.vbc.ac.at/research-computing/cbe/bring-your-own-license/index.md
 last_updated: '2026-10-13'
 section: Research computing
 audience:
@@ -23,7 +23,7 @@ CBE.next provides free and open source software, but not every task can be handl
 
 You need:
 
-- a CBE.next account (see [CBE.next quick start](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/quick-start/index.md>));
+- a CBE.next account (see [CBE.next quick start](<https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md>));
 - a license file or a license server that you can use from the cluster; and
 - an installation of the software that runs on CBE.next, which you provide yourself or as a container.
 
@@ -31,7 +31,7 @@ You need:
 >
 > **No MATLAB module is installed**
 >
-> CBE.next currently has no MATLAB module. Install MATLAB in your home or group directory, or run it from a container image, as described in [Use software on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/containers/index.md>). Check that your license terms allow this use.
+> CBE.next currently has no MATLAB module. Install MATLAB in your home or group directory, or run it from a container image, as described in [Use software on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/containers/index.md>). Check that your license terms allow this use.
 
 ## Make the license server reachable
 

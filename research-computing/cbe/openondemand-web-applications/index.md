@@ -1,8 +1,8 @@
 ---
 title: OpenOnDemand web applications
 description: Access CBE.next web applications, shell sessions, and filesystem tools through OpenOnDemand.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/
+markdown_url: https://docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md
 last_updated: '2026-11-11'
 section: Research computing
 audience:
@@ -25,7 +25,7 @@ Open [OpenOnDemand for CBE.next](<https://ood.cbenext.vbc.ac.at/>) in your brows
 
 ## Choose OpenOnDemand or SSH
 
-Use OpenOnDemand for browser-based file access, a shell, notebooks, RStudio, VS Code, and a remote desktop in the browser. Use [SSH access](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>) for scripted command-line work, file-transfer tools, and terminal workflows that do not need a browser.
+Use OpenOnDemand for browser-based file access, a shell, notebooks, RStudio, VS Code, and a remote desktop in the browser. Use [SSH access](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>) for scripted command-line work, file-transfer tools, and terminal workflows that do not need a browser.
 
 ## Available applications
 
@@ -46,12 +46,12 @@ The form asks for:
 - **Mode:** JupyterLab (default) or Jupyter Notebook.
 - **Extra Jupyter arguments:** optional command-line arguments for the Jupyter server.
 - **Root Directory:** the project directory where Jupyter starts. It defaults to your home directory.
-- **Partition:** `c` for CPU, `g` for GPU, or `m` for high memory; see [partitions](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#partitions-time-limits-and-qos>).
+- **Partition:** `c` for CPU, `g` for GPU, or `m` for high memory; see [partitions](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#partitions-time-limits-and-qos>).
 - **Number of hours** and **Number of cores:** the runtime and CPU count of the Slurm job.
-- **Resources:** `None` for no GPU, `Any gpu`, or one [GPU type](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md#gpu-types>), such as `nvidia_b200` for a whole B200 or `nvidia_b200_1g.23gb` for a B200 MIG slice (23 GB). Each entry shows the largest count per node and the partitions that have it. `Any gpu` takes whichever GPU is free first, which can be a MIG slice. Set **Resource count** to the number of devices.
+- **Resources:** `None` for no GPU, `Any gpu`, or one [GPU type](<https://docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md#gpu-types>), such as `nvidia_b200` for a whole B200 or `nvidia_b200_1g.23gb` for a B200 MIG slice (23 GB). Each entry shows the largest count per node and the partitions that have it. `Any gpu` takes whichever GPU is free first, which can be a MIG slice. Set **Resource count** to the number of devices.
 - **Node name:** optional; leave it empty so Slurm picks the next available node.
 
-[![Resource fields of the Jupyter launch form: partition, hours, cores, resources, resource count, and node name, and a Launch button](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/assets/openondemand/ood-jupyter-form-resources.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/assets/openondemand/ood-jupyter-form.png>)
+[![Resource fields of the Jupyter launch form: partition, hours, cores, resources, resource count, and node name, and a Launch button](<https://docs.vbc.ac.at/research-computing/cbe/assets/openondemand/ood-jupyter-form-resources.png>)](<https://docs.vbc.ac.at/research-computing/cbe/assets/openondemand/ood-jupyter-form.png>)
 
 The resource fields of the Jupyter launch form with their default values. Select the image to see the full form.
 
@@ -81,7 +81,7 @@ Bonsai-scout shows a tree reconstructed with Bonsai and lets you explore it inte
 
 After you sign in, the dashboard shows the available applications as tiles:
 
-[![OpenOnDemand dashboard with six application tiles: Remote Desktop, Jupyter Notebook, RStudio, Code Server, ABA, and Bonsai-scout](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/assets/openondemand/ood-dashboard.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/assets/openondemand/ood-dashboard.png>)
+[![OpenOnDemand dashboard with six application tiles: Remote Desktop, Jupyter Notebook, RStudio, Code Server, ABA, and Bonsai-scout](<https://docs.vbc.ac.at/research-computing/cbe/assets/openondemand/ood-dashboard.png>)](<https://docs.vbc.ac.at/research-computing/cbe/assets/openondemand/ood-dashboard.png>)
 
 The OpenOnDemand dashboard with the available applications
 
@@ -92,7 +92,7 @@ The OpenOnDemand dashboard with the available applications
 5. Open the application only after the session card shows **Running** and a **Connect** button.
 6. Save required results to persistent storage and end the session when finished.
 
-[![Running Jupyter session card showing the job ID, host, creation time, remaining time, session ID, a Delete button, and a Connect to Jupyter button](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/assets/openondemand/ood-jupyter-session.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/assets/openondemand/ood-jupyter-session.png>)
+[![Running Jupyter session card showing the job ID, host, creation time, remaining time, session ID, a Delete button, and a Connect to Jupyter button](<https://docs.vbc.ac.at/research-computing/cbe/assets/openondemand/ood-jupyter-session.png>)](<https://docs.vbc.ac.at/research-computing/cbe/assets/openondemand/ood-jupyter-session.png>)
 
 A running Jupyter session in My Interactive Sessions
 
@@ -104,7 +104,7 @@ Available applications and resource choices can change. Use the values presented
 >
 > The email option on some forms has no effect, because CBE.next sends no email. Watch the session card in the portal instead.
 
-OpenOnDemand submits every session to the [interactive QOS](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-qos>) and, on partitions `c` and `g`, to the [interactive reservation](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-reservation>). Sessions start quickly because the QOS has the highest priority on the cluster, but together with your `salloc` sessions you can run at most 5 sessions, 48 CPUs, 2 GPUs, and 1,000 GB memory at a time, each for up to 12 hours. Sessions on the partition `m` need at least 128 GB memory; see [Submission rules](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#submission-rules>).
+OpenOnDemand submits every session to the [interactive QOS](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-qos>) and, on partitions `c` and `g`, to the [interactive reservation](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-reservation>). Sessions start quickly because the QOS has the highest priority on the cluster, but together with your `salloc` sessions you can run at most 5 sessions, 48 CPUs, 2 GPUs, and 1,000 GB memory at a time, each for up to 12 hours. Sessions on the partition `m` need at least 128 GB memory; see [Submission rules](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#submission-rules>).
 
 > [!WARNING]
 >
@@ -114,7 +114,7 @@ OpenOnDemand submits every session to the [interactive QOS](<https://vbc-it.gith
 
 ## Files and working directories
 
-The file browser and applications can expose only storage available to the CBE.next environment and your account. Choose a working directory according to [CBE.next storage guidance](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md>); do not treat temporary storage as the only copy of important data.
+The file browser and applications can expose only storage available to the CBE.next environment and your account. Choose a working directory according to [CBE.next storage guidance](<https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md>); do not treat temporary storage as the only copy of important data.
 
 ## Add a custom Jupyter kernel
 
@@ -144,7 +144,7 @@ Keep the virtual environment in your home or group directory. Files on `/scratch
 
 ### Use a conda environment as a kernel
 
-Install `ipykernel` into the [conda environment](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/python-and-conda/index.md#conda-environments>) and register it the same way:
+Install `ipykernel` into the [conda environment](<https://docs.vbc.ac.at/research-computing/cbe/python-and-conda/index.md#conda-environments>) and register it the same way:
 
 ```bash
 conda install -n my-analysis ipykernel
@@ -166,7 +166,7 @@ To run a notebook inside a container, create a kernel specification that starts 
 }
 ```
 
-The image must contain `ipykernel`. Add `--nv` after `exec` for GPU sessions. See [Containers](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/containers/index.md>).
+The image must contain `ipykernel`. Add `--nv` after `exec` for GPU sessions. See [Containers](<https://docs.vbc.ac.at/research-computing/cbe/containers/index.md>).
 
 ## Develop your own applications
 
@@ -209,12 +209,12 @@ App development is enabled for every CBE.next account. You do not need to reques
    For a complete CBE.next application to compare with, see the source of the portal's own [Jupyter application](<https://github.com/CLIP-HPC/bc_osc_jupyter/tree/cbe>) (branch `cbe`).
 3. Reload the portal. The **Develop** menu appears in the top bar as soon as `~/ondemand/dev` exists. It shows only a `</>` icon, without a label. Open **Develop** \> **My Sandbox Apps (Development)** and launch your application.
 
-   [![Open Develop menu, shown as a code icon in the top bar, with the items Restart Web Server, Developer Documentation, and My Sandbox Apps (Development)](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/assets/openondemand/ood-develop-menu.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/assets/openondemand/ood-develop-menu.png>)
+   [![Open Develop menu, shown as a code icon in the top bar, with the items Restart Web Server, Developer Documentation, and My Sandbox Apps (Development)](<https://docs.vbc.ac.at/research-computing/cbe/assets/openondemand/ood-develop-menu.png>)](<https://docs.vbc.ac.at/research-computing/cbe/assets/openondemand/ood-develop-menu.png>)
 
    The Develop menu in the top bar of the portal
 4. Change the files, then reload the form to test the change. If you add a new application directory or change `manifest.yml` and the portal does not show it, select **Develop** \> **Restart Web Server**. The portal caches the list of applications for up to 6 hours.
 
-Every launch submits a real Slurm job, so test with small resource requests. Sandbox sessions run in the same [interactive QOS](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-qos>) as the built-in applications and count towards the same limits.
+Every launch submits a real Slurm job, so test with small resource requests. Sandbox sessions run in the same [interactive QOS](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-qos>) as the built-in applications and count towards the same limits.
 
 To tell your sessions apart in job accounting, set a job name and a `--wckey` in `submit.yml.erb`, as the built-in applications do:
 
@@ -247,4 +247,4 @@ The OpenOnDemand documentation covers every file and option in detail:
 - Confirm that the selected working directory exists and is writable.
 - End failed sessions before retrying.
 
-If the log does not explain the problem, follow [CBE.next troubleshooting and support](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>).
+If the log does not explain the problem, follow [CBE.next troubleshooting and support](<https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>).

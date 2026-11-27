@@ -1,8 +1,8 @@
 ---
 title: Email
 description: Use campus email with Outlook or another supported client, and find the campus email lists.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/email/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/email/index.md
+canonical_url: https://docs.vbc.ac.at/campus-services/email/
+markdown_url: https://docs.vbc.ac.at/campus-services/email/index.md
 last_updated: '2026-10-16'
 section: Campus services
 audience:

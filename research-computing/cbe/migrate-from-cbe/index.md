@@ -1,8 +1,8 @@
 ---
 title: Migrate from CBE to CBE.next
 description: Ten essential steps to move workloads from the legacy CLIP Batch Environment to CBE.next.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/
+markdown_url: https://docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md
 last_updated: '2026-11-11'
 section: Research computing
 audience:
@@ -41,7 +41,7 @@ Before you start, make sure you have:
 
 An AI assistant with the CLIP-HPC skills can do much of the routine porting for you. Its `cbe-migrate` skill knows the differences between legacy CBE and CBE.next: old login host names, `/scratch-cbe` and other storage paths, partitions, QOS names such as `c_short` or `g_rapid`, GPU types, modules, conda environments, containers, and the move from JupyterHub, RStudio, and XPRA to OpenOnDemand.
 
-Claude Code and Codex with the skills are already installed on the CBE.next login nodes. On your own computer, see [Use AI assistants with CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ai-agent-skills/index.md>). Copy a legacy job script to CBE.next, start `claude` or `codex` in its directory, and ask, for example:
+Claude Code and Codex with the skills are already installed on the CBE.next login nodes. On your own computer, see [Use AI assistants with CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/ai-agent-skills/index.md>). Copy a legacy job script to CBE.next, start `claude` or `codex` in its directory, and ask, for example:
 
 ```text
 Port job.sbatch from legacy CBE to CBE.next and explain each change.
@@ -75,7 +75,7 @@ This inventory becomes your migration checklist and helps you avoid moving only 
 
 ## 2\. Set up CBE.next SSH access
 
-CBE.next uses short-lived SSH certificates instead of passwords. Set up your device and connect as described in [Access CBE.next with SSH](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>). It covers managed and unmanaged devices, on the campus network and from anywhere else.
+CBE.next uses short-lived SSH certificates instead of passwords. Set up your device and connect as described in [Access CBE.next with SSH](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>). It covers managed and unmanaged devices, on the campus network and from anywhere else.
 
 ## 3\. Replace old login hostnames
 
@@ -159,7 +159,7 @@ For each workflow, decide where each data class belongs:
 >
 > Files on `/scratch` are deleted after 28 days. Do not use scratch as the only copy of important data.
 
-See [Choose storage and transfer data](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md>) for the details of each filesystem.
+See [Choose storage and transfer data](<https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md>) for the details of each filesystem.
 
 ## 5\. Move only the data you still need
 
@@ -198,7 +198,7 @@ The command copies nothing. It compares the file contents by checksum and lists 
 
 Remove the staged copy from `/clustertmp` when you are done, because it is a shared area. For data that belongs to your group, stage it in `/groups/<group>` instead. Keep data that you copy from `/scratch-cbe` on `/scratch` only while you work with it, and remember the 28-day deletion.
 
-For large transfers, run `rsync` inside a batch job and not on a login node. See [Choose storage and transfer data](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md>) for more transfer methods. If you are unsure which transfer path is appropriate, ask in the CBE.next MS Teams channel before moving multi-terabyte datasets.
+For large transfers, run `rsync` inside a batch job and not on a login node. See [Choose storage and transfer data](<https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md>) for more transfer methods. If you are unsure which transfer path is appropriate, ask in the CBE.next MS Teams channel before moving multi-terabyte datasets.
 
 ## 6\. Rebuild your software environment
 
@@ -226,9 +226,9 @@ conda env export -n my-analysis --from-history > environment.yml
 conda env create -n my-analysis -f environment.yml
 ```
 
-If `environment.yml` lists the `defaults` channel, replace it with `conda-forge` first. If you installed your own Anaconda or Miniconda on legacy CBE, do not copy it to CBE.next: use the provided Miniforge instead. See [Conda environments](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/python-and-conda/index.md#conda-environments>) for why Anaconda and Miniconda must not be used, the other export formats, and using environments in jobs.
+If `environment.yml` lists the `defaults` channel, replace it with `conda-forge` first. If you installed your own Anaconda or Miniconda on legacy CBE, do not copy it to CBE.next: use the provided Miniforge instead. See [Conda environments](<https://docs.vbc.ac.at/research-computing/cbe/python-and-conda/index.md#conda-environments>) for why Anaconda and Miniconda must not be used, the other export formats, and using environments in jobs.
 
-See [Use software on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md>) for the CBE.next software environment entry point.
+See [Use software on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md>) for the CBE.next software environment entry point.
 
 > [!NOTE]
 >
@@ -260,13 +260,13 @@ Map legacy partitions and quality of service (QOS) settings like this:
 | --- | --- |
 | Partition `c` | Partition `c` (the default). |
 | Partition `m` | Partition `m`, with four high-memory nodes and about 7.9 TB of RAM each. Batch jobs must request at least 200 GB (204,800 MB) per node with `--mem`, interactive sessions at least 128 GB; scripts with a smaller or no memory request are rejected. |
-| Partition `g` | Partition `g`. Request GPUs by their CBE.next type, for example `--gres=gpu:nvidia_b200:N`, or `--gres=gpu:nvidia_b200_1g.23gb:N` for a GPU slice. The A100 and RTX 6000 nodes move to CBE.next as legacy CBE is retired, with the types `nvidia_a100-sxm4-40gb` and `quadro_rtx_6000`; P100 and V100 GPUs are not part of CBE.next. See [GPU types](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md#gpu-types>). |
-| QOS `c_short`, `m_long`, `g_rapid`, and similar | The same names and run times exist on CBE.next. You can also write `--qos=short`, `--qos=long`, and so on; a submit hook adds the partition prefix. The resource limits per QOS differ from legacy CBE; see [Partitions, time limits, and QOS](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#partitions-time-limits-and-qos>). |
-| QOS `grid_generic` | No direct replacement. Submit grid work through your experiment's framework (CRAB, JAliEn, or gbasf2); the partition `grid` only takes pilot jobs from the compute element. Run local analysis in the partition `c`. See [Grid computing and the Vienna Tier-2](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/grid/index.md>). |
+| Partition `g` | Partition `g`. Request GPUs by their CBE.next type, for example `--gres=gpu:nvidia_b200:N`, or `--gres=gpu:nvidia_b200_1g.23gb:N` for a GPU slice. The A100 and RTX 6000 nodes move to CBE.next as legacy CBE is retired, with the types `nvidia_a100-sxm4-40gb` and `quadro_rtx_6000`; P100 and V100 GPUs are not part of CBE.next. See [GPU types](<https://docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md#gpu-types>). |
+| QOS `c_short`, `m_long`, `g_rapid`, and similar | The same names and run times exist on CBE.next. You can also write `--qos=short`, `--qos=long`, and so on; a submit hook adds the partition prefix. The resource limits per QOS differ from legacy CBE; see [Partitions, time limits, and QOS](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#partitions-time-limits-and-qos>). |
+| QOS `grid_generic` | No direct replacement. Submit grid work through your experiment's framework (CRAB, JAliEn, or gbasf2); the partition `grid` only takes pilot jobs from the compute element. Run local analysis in the partition `c`. See [Grid computing and the Vienna Tier-2](<https://docs.vbc.ac.at/research-computing/cbe/grid/index.md>). |
 
 Keep or adapt your `--qos` options as described above, and always set `--time` within the limit of the QOS.
 
-Mail notifications are disabled on CBE.next. See [Job notifications](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md#job-notifications>) for alternatives.
+Mail notifications are disabled on CBE.next. See [Job notifications](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md#job-notifications>) for alternatives.
 
 Keep the script portable where possible. Prefer generic resource requests over old node names such as `clip-c*`, `clip-g*`, or `clip-m*`.
 
@@ -274,7 +274,7 @@ Keep the script portable where possible. Prefer generic resource requests over o
 
 Legacy CBE offered several interactive access paths, including JupyterHub, RStudio, and XPRA. On CBE.next, OpenOnDemand is the replacement entry point for web-based applications, web shell access, and filesystem access.
 
-Open the [OpenOnDemand web applications](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>) page and test each interactive workflow you use:
+Open the [OpenOnDemand web applications](<https://docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>) page and test each interactive workflow you use:
 
 - Jupyter notebooks or JupyterLab sessions.
 - RStudio sessions.
@@ -282,7 +282,7 @@ Open the [OpenOnDemand web applications](<https://vbc-it.github.io/docs.vbc.ac.a
 - Browser-based file access.
 - Graphical applications in the Remote Desktop, which replaces XPRA.
 
-On CBE.next, `--qos=interactive` is enough to use the interactive reservations `interactive` and `interactive_gpu`; see [Interactive reservation](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-reservation>). Sessions started with `salloc` or `srun --pty bash` end after at most 4 hours. If a workflow depended on an old CBE interactive reservation or XPRA-specific setup, test it from OpenOnDemand before you remove the legacy workflow.
+On CBE.next, `--qos=interactive` is enough to use the interactive reservations `interactive` and `interactive_gpu`; see [Interactive reservation](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-reservation>). Sessions started with `salloc` or `srun --pty bash` end after at most 4 hours. If a workflow depended on an old CBE interactive reservation or XPRA-specific setup, test it from OpenOnDemand before you remove the legacy workflow.
 
 ## 9\. Run small validation jobs first
 
@@ -338,12 +338,12 @@ Work through these steps in order:
 
 ## Related documentation
 
-- [CBE.next overview](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/index.md>)
-- [Access CBE.next with SSH](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>)
-- [OpenOnDemand web applications](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>)
-- [Use software on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md>)
-- [Legacy CBE overview](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/legacy-cbe/index.md>)
-- [Use AI assistants with CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ai-agent-skills/index.md>)
-- [CBE.next workflow](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/workflow/index.md>)
-- [Submit and manage Slurm jobs](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>)
-- [Choose storage and transfer data](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md>)
+- [CBE.next overview](<https://docs.vbc.ac.at/research-computing/cbe/index.md>)
+- [Access CBE.next with SSH](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>)
+- [OpenOnDemand web applications](<https://docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>)
+- [Use software on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md>)
+- [Legacy CBE overview](<https://docs.vbc.ac.at/research-computing/legacy-cbe/index.md>)
+- [Use AI assistants with CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/ai-agent-skills/index.md>)
+- [CBE.next workflow](<https://docs.vbc.ac.at/research-computing/cbe/workflow/index.md>)
+- [Submit and manage Slurm jobs](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>)
+- [Choose storage and transfer data](<https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md>)

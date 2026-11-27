@@ -1,8 +1,8 @@
 ---
 title: Custom software projects
 description: Request custom software development and project support from the IT Department.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/support/custom-software-projects/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/support/custom-software-projects/index.md
+canonical_url: https://docs.vbc.ac.at/support/custom-software-projects/
+markdown_url: https://docs.vbc.ac.at/support/custom-software-projects/index.md
 last_updated: '2026-06-19'
 section: Support
 audience:

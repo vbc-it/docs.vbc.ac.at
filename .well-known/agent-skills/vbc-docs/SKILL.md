@@ -2,7 +2,7 @@
 name: vbc-docs
 description: >-
   Helps an agent answer questions and complete tasks with VBC campus IT
-  documentation at https://vbc-it.github.io/docs.vbc.ac.at: getting started (accounts, MFA,
+  documentation at https://docs.vbc.ac.at: getting started (accounts, MFA,
   network access), campus services, data services (storage, transfer),
   research computing (CBE.next, Slurm, software, storage, legacy CBE),
   business administration (SAP, SAGE DPW), hosting and
@@ -24,16 +24,16 @@ hosting and support.
 
 ## How to find content
 
-1. Fetch `https://vbc-it.github.io/docs.vbc.ac.at/llms.txt`. It lists every page with its
+1. Fetch `https://docs.vbc.ac.at/llms.txt`. It lists every page with its
    title, a one-line description, and its Markdown URL, grouped by section.
 2. Fetch only the pages you need. Every page has a Markdown version at
    `index.md` under its canonical URL:
-   - Canonical HTML: `https://vbc-it.github.io/docs.vbc.ac.at/research-computing/`
-   - Markdown: `https://vbc-it.github.io/docs.vbc.ac.at/research-computing/index.md`
+   - Canonical HTML: `https://docs.vbc.ac.at/research-computing/`
+   - Markdown: `https://docs.vbc.ac.at/research-computing/index.md`
 3. Each Markdown page starts with front matter: `title`, `description`,
    `canonical_url`, `last_updated`, `audience`, `tags`, and `status`
    (`current` or `legacy`). Use these to pick the right page.
-4. `https://vbc-it.github.io/docs.vbc.ac.at/llms-full.txt` contains every page in one file.
+4. `https://docs.vbc.ac.at/llms-full.txt` contains every page in one file.
    Use it only when you need broad context; each page in it starts with its
    source URL and last update.
 
@@ -79,7 +79,7 @@ Work through these steps for any task, not only for questions:
   with a "Not configured yet" note, for example the XRootD and VOMS tools and job
   notifications. Tell the user the feature is not available and offer the
   documented alternative. Do not invent settings. The change notes at
-  `https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/change-notes/index.md`
+  `https://docs.vbc.ac.at/research-computing/cbe/change-notes/index.md`
   announce changes.
 - **Data lifetime.** `/scratch` and `/clustertmp` delete files automatically
   (see the storage pages for the period). Never leave the only copy of
@@ -89,7 +89,7 @@ Work through these steps for any task, not only for questions:
 - **Containers on CBE.next** use Apptainer.
 - **Legacy CBE** is being retired. Point existing users to the migration
   guide at
-  `https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md`.
+  `https://docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md`.
 
 ## Key sections
 
@@ -107,11 +107,11 @@ When the documentation does not cover a problem, or a step fails twice,
 direct the user to support instead of guessing:
 
 - Research computing: the HPC Servicedesk, linked from
-  `https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md`.
-- Everything else: `https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md`.
+  `https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md`.
+- Everything else: `https://docs.vbc.ac.at/support/it-servicedesk/index.md`.
 
 ## Notes
 
 - All pages are publicly accessible without authentication. Internal-only
   operational details are intentionally excluded.
-- When in doubt about a specific page, check `https://vbc-it.github.io/docs.vbc.ac.at/llms.txt` first.
+- When in doubt about a specific page, check `https://docs.vbc.ac.at/llms.txt` first.

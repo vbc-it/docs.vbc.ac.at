@@ -1,8 +1,8 @@
 ---
 title: Troubleshoot CBE.next and get support
 description: Diagnose common CBE.next access, scheduling, software, and storage problems and prepare a useful support request.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/
+markdown_url: https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md
 last_updated: '2026-10-30'
 section: Research computing
 audience:
@@ -29,16 +29,16 @@ Then look up what you see:
 
 | Symptom | Cause | What to do |
 | --- | --- | --- |
-| `Could not resolve hostname cbe.next` | The device has no CBE.next SSH configuration. | Managed device: install the [VBC SSH Certificates package](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md#managed-device>). Personal or unmanaged device: add the [SSH configuration](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md#add-the-cbenext-ssh-configuration>). |
+| `Could not resolve hostname cbe.next` | The device has no CBE.next SSH configuration. | Managed device: install the [VBC SSH Certificates package](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md#managed-device>). Personal or unmanaged device: add the [SSH configuration](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md#add-the-cbenext-ssh-configuration>). |
 | `Could not resolve hostname cbenext.vbc.ac.at` on a managed device | You are outside the campus network. The login node's name only resolves inside it. | Connect through the jump host with `ssh -P vbc-jump-ext cbe.next`. |
-| `Permission denied (publickey)` | Wrong user name, an expired certificate, or no CBE.next access yet. | In the `-v` output, the line `Authenticating to <host>:22 as '<name>'` shows the user name for each host. If it is not your VBC user name, add the `User` entry from [Access CBE.next with SSH](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>). Otherwise renew the certificate (step 1) or check your [account](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/quick-start/index.md#account>). |
-| `step ssh login` does not end with `✔ SSH Agent: yes`, or `ssh-add -l` cannot connect to the agent. | The SSH agent is not running. | See [`ssh-agent` is not running](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md#ssh-agent-is-not-running>). |
-| The connection hangs after several failed attempts. | The jump host blocks your address for a while. | Stop retrying. See [Connection hangs or times out through a jump host](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md#connection-hangs-or-times-out-through-a-jump-host>). |
+| `Permission denied (publickey)` | Wrong user name, an expired certificate, or no CBE.next access yet. | In the `-v` output, the line `Authenticating to <host>:22 as '<name>'` shows the user name for each host. If it is not your VBC user name, add the `User` entry from [Access CBE.next with SSH](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>). Otherwise renew the certificate (step 1) or check your [account](<https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md#account>). |
+| `step ssh login` does not end with `✔ SSH Agent: yes`, or `ssh-add -l` cannot connect to the agent. | The SSH agent is not running. | See [`ssh-agent` is not running](<https://docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md#ssh-agent-is-not-running>). |
+| The connection hangs after several failed attempts. | The jump host blocks your address for a while. | Stop retrying. See [Connection hangs or times out through a jump host](<https://docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md#connection-hangs-or-times-out-through-a-jump-host>). |
 | SSH asks you to accept a host key. | A configuration mismatch or an untrusted path. | **Do not accept it.** Ask in the CBE.next MS Teams channel. |
 
 ### Windows with WSL
 
-A WSL terminal counts as a personal or unmanaged device, also on a managed Windows computer. Set it up inside WSL as described in [Personal or unmanaged device](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md#personal-or-unmanaged-device>), and start an agent there: a certificate in the Windows agent is not visible inside WSL. Or connect from PowerShell or Windows Terminal instead, where the managed configuration applies.
+A WSL terminal counts as a personal or unmanaged device, also on a managed Windows computer. Set it up inside WSL as described in [Personal or unmanaged device](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md#personal-or-unmanaged-device>), and start an agent there: a certificate in the Windows agent is not visible inside WSL. Or connect from PowerShell or Windows Terminal instead, where the managed configuration applies.
 
 ## A job remains pending
 
@@ -47,7 +47,7 @@ squeue -j <job-id> -o "%.18i %.9T %.30R"
 scontrol show job <job-id>
 ```
 
-The reason in the last column tells you what the job waits for. [Submit and manage Slurm jobs](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md#understand-why-a-job-is-pending>) explains each reason and the commands to inspect it. Do not repeatedly resubmit identical jobs.
+The reason in the last column tells you what the job waits for. [Submit and manage Slurm jobs](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md#understand-why-a-job-is-pending>) explains each reason and the commands to inspect it. Do not repeatedly resubmit identical jobs.
 
 ## A job fails
 
@@ -63,7 +63,7 @@ For a combined view of a job, run `jobinfo <job-id>`. To find out whether you re
 
 ### Graphical applications
 
-Do not run graphical applications with X11 forwarding in batch jobs. Use [OpenOnDemand](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>) instead: the Remote Desktop for graphical applications, or Jupyter, RStudio Server, and VS Code in the browser.
+Do not run graphical applications with X11 forwarding in batch jobs. Use [OpenOnDemand](<https://docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>) instead: the Remote Desktop for graphical applications, or Jupyter, RStudio Server, and VS Code in the browser.
 
 ## Inspect a running job on its node
 
@@ -175,7 +175,7 @@ module load <software-name>/<version>
 module list
 ```
 
-Record the complete module list. Do not reuse legacy `/software` paths or assume a legacy module name exists on CBE.next. See [Use software on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md>).
+Record the complete module list. Do not reuse legacy `/software` paths or assume a legacy module name exists on CBE.next. See [Use software on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md>).
 
 ## Storage or transfer fails
 

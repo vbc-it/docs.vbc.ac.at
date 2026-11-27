@@ -1,8 +1,8 @@
 ---
 title: 'Legacy CBE: storage'
 description: Legacy CBE file systems, quota commands, and which data you must copy to CBE.next before shutdown.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/legacy-cbe/cbe-storage-user-s-guide/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/legacy-cbe/cbe-storage-user-s-guide/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/legacy-cbe/cbe-storage-user-s-guide/
+markdown_url: https://docs.vbc.ac.at/research-computing/legacy-cbe/cbe-storage-user-s-guide/index.md
 last_updated: '2026-10-13'
 section: Research computing
 audience:
@@ -24,8 +24,8 @@ status: legacy
 >
 > This page describes legacy CBE, the previous HPC cluster. It accepts no new users and shuts down on 2026-12-18.
 >
-> - **New users:** start on [CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/index.md>).
-> - **Existing users:** move your data, software, and job scripts with [Migrate from CBE to CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>) before the shutdown date.
+> - **New users:** start on [CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/index.md>).
+> - **Existing users:** move your data, software, and job scripts with [Migrate from CBE to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>) before the shutdown date.
 
 ## Paths and what to do with them
 
@@ -47,7 +47,7 @@ status: legacy
 
 ## Copy your data out
 
-Follow [Migrate from CBE to CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>) for the copy procedure. For other destinations and transfer tools, see [Storage and data on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/transfer-data/index.md>). Data from EOS, XRootD, and Grid storage is covered there as well.
+Follow [Migrate from CBE to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>) for the copy procedure. For other destinations and transfer tools, see [Storage and data on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/transfer-data/index.md>). Data from EOS, XRootD, and Grid storage is covered there as well.
 
 ## Check your quota
 

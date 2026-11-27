@@ -1,8 +1,8 @@
 ---
 title: Set up multi-factor authentication (MFA)
 description: Set up multi-factor authentication for your campus account and related services.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/getting-started/mfa/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/getting-started/mfa/index.md
+canonical_url: https://docs.vbc.ac.at/getting-started/mfa/
+markdown_url: https://docs.vbc.ac.at/getting-started/mfa/index.md
 last_updated: '2026-10-16'
 section: Getting started
 audience:
@@ -36,13 +36,13 @@ On your phone, install **Microsoft Authenticator**. Scan the QR code for your ph
 
 #### iOS
 
-![QR code linking to Microsoft Authenticator in the Apple App Store](<https://vbc-it.github.io/docs.vbc.ac.at/assets/qr/authenticator-ios.svg>)
+![QR code linking to Microsoft Authenticator in the Apple App Store](<https://docs.vbc.ac.at/assets/qr/authenticator-ios.svg>)
 
 [Microsoft Authenticator in the App Store](<https://apps.apple.com/app/microsoft-authenticator/id983156458>)
 
 #### Android
 
-![QR code linking to Microsoft Authenticator in Google Play](<https://vbc-it.github.io/docs.vbc.ac.at/assets/qr/authenticator-android.svg>)
+![QR code linking to Microsoft Authenticator in Google Play](<https://docs.vbc.ac.at/assets/qr/authenticator-android.svg>)
 
 [Microsoft Authenticator in Google Play](<https://play.google.com/store/apps/details?id=com.azure.authenticator>)
 
@@ -66,31 +66,31 @@ Microsoft shows **Let's keep your account secure** and guides you through adding
 4. On **Let's try it out**, your computer shows a number. Enter it in the app on your phone to approve the test sign-in.
 5. On **Authenticator Added**, select **Done**. Microsoft Authenticator is now your default sign-in method.
 
-![Let's keep your account secure screen with a Next button](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/register-1-keep-account-secure.png>)
+![Let's keep your account secure screen with a Next button](<https://docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/register-1-keep-account-secure.png>)
 
 *Let's keep your account secure*
 
-![Install Microsoft Authenticator screen with Google Play and App Store links and a Next button](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/register-2-install-authenticator.png>)
+![Install Microsoft Authenticator screen with Google Play and App Store links and a Next button](<https://docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/register-2-install-authenticator.png>)
 
 *Install Microsoft Authenticator*
 
-![Set up your account in app screen: allow notifications, add an account, and select Work or school](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/register-3-set-up-account-in-app.png>)
+![Set up your account in app screen: allow notifications, add an account, and select Work or school](<https://docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/register-3-set-up-account-in-app.png>)
 
 *Set up your account in app*
 
-![Scan the QR code screen; the QR code itself is hidden in this example](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/register-4-scan-qr-code.png>)
+![Scan the QR code screen; the QR code itself is hidden in this example](<https://docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/register-4-scan-qr-code.png>)
 
 *Scan the QR code (hidden in this example)*
 
-![Let's try it out screen showing the number 73 to enter in the app](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/register-5-try-it-out.png>)
+![Let's try it out screen showing the number 73 to enter in the app](<https://docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/register-5-try-it-out.png>)
 
 *Let's try it out*
 
-![Authenticator Added screen confirming it is now the default sign-in method, with a Done button](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/register-6-authenticator-added.png>)
+![Authenticator Added screen confirming it is now the default sign-in method, with a Done button](<https://docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/register-6-authenticator-added.png>)
 
 *Authenticator Added*
 
-![Microsoft Authenticator main screen with the round QR code button at the bottom right circled](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/authenticator-scan-qr-button.png>)
+![Microsoft Authenticator main screen with the round QR code button at the bottom right circled](<https://docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/authenticator-scan-qr-button.png>)
 
 *In the app, select the QR code button to scan the code*
 
@@ -100,13 +100,13 @@ Microsoft opens the **Security info** page. Continue with the next section and a
 
 Open [mfa.vbc.ac.at](<https://mfa.vbc.ac.at>) at any time to see your **Security info** page. Use it to add, change, or remove methods.
 
-![Security info page listing sign-in methods: phone, password, Microsoft Authenticator, and passkeys, each with Change or Delete links, below an Add sign-in method button](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/security-info-methods.png>)
+![Security info page listing sign-in methods: phone, password, Microsoft Authenticator, and passkeys, each with Change or Delete links, below an Add sign-in method button](<https://docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/security-info-methods.png>)
 
 *The Security info page lists your registered sign-in methods*
 
 Select **Add sign-in method** and choose a method:
 
-![Add a sign-in method dialog offering Passkey in Microsoft Authenticator, Passkey, Microsoft Authenticator, Hardware token, and Alternate phone](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/add-sign-in-method.png>)
+![Add a sign-in method dialog offering Passkey in Microsoft Authenticator, Passkey, Microsoft Authenticator, Hardware token, and Alternate phone](<https://docs.vbc.ac.at/getting-started/assets/how-to-setup-multi-factor-authentication-mfa/add-sign-in-method.png>)
 
 *Choose a method in the Add a sign-in method dialog*
 
@@ -120,7 +120,7 @@ The **Security info** page shows the method Microsoft uses when no passkey is av
 
 ### Lost your phone?
 
-Sign in with another registered method and remove the lost device on the **Security info** page. If you cannot sign in with any method, contact the [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>).
+Sign in with another registered method and remove the lost device on the **Security info** page. If you cannot sign in with any method, contact the [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>).
 
 ## Note for Linux users
 

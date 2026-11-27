@@ -1,8 +1,8 @@
 ---
 title: UCSC Genome Browser
 description: Use the central UCSC Genome Browser and locally mirrored genomes.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/services/ucsc-genome-browser/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/services/ucsc-genome-browser/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/services/ucsc-genome-browser/
+markdown_url: https://docs.vbc.ac.at/research-computing/services/ucsc-genome-browser/index.md
 last_updated: '2026-10-13'
 section: Research computing
 audience:
@@ -51,5 +51,5 @@ IT provides a central server solution for BLAT functionality in UCSC tracks. Ope
 
 ## Related pages
 
-- [Network access and VPN](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md>)
-- [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>)
+- [Network access and VPN](<https://docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md>)
+- [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>)

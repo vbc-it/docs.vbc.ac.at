@@ -1,8 +1,8 @@
 ---
 title: External research computing resources
 description: Find authoritative upstream documentation for common research computing tools and workflows.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/external-resources/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/external-resources/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/external-resources/
+markdown_url: https://docs.vbc.ac.at/research-computing/external-resources/index.md
 last_updated: '2026-11-10'
 section: Research computing
 audience:
@@ -60,9 +60,9 @@ Use these upstream resources for tool concepts, command references, and portable
 ## Platform-specific guidance
 
 - [ASC user documentation](<https://docs.asc.ac.at/>): Follow the platform operator's instructions for MUSICA access, jobs, software, and storage.
-- [Get started with MUSICA](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/musica/index.md>): Identify the correct project onboarding path and keep ASC and VBC SSH certificate contexts separate.
-- [EuroHPC access modes](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/musica/index.md#eurohpc-beyond-musica>): Apply for time on LEONARDO through EuroHPC when a project outgrows MUSICA.
-- [CBE software environment](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md>): Follow local guidance for using EESSI on CBE.next.
+- [Get started with MUSICA](<https://docs.vbc.ac.at/research-computing/musica/index.md>): Identify the correct project onboarding path and keep ASC and VBC SSH certificate contexts separate.
+- [EuroHPC access modes](<https://docs.vbc.ac.at/research-computing/musica/index.md#eurohpc-beyond-musica>): Apply for time on LEONARDO through EuroHPC when a project outgrows MUSICA.
+- [CBE software environment](<https://docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md>): Follow local guidance for using EESSI on CBE.next.
 
 > [!NOTE]
 >

@@ -1,8 +1,8 @@
 ---
 title: Acknowledge CLIP HPC cluster
 description: Find the current acknowledgement guidance for VBC research infrastructure and services.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/acknowledgements/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/acknowledgements/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/acknowledgements/
+markdown_url: https://docs.vbc.ac.at/research-computing/acknowledgements/index.md
 last_updated: '2026-07-10'
 section: Research computing
 audience:

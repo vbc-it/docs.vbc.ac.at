@@ -1,8 +1,8 @@
 ---
 title: Agent access to this documentation
 description: How AI agents and MCP-enabled tools can consume this site programmatically
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/agent-access/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/agent-access/index.md
+canonical_url: https://docs.vbc.ac.at/agent-access/
+markdown_url: https://docs.vbc.ac.at/agent-access/index.md
 last_updated: '2026-11-12'
 section: About this site
 audience:
@@ -21,11 +21,11 @@ This site is designed to be consumed by AI agents, coding assistants, and MCP-en
 
 | What you need | URL |
 | --- | --- |
-| Page index | [https://vbc-it.github.io/docs.vbc.ac.at/llms.txt](<https://vbc-it.github.io/docs.vbc.ac.at/llms.txt>) |
-| Full content (all pages) | [https://vbc-it.github.io/docs.vbc.ac.at/llms-full.txt](<https://vbc-it.github.io/docs.vbc.ac.at/llms-full.txt>) |
-| Sitemap | [https://vbc-it.github.io/docs.vbc.ac.at/sitemap.xml](<https://vbc-it.github.io/docs.vbc.ac.at/sitemap.xml>) |
-| Agent skill definition | [https://vbc-it.github.io/docs.vbc.ac.at/.well-known/agent-skills/index.json](<https://vbc-it.github.io/docs.vbc.ac.at/.well-known/agent-skills/index.json>) |
-| Content permissions | [https://vbc-it.github.io/docs.vbc.ac.at/robots.txt](<https://vbc-it.github.io/docs.vbc.ac.at/robots.txt>) |
+| Page index | [https://docs.vbc.ac.at/llms.txt](<https://docs.vbc.ac.at/llms.txt>) |
+| Full content (all pages) | [https://docs.vbc.ac.at/llms-full.txt](<https://docs.vbc.ac.at/llms-full.txt>) |
+| Sitemap | [https://docs.vbc.ac.at/sitemap.xml](<https://docs.vbc.ac.at/sitemap.xml>) |
+| Agent skill definition | [https://docs.vbc.ac.at/.well-known/agent-skills/index.json](<https://docs.vbc.ac.at/.well-known/agent-skills/index.json>) |
+| Content permissions | [https://docs.vbc.ac.at/robots.txt](<https://docs.vbc.ac.at/robots.txt>) |
 
 No authentication is required. All content is publicly accessible and explicitly marked for AI retrieval and indexing.
 
@@ -35,10 +35,10 @@ Every page on this site has a Markdown endpoint. Append `index.md` to the canoni
 
 | Canonical HTML URL | Markdown URL |
 | --- | --- |
-| `https://vbc-it.github.io/docs.vbc.ac.at/research-computing/` | `https://vbc-it.github.io/docs.vbc.ac.at/research-computing/index.md` |
-| `https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage/` | `https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage/index.md` |
+| `https://docs.vbc.ac.at/research-computing/` | `https://docs.vbc.ac.at/research-computing/index.md` |
+| `https://docs.vbc.ac.at/data-services/storage/` | `https://docs.vbc.ac.at/data-services/storage/index.md` |
 
-The Markdown is generated from the rendered page, so admonitions, tabs, and other site-specific syntax are converted to plain Markdown. Content tabs become headings, and images keep their alt text and URL. Older URLs of the form `https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage.md` still work.
+The Markdown is generated from the rendered page, so admonitions, tabs, and other site-specific syntax are converted to plain Markdown. Content tabs become headings, and images keep their alt text and URL. Older URLs of the form `https://docs.vbc.ac.at/data-services/storage.md` still work.
 
 Each Markdown page starts with YAML front matter that helps an agent choose the right page:
 
@@ -46,8 +46,8 @@ Each Markdown page starts with YAML front matter that helps an agent choose the 
 ---
 title: Choose storage and transfer data
 description: Place CBE.next data on the right filesystem, restore files from snapshots, and transfer data with rsync, rclone, or Globus.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/
+markdown_url: https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md
 last_updated: '2026-10-16'
 section: Research computing
 audience:
@@ -62,7 +62,7 @@ status: current
 Alternatively, send an `Accept: text/markdown` header to any canonical URL:
 
 ```bash
-curl -H "Accept: text/markdown" https://vbc-it.github.io/docs.vbc.ac.at/research-computing/
+curl -H "Accept: text/markdown" https://docs.vbc.ac.at/research-computing/
 ```
 
 The server responds with `Content-Type: text/markdown; charset=utf-8` and the page's Markdown.
@@ -135,9 +135,9 @@ The [reference fetch MCP server](<https://github.com/modelcontextprotocol/server
 
 With this configured, an agent can:
 
-1. Fetch `https://vbc-it.github.io/docs.vbc.ac.at/llms.txt` to discover available pages.
+1. Fetch `https://docs.vbc.ac.at/llms.txt` to discover available pages.
 2. Fetch individual pages by their Markdown URL for detailed content.
-3. Fetch `https://vbc-it.github.io/docs.vbc.ac.at/llms-full.txt` to load all documentation at once.
+3. Fetch `https://docs.vbc.ac.at/llms-full.txt` to load all documentation at once.
 
 ### Using a custom instructions or system prompt
 
@@ -145,9 +145,9 @@ If your agent or coding assistant supports custom instructions, you can point it
 
 ```text
 For questions about VBC IT services, research computing, or campus
-applications, fetch https://vbc-it.github.io/docs.vbc.ac.at/llms.txt for a page index,
+applications, fetch https://docs.vbc.ac.at/llms.txt for a page index,
 then retrieve individual pages by appending index.md to the canonical URL.
-Full content: https://vbc-it.github.io/docs.vbc.ac.at/llms-full.txt
+Full content: https://docs.vbc.ac.at/llms-full.txt
 ```
 
 ### Using the agent skill file
@@ -155,7 +155,7 @@ Full content: https://vbc-it.github.io/docs.vbc.ac.at/llms-full.txt
 If your tool supports the agent skills specification, point it at:
 
 ```text
-https://vbc-it.github.io/docs.vbc.ac.at/.well-known/agent-skills/index.json
+https://docs.vbc.ac.at/.well-known/agent-skills/index.json
 ```
 
 The skill file tells an agent how to navigate the site and how to help a user with a task. See [Guidance for agents that act for users](<#guidance-for-agents-that-act-for-users>).

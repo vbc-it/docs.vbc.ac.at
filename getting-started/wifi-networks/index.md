@@ -1,8 +1,8 @@
 ---
 title: WiFi networks
 description: Connect to VBC campus Wi-Fi networks and understand available wireless access options.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/getting-started/wifi-networks/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/getting-started/wifi-networks/index.md
+canonical_url: https://docs.vbc.ac.at/getting-started/wifi-networks/
+markdown_url: https://docs.vbc.ac.at/getting-started/wifi-networks/index.md
 last_updated: '2026-10-12'
 section: Getting started
 audience:
@@ -56,8 +56,8 @@ When your device shows the server certificate, compare it with the values in the
 
 > [!WARNING]
 >
-> If the certificate details do not match the table, or your device cannot validate the certificate, stop and do not enter your password. Another access point might be pretending to be the VBC network. Contact the [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>).
+> If the certificate details do not match the table, or your device cannot validate the certificate, stop and do not enter your password. Another access point might be pretending to be the VBC network. Contact the [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>).
 
-[![WiFi network connection settings dialog with PEAP and MSCHAPv2 configuration](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/assets/wifi-networks/Legacy-image.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/assets/wifi-networks/Legacy-image.png>)
+[![WiFi network connection settings dialog with PEAP and MSCHAPv2 configuration](<https://docs.vbc.ac.at/getting-started/assets/wifi-networks/Legacy-image.png>)](<https://docs.vbc.ac.at/getting-started/assets/wifi-networks/Legacy-image.png>)
 
 WiFi network connection settings dialog with PEAP and MSCHAPv2 authentication configuration

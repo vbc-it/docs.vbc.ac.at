@@ -1,8 +1,8 @@
 ---
 title: Python and conda environments on CBE.next
 description: Create Python environments with uv and conda environments with Miniforge on CBE.next, use them in jobs, and export and re-create them.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/python-and-conda/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/python-and-conda/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/cbe/python-and-conda/
+markdown_url: https://docs.vbc.ac.at/research-computing/cbe/python-and-conda/index.md
 last_updated: '2026-10-23'
 section: Research computing
 audience:
@@ -16,7 +16,7 @@ status: current
 
 # Python and conda environments on CBE.next
 
-CBE.next provides `uv` for Python environments and a global Miniforge installation with conda. Use `uv` for projects that need only Python packages. For software with non-Python dependencies, such as R or bioinformatics tools, use conda or a [container](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/containers/index.md>). For environment modules, see [Use software on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md>).
+CBE.next provides `uv` for Python environments and a global Miniforge installation with conda. Use `uv` for projects that need only Python packages. For software with non-Python dependencies, such as R or bioinformatics tools, use conda or a [container](<https://docs.vbc.ac.at/research-computing/cbe/containers/index.md>). For environment modules, see [Use software on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md>).
 
 Upstream documentation (external): [uv](<https://docs.astral.sh/uv/>), [conda](<https://docs.conda.io/projects/conda/en/latest/>), [Miniforge](<https://github.com/conda-forge/miniforge>), [mamba](<https://mamba.readthedocs.io/en/latest/>), [conda-forge](<https://conda-forge.org/docs/>), [Bioconda](<https://bioconda.github.io/>).
 
@@ -37,7 +37,7 @@ Run a script with dependencies declared on the command line, without creating an
 uv run --with numpy python my_script.py
 ```
 
-Create environments in your home or group directory, not on `/scratch`, because scratch files are deleted after 28 days. For a reproducible record, export your packages with `uv pip freeze > requirements.txt`. To use an environment as a Jupyter kernel, see [OpenOnDemand web applications](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md#add-a-custom-jupyter-kernel>).
+Create environments in your home or group directory, not on `/scratch`, because scratch files are deleted after 28 days. For a reproducible record, export your packages with `uv pip freeze > requirements.txt`. To use an environment as a Jupyter kernel, see [OpenOnDemand web applications](<https://docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md#add-a-custom-jupyter-kernel>).
 
 ## Conda environments
 

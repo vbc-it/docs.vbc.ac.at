@@ -1,8 +1,8 @@
 ---
 title: Network access and VPN
 description: Connect to campus network services, Wi-Fi, and VPN access from managed and remote devices.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/getting-started/network-access-and-vpn/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md
+canonical_url: https://docs.vbc.ac.at/getting-started/network-access-and-vpn/
+markdown_url: https://docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md
 last_updated: '2026-11-25'
 section: Getting started
 audience:
@@ -48,23 +48,23 @@ To connect to the institute network from other locations, install a VPN client o
 
 **Use case:** Access to most internal websites and the HPC compute cluster from a private device. Journal access does **not** work with this profile.
 
-**Authentication:** VBC email address, password, and [multi-factor authentication (MFA)](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/mfa/index.md>).
+**Authentication:** VBC email address, password, and [multi-factor authentication (MFA)](<https://docs.vbc.ac.at/getting-started/mfa/index.md>).
 
 > [!NOTE]
 >
 > Traffic to campus services is routed through the VPN, while all public internet requests are not sent through the VPN tunnel and use your regular (home) internet connection.
 
-[![Cisco AnyConnect VPN client showing vpn-vbc-only-secure profile](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/assets/network-access-and-vpn/Legacy-image-2.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/assets/network-access-and-vpn/Legacy-image-2.png>)
+[![Cisco AnyConnect VPN client showing vpn-vbc-only-secure profile](<https://docs.vbc.ac.at/getting-started/assets/network-access-and-vpn/Legacy-image-2.png>)](<https://docs.vbc.ac.at/getting-started/assets/network-access-and-vpn/Legacy-image-2.png>)
 
 Cisco AnyConnect VPN client showing the vpn-vbc-only-secure profile for private devices
 
 If you do not see this profile in your VPN client, sign in to [vpn.vbc.ac.at/AllSecure](<https://vpn.vbc.ac.at/AllSecure>) with your VBC credentials for installation, or enter this address in your VPN client.
 
-Linux users might need to install additional authentication tools. See the [MFA note for Linux users](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/mfa/index.md#note-for-linux-users>).
+Linux users might need to install additional authentication tools. See the [MFA note for Linux users](<https://docs.vbc.ac.at/getting-started/mfa/index.md#note-for-linux-users>).
 
 ### Connect from private devices
 
-[![for private devices, use this connect URL](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/assets/network-access-and-vpn/for-private-devices-use-this-connect-URL.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/assets/network-access-and-vpn/for-private-devices-use-this-connect-URL.png>)
+[![for private devices, use this connect URL](<https://docs.vbc.ac.at/getting-started/assets/network-access-and-vpn/for-private-devices-use-this-connect-URL.png>)](<https://docs.vbc.ac.at/getting-started/assets/network-access-and-vpn/for-private-devices-use-this-connect-URL.png>)
 
 VPN connect URL for private device access
 
@@ -74,9 +74,9 @@ VPN connect URL for private device access
 
 ### VPN profile `vpn-vbc-journal`
 
-**Use case:** Access to journals and to other external sites that only accept the institute IP address, such as the [ASC projects portal for MUSICA](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/musica/index.md#if-you-are-at-an-oeaw-institute>). This profile does not provide access to campus services.
+**Use case:** Access to journals and to other external sites that only accept the institute IP address, such as the [ASC projects portal for MUSICA](<https://docs.vbc.ac.at/research-computing/musica/index.md#if-you-are-at-an-oeaw-institute>). This profile does not provide access to campus services.
 
-**Authentication:** User name, password, and [multi-factor authentication (MFA)](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/mfa/index.md>).
+**Authentication:** User name, password, and [multi-factor authentication (MFA)](<https://docs.vbc.ac.at/getting-started/mfa/index.md>).
 
 All traffic is routed through the VPN tunnel, including internet traffic, so you can access journals and papers from the institute IP address.
 

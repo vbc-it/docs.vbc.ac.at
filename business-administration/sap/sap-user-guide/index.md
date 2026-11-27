@@ -1,8 +1,8 @@
 ---
 title: SAP User Guide
 description: Guide to accessing SAP with Prisma Browser, getting help, and using team shopping carts
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/sap-user-guide/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/sap-user-guide/index.md
+canonical_url: https://docs.vbc.ac.at/business-administration/sap/sap-user-guide/
+markdown_url: https://docs.vbc.ac.at/business-administration/sap/sap-user-guide/index.md
 last_updated: '2026-10-09'
 section: Business administration
 audience:
@@ -23,7 +23,7 @@ status: current
 
 ## Access SAP
 
-Use Prisma Browser to access SAP and other Boehringer Ingelheim services. To install and sign in, see [Set up Prisma Browser](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/prisma-browser/index.md>).
+Use Prisma Browser to access SAP and other Boehringer Ingelheim services. To install and sign in, see [Set up Prisma Browser](<https://docs.vbc.ac.at/business-administration/sap/prisma-browser/index.md>).
 
 ## Boehringer Helpdesk
 
@@ -37,4 +37,4 @@ In case nothing else works, please contact the Boehringer Helpdesk to reset your
 
 “Team shopping cart” will allow you to see all shopping carts of your group. To use this function, some settings are required.
 
-For more details, see the guide on [how to set up team shopping carts](<https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/how-to-setup-team-shopping-carts/index.md>).
+For more details, see the guide on [how to set up team shopping carts](<https://docs.vbc.ac.at/business-administration/sap/how-to-setup-team-shopping-carts/index.md>).

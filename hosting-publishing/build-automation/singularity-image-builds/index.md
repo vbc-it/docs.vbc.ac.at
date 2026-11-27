@@ -1,8 +1,8 @@
 ---
 title: Singularity image builds
 description: Build Singularity images for research computing environments.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/build-automation/singularity-image-builds/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/build-automation/singularity-image-builds/index.md
+canonical_url: https://docs.vbc.ac.at/hosting-publishing/build-automation/singularity-image-builds/
+markdown_url: https://docs.vbc.ac.at/hosting-publishing/build-automation/singularity-image-builds/index.md
 last_updated: '2026-10-09'
 section: Hosting and publishing
 audience:

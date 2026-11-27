@@ -1,8 +1,8 @@
 ---
 title: IT Servicedesk
 description: Contact the IT Servicedesk and submit support requests for campus IT services.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md
+canonical_url: https://docs.vbc.ac.at/support/it-servicedesk/
+markdown_url: https://docs.vbc.ac.at/support/it-servicedesk/index.md
 last_updated: '2026-10-12'
 section: Support
 audience:

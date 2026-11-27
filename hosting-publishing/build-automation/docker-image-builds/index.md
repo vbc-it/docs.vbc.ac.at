@@ -1,8 +1,8 @@
 ---
 title: Docker image builds
 description: Build Docker images with the campus build automation workflow.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/build-automation/docker-image-builds/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/build-automation/docker-image-builds/index.md
+canonical_url: https://docs.vbc.ac.at/hosting-publishing/build-automation/docker-image-builds/
+markdown_url: https://docs.vbc.ac.at/hosting-publishing/build-automation/docker-image-builds/index.md
 last_updated: '2026-06-19'
 section: Hosting and publishing
 audience:

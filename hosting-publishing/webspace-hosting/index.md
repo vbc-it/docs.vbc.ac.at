@@ -1,8 +1,8 @@
 ---
 title: Webspace hosting
 description: Request and manage static or dynamic webspace hosting through IT.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/webspace-hosting/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/webspace-hosting/index.md
+canonical_url: https://docs.vbc.ac.at/hosting-publishing/webspace-hosting/
+markdown_url: https://docs.vbc.ac.at/hosting-publishing/webspace-hosting/index.md
 last_updated: '2026-10-13'
 section: Hosting and publishing
 audience:
@@ -21,7 +21,7 @@ Use webspace hosting to share data or provide basic HTML sites.
 
 The IT Department provides managed web spaces for intranet-only and internet-accessible use cases.
 
-To request a group or project webspace, open an [IT Servicedesk ticket](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>).
+To request a group or project webspace, open an [IT Servicedesk ticket](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>).
 
 ## Intranet server
 

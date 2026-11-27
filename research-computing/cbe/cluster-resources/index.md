@@ -1,8 +1,8 @@
 ---
 title: CBE.next cluster resources and scheduling
 description: Reference for CBE.next compute nodes, GPUs, network, scratch storage, partitions, QOS, job priority, backfill, the interactive QOS and reservations, and maintenance.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/
+markdown_url: https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md
 last_updated: '2026-11-11'
 section: Research computing
 audience:
@@ -41,7 +41,7 @@ The `c`, `m`, and G5 nodes do not use simultaneous multithreading (SMT), so one 
 
 Use the partition `m` only for jobs that need more memory than a `c` node has. Slurm rejects `m` batch jobs that do not request memory, or that request less than 200 GB (204,800 MB) per node. Interactive sessions on `m` need at least 128 GB (131,072 MB). Request the memory per node with `--mem`, for example `--mem=2T`.
 
-Every job gets a private `/tmp` (`$TMPDIR`) on the fast BeeGFS filesystem and a private `/dev/shm` in its memory. Slurm deletes both when the job ends. See [Per-job temporary storage](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md#per-job-temporary-storage>).
+Every job gets a private `/tmp` (`$TMPDIR`) on the fast BeeGFS filesystem and a private `/dev/shm` in its memory. Slurm deletes both when the job ends. See [Per-job temporary storage](<https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md#per-job-temporary-storage>).
 
 Slurm accepts job arrays with indices 0 to 3000.
 
@@ -62,9 +62,9 @@ The partition `g` has three classes of GPU nodes. The G4 and G3 nodes move from 
 >
 > Until legacy CBE is shut down, only some of the G4 and G3 nodes are part of CBE.next. A node can also show fewer GPUs than its class while one is being repaired. List the current GPU nodes, their GPU types and counts, and their node features with `sinfo -p g -N -o "%N %G %f"`.
 
-Some nodes split all their GPUs into MIG slices. Currently half of the G5 nodes have whole B200 GPUs and half have MIG slices, which gives 32 whole B200 GPUs and 224 B200 slices. See [GPU types](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md#gpu-types>) for the GPU and slice types and the request syntax.
+Some nodes split all their GPUs into MIG slices. Currently half of the G5 nodes have whole B200 GPUs and half have MIG slices, which gives 32 whole B200 GPUs and 224 B200 slices. See [GPU types](<https://docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md#gpu-types>) for the GPU and slice types and the request syntax.
 
-Each GPU node has Slurm node features for its GPU model (`b200`, `a100`, or `rtx6000`) and for its layout: `fullgpu` if its GPUs are whole, `mig` if they are split into MIG slices. Request any whole GPU with `--gres=gpu:1 --constraint=fullgpu`; see [GPU node features](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md#gpu-node-features>).
+Each GPU node has Slurm node features for its GPU model (`b200`, `a100`, or `rtx6000`) and for its layout: `fullgpu` if its GPUs are whole, `mig` if they are split into MIG slices. Request any whole GPU with `--gres=gpu:1 --constraint=fullgpu`; see [GPU node features](<https://docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md#gpu-node-features>).
 
 GPU types count differently toward your [fair-share](<#job-priority-and-fair-share>) usage. Slurm weights each allocated GPU by its type:
 
@@ -100,7 +100,7 @@ Your jobs will see less when many users share the file system.
 
 Files on `/scratch` use a default stripe count of 1, so each file lives on one storage target. Wider striping helps large files that many nodes access at once.
 
-For capacity, striping, and the cleanup policy, see [Scratch](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md#scratch>) in Choose storage and transfer data.
+For capacity, striping, and the cleanup policy, see [Scratch](<https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md#scratch>) in Choose storage and transfer data.
 
 ## Partitions, time limits, and QOS
 
@@ -128,11 +128,11 @@ The submit hook also checks each job's request. Slurm rejects a job that breaks 
 
 - **All partitions:** `--mem=0`, `--mem-per-cpu=0`, and `--mem-per-gpu=0` (all memory of the node) are not allowed. Request the memory the job needs.
 - **Partition `m`:** the job must request memory: at least 200 GB (204,800 MB) per node with `--mem`, or 1,280 MB per CPU with `--mem-per-cpu`. Interactive sessions, such as OpenOnDemand and `salloc`, need at least 128 GB (131,072 MB) per node.
-- **Partition `g`:** the job must request at least one GPU, with `--gres=gpu:...` or `--gpus`. The rules also apply when `g` is one of several partitions, for example `--partition=c,g`. See [Submit GPU jobs](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md#gpu-request-rules>).
+- **Partition `g`:** the job must request at least one GPU, with `--gres=gpu:...` or `--gpus`. The rules also apply when `g` is one of several partitions, for example `--partition=c,g`. See [Submit GPU jobs](<https://docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md#gpu-request-rules>).
 - **`--exclusive`:** the job gets whole nodes, with all CPUs, GPUs, and memory, whatever it requests, and the accounting records all of them. A memory request is ignored. To run smaller tasks on the node, start them with `srun` inside the allocation, for example `srun --ntasks=1 --cpus-per-task=8 --mem=32G --exact <command>`.
-- **Jobs without a batch script**, such as `salloc` or `srun` outside a job, can run for at most 4 hours, whatever their QOS. Use [OpenOnDemand](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>) for longer interactive sessions.
+- **Jobs without a batch script**, such as `salloc` or `srun` outside a job, can run for at most 4 hours, whatever their QOS. Use [OpenOnDemand](<https://docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>) for longer interactive sessions.
 
-For the messages the hook prints, see [Messages at submission](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md#messages-at-submission>).
+For the messages the hook prints, see [Messages at submission](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md#messages-at-submission>).
 
 ### Resource limits per QOS
 
@@ -161,7 +161,7 @@ sacctmgr show qos format=Name,Priority,MaxWall,MaxTRESPU%60,GrpTRES%60
 >
 > **Grid partition**
 >
-> The partition `grid` uses the QOS `grid_generic`. It only receives pilot jobs that the grid compute element routes to it; users don't submit to it with `sbatch`, and `sinfo` does not list it for most users. See [Grid computing and the Vienna Tier-2](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/grid/index.md>).
+> The partition `grid` uses the QOS `grid_generic`. It only receives pilot jobs that the grid compute element routes to it; users don't submit to it with `sbatch`, and `sinfo` does not list it for most users. See [Grid computing and the Vienna Tier-2](<https://docs.vbc.ac.at/research-computing/cbe/grid/index.md>).
 
 ### Interactive QOS
 
@@ -172,7 +172,7 @@ The QOS `interactive` has the highest priority on the cluster, so interactive jo
 - 2 GPUs, full GPUs and MIG slices counted together;
 - 1,000 GB memory.
 
-Jobs with a batch script, such as [OpenOnDemand](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>) sessions, can run for up to 12 hours. Jobs without a batch script, such as `salloc` and `srun` outside a job, can run for at most 4 hours. The QOS is available on all three partitions under the same name.
+Jobs with a batch script, such as [OpenOnDemand](<https://docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>) sessions, can run for up to 12 hours. Jobs without a batch script, such as `salloc` and `srun` outside a job, can run for at most 4 hours. The QOS is available on all three partitions under the same name.
 
 The submit hook routes interactive sessions to this QOS and to the [interactive reservation](<#interactive-reservation>) of the partition:
 
@@ -316,11 +316,11 @@ The reservations are flexible (FLEX): a job in a reservation can also start outs
 
 ## Maintenance
 
-One day per month is reserved for maintenance. The team uses the slot only when operationally required and always announces it ahead of time. Jobs whose requested time would run into a maintenance reservation stay pending with the reason `ReqNodeNotAvail` until the maintenance ends. Jobs without a fitting `--time` can wait until a maintenance reservation ends, so set an accurate limit as described in the [`--time` advice](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md#request-resources-deliberately>). See the [change notes](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/change-notes/index.md>) for announcements.
+One day per month is reserved for maintenance. The team uses the slot only when operationally required and always announces it ahead of time. Jobs whose requested time would run into a maintenance reservation stay pending with the reason `ReqNodeNotAvail` until the maintenance ends. Jobs without a fitting `--time` can wait until a maintenance reservation ends, so set an accurate limit as described in the [`--time` advice](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md#request-resources-deliberately>). See the [change notes](<https://docs.vbc.ac.at/research-computing/cbe/change-notes/index.md>) for announcements.
 
 ## Related documentation
 
-- [Submit and manage Slurm jobs](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>)
-- [Submit GPU jobs on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md>)
-- [Choose storage and transfer data](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md>)
-- [Migrate from CBE to CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>)
+- [Submit and manage Slurm jobs](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>)
+- [Submit GPU jobs on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md>)
+- [Choose storage and transfer data](<https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md>)
+- [Migrate from CBE to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>)

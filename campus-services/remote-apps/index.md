@@ -1,8 +1,8 @@
 ---
 title: Remote Apps
 description: Access Remote Apps for campus applications and managed Windows software.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/remote-apps/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/remote-apps/index.md
+canonical_url: https://docs.vbc.ac.at/campus-services/remote-apps/
+markdown_url: https://docs.vbc.ac.at/campus-services/remote-apps/index.md
 last_updated: '2026-06-19'
 section: Campus services
 audience:

@@ -1,8 +1,8 @@
 ---
 title: Grid computing and the Vienna Tier-2
 description: Run ALICE, CMS, and Belle II work on the Vienna Tier-2, set up a grid certificate and VOMS proxy, and access EOS with XRootD from CBE.next.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/grid/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/grid/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/cbe/grid/
+markdown_url: https://docs.vbc.ac.at/research-computing/cbe/grid/index.md
 last_updated: '2026-10-29'
 section: Research computing
 audience:
@@ -53,10 +53,10 @@ To submit test jobs directly to the compute element, ask the [HPC Servicedesk](<
 
 ### Local analysis on CBE.next
 
-For analysis that doesn't need the grid, submit regular Slurm jobs to the partition `c` (the default), as described in [Submit Slurm jobs](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>). Grid data and software are available on every compute node:
+For analysis that doesn't need the grid, submit regular Slurm jobs to the partition `c` (the default), as described in [Submit Slurm jobs](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>). Grid data and software are available on every compute node:
 
 - `/eos`, the EOS storage of the site, mounted on the login nodes and all compute nodes.
-- `/cvmfs`, with the experiment software repositories such as `alice.cern.ch`, `belle.cern.ch`, and `cms.cern.ch`. See [Software sources](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md#software-sources>).
+- `/cvmfs`, with the experiment software repositories such as `alice.cern.ch`, `belle.cern.ch`, and `cms.cern.ch`. See [Software sources](<https://docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md#software-sources>).
 
 ## Set up your grid identity
 
@@ -163,4 +163,4 @@ Replace `cms/<path>` with your experiment and directory. The double slash after 
 
 For problems with the site, the compute element, or EOS, open a ticket with the [HPC Servicedesk](<https://vbc.atlassian.net/servicedesk/customer/portal/5/group/6>). Include your experiment, the site name, and the output of `voms-proxy-info --all`. For problems with CRAB, JAliEn, or gbasf2 themselves, use your experiment's support channels.
 
-The `grid` plugin of the [CLIP-HPC agent skills](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ai-agent-skills/index.md>) helps AI assistants with these tasks.
+The `grid` plugin of the [CLIP-HPC agent skills](<https://docs.vbc.ac.at/research-computing/cbe/ai-agent-skills/index.md>) helps AI assistants with these tasks.

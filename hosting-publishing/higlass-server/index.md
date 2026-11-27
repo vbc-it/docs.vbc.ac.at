@@ -1,8 +1,8 @@
 ---
 title: HiGlass server
 description: Request and use hosted HiGlass servers for interactive genomic data visualization.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/higlass-server/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/higlass-server/index.md
+canonical_url: https://docs.vbc.ac.at/hosting-publishing/higlass-server/
+markdown_url: https://docs.vbc.ac.at/hosting-publishing/higlass-server/index.md
 last_updated: '2026-10-29'
 section: Hosting and publishing
 audience:
@@ -17,7 +17,7 @@ status: current
 
 # HiGlass server
 
-If your group needs a HiGlass server, open an [IT Servicedesk ticket](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>) and include the following requirements:
+If your group needs a HiGlass server, open an [IT Servicedesk ticket](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>) and include the following requirements:
 
 - Disk space needed for your data.
 - Whether the service should be available from the internet, and on which domain.

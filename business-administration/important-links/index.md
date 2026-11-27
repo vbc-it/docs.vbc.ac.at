@@ -1,8 +1,8 @@
 ---
 title: Important links
 description: Quick links to business, collaboration, intranet, and institute service portals.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/business-administration/important-links/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/business-administration/important-links/index.md
+canonical_url: https://docs.vbc.ac.at/business-administration/important-links/
+markdown_url: https://docs.vbc.ac.at/business-administration/important-links/index.md
 last_updated: '2026-10-12'
 section: Business administration
 audience:

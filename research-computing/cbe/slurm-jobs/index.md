@@ -1,8 +1,8 @@
 ---
 title: Submit and manage Slurm jobs
 description: Write, submit, monitor, cancel, and troubleshoot batch, interactive, and array jobs on CBE.next.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/
+markdown_url: https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md
 last_updated: '2026-11-25'
 section: Research computing
 audience:
@@ -59,16 +59,16 @@ Create `logs` before submitting. Replace placeholders with names reported by CBE
 - Use `--cpus-per-task` for threads used by each task.
 - Use either `--mem` for total job memory or `--mem-per-cpu` for memory per allocated CPU. Slurm rejects `--mem=0` (all memory of the node); request the memory the job needs.
 - Set `--time` to a realistic upper bound.
-- Request GPUs and special features only when the application uses them. See [Submit GPU jobs](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md>) for requesting full GPUs or MIG instances on the GPU node.
-- Check [Cluster resources](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md>) for partitions, node sizes, and how priority and fair-share decide which pending job starts first.
+- Request GPUs and special features only when the application uses them. See [Submit GPU jobs](<https://docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md>) for requesting full GPUs or MIG instances on the GPU node.
+- Check [Cluster resources](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md>) for partitions, node sizes, and how priority and fair-share decide which pending job starts first.
 
 > [!NOTE]
 >
 > **Always set `--time`**
 >
-> Jobs run with the `short` QOS by default, which allows up to 8 hours. For longer jobs, add `--qos=medium` (2 days) or `--qos=long` (14 days); see [Partitions, time limits, and QOS](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#partitions-time-limits-and-qos>). Within the QOS limit, an accurate `--time` still helps: the backfill scheduler plans up to 30 days ahead and starts jobs with short, accurate limits earlier.
+> Jobs run with the `short` QOS by default, which allows up to 8 hours. For longer jobs, add `--qos=medium` (2 days) or `--qos=long` (14 days); see [Partitions, time limits, and QOS](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#partitions-time-limits-and-qos>). Within the QOS limit, an accurate `--time` still helps: the backfill scheduler plans up to 30 days ahead and starts jobs with short, accurate limits earlier.
 
-Files that a job writes to `/dev/shm` count against its memory request. The per-job `/tmp` (`$TMPDIR`) is on BeeGFS and does not. Slurm deletes both when the job ends. See [Per-job temporary storage](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md#per-job-temporary-storage>).
+Files that a job writes to `/dev/shm` count against its memory request. The per-job `/tmp` (`$TMPDIR`) is on BeeGFS and does not. Slurm deletes both when the job ends. See [Per-job temporary storage](<https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md#per-job-temporary-storage>).
 
 > [!NOTE]
 >
@@ -114,7 +114,7 @@ Slurm rejects a job that:
 
 - requests all memory with `--mem=0`, `--mem-per-cpu=0`, or `--mem-per-gpu=0`;
 - runs on `m` with less than 200 GB memory per node (128 GB for interactive sessions), or without a memory request;
-- can run on `g` without a GPU request or with a GPU count of 0 (see [Submission rules](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#submission-rules>));
+- can run on `g` without a GPU request or with a GPU count of 0 (see [Submission rules](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#submission-rules>));
 - uses the reserved job name `MAINT`;
 - passes more than 10 arguments, or more than 1,024 characters of arguments, to its job script.
 
@@ -126,11 +126,11 @@ Use `salloc` for short exploration, debugging, or software setup. On CBE.next, `
 salloc --time=00:30:00 --cpus-per-task=1 --mem=2G
 ```
 
-`salloc` runs in the [interactive QOS](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-qos>) unless you give `--qos`. The QOS has the highest priority on the cluster, so the session starts quickly, but it allows only a few CPUs and GPUs per user. The session also uses the [interactive reservation](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-reservation>) of the partition. To run an interactive session within the limits of a regular QOS instead, add `--qos`, for example `--qos=short`.
+`salloc` runs in the [interactive QOS](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-qos>) unless you give `--qos`. The QOS has the highest priority on the cluster, so the session starts quickly, but it allows only a few CPUs and GPUs per user. The session also uses the [interactive reservation](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-reservation>) of the partition. To run an interactive session within the limits of a regular QOS instead, add `--qos`, for example `--qos=short`.
 
-Sessions without a batch script, such as `salloc` and `srun --pty bash`, end after at most 4 hours, even if you request more. For longer interactive work, use [OpenOnDemand](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>), whose sessions can run for up to 12 hours.
+Sessions without a batch script, such as `salloc` and `srun --pty bash`, end after at most 4 hours, even if you request more. For longer interactive work, use [OpenOnDemand](<https://docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>), whose sessions can run for up to 12 hours.
 
-The prompt shows the name of the compute node once the shell starts. Inside the shell, you can also start job steps with `srun`, for example to test an MPI program. Type `exit` when you are done, to end the allocation and free the resources for others. For notebook, RStudio, VS Code, or other browser-based sessions, use [OpenOnDemand](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>). For dedicated interactive resources during working hours, see the [interactive reservations](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-reservation>).
+The prompt shows the name of the compute node once the shell starts. Inside the shell, you can also start job steps with `srun`, for example to test an MPI program. Type `exit` when you are done, to end the allocation and free the resources for others. For notebook, RStudio, VS Code, or other browser-based sessions, use [OpenOnDemand](<https://docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>). For dedicated interactive resources during working hours, see the [interactive reservations](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-reservation>).
 
 ## Use job arrays
 
@@ -259,7 +259,7 @@ showjobreasons
 
 The partitions have no time limit, so `PartitionTimeLimit` does not occur; time limits come from the QOS. The [upstream list of job reason codes](<https://slurm.schedmd.com/job_reason_codes.html>) (external) describes all codes.
 
-`showjobreasons` lists all pending jobs grouped by user and reason, so you can see whether the cluster as a whole is busy. `sshare -l` shows your fair-share and `squeue --start` shows an estimated start time. See [Cluster resources](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md>) for how priority and fair-share work.
+`showjobreasons` lists all pending jobs grouped by user and reason, so you can see whether the cluster as a whole is busy. `sshare -l` shows your fair-share and `squeue --start` shows an estimated start time. See [Cluster resources](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md>) for how priority and fair-share work.
 
 ## Site tools
 
@@ -272,8 +272,8 @@ CBE.next provides helper tools in `/software/system/utils/bin`. They are on your
 | `showuserlimits` | Show your effective Slurm limits. |
 | `showpartitions` | Show partitions with free and used nodes and cores. |
 | `pestat` | Show state, load, and memory for each node. |
-| `myquota` | Show your storage and file usage and quotas. See [Check your storage usage](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md#check-your-storage-usage>). |
-| `stage` | Copy a large folder between filesystems as a batch job. See [Copy large folders with stage](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md#copy-large-folders-with-stage>). |
+| `myquota` | Show your storage and file usage and quotas. See [Check your storage usage](<https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md#check-your-storage-usage>). |
+| `stage` | Copy a large folder between filesystems as a batch job. See [Copy large folders with stage](<https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md#copy-large-folders-with-stage>). |
 
 ```bash
 jobinfo <job-id>            # details of a running or finished job
@@ -303,4 +303,4 @@ Until then, use one of these approaches:
 - Chain follow-up work with `--dependency`, for example `sbatch --dependency=afterok:<job-id> postprocess.sbatch`.
 - Write a status line to your log file at the end of the script and check it after login.
 
-See [Troubleshooting and support](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>) if scheduler output does not explain the failure.
+See [Troubleshooting and support](<https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>) if scheduler output does not explain the failure.

@@ -1,8 +1,8 @@
 ---
 title: Spread your data across the storage
 description: Split large datasets into subfolders so the campus storage spreads the load and stays fast for you, your colleagues, and cluster jobs.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage-parallelization/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage-parallelization/index.md
+canonical_url: https://docs.vbc.ac.at/data-services/storage-parallelization/
+markdown_url: https://docs.vbc.ac.at/data-services/storage-parallelization/index.md
 last_updated: '2026-10-14'
 section: Data services
 audience:
@@ -77,14 +77,14 @@ outdir="/groups/example-lab/lab/projects/run_2026_10/task_${SLURM_ARRAY_TASK_ID}
 mkdir -p "$outdir"
 ```
 
-Then write all output of the task into `$outdir`. For more about job arrays, see [Use job arrays](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md#use-job-arrays>).
+Then write all output of the task into `$outdir`. For more about job arrays, see [Use job arrays](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md#use-job-arrays>).
 
 ## Paths to the storage
 
-The storage server is `storage.vbc.ac.at`. For the paths on macOS, Windows, and CBE.next, see [Paths](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage/index.md#paths>) on the Storage page.
+The storage server is `storage.vbc.ac.at`. For the paths on macOS, Windows, and CBE.next, see [Paths](<https://docs.vbc.ac.at/data-services/storage/index.md#paths>) on the Storage page.
 
 ## Related
 
-- [Keep files and folders manageable](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage-best-practices/index.md>): Limits for the number of files per folder and for file sizes.
-- [Group folder structure](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/group-folder-structure/index.md>): Where to put which data in your group folder.
-- [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>): Ask IT if you are unsure how to organise a large dataset.
+- [Keep files and folders manageable](<https://docs.vbc.ac.at/data-services/storage-best-practices/index.md>): Limits for the number of files per folder and for file sizes.
+- [Group folder structure](<https://docs.vbc.ac.at/data-services/group-folder-structure/index.md>): Where to put which data in your group folder.
+- [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>): Ask IT if you are unsure how to organise a large dataset.

@@ -1,8 +1,8 @@
 ---
 title: How to delegate approvals
 description: Create a delegate for SAP approvals through the cockpit interface.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/how-to-delegate-approvals/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/business-administration/sap/how-to-delegate-approvals/index.md
+canonical_url: https://docs.vbc.ac.at/business-administration/sap/how-to-delegate-approvals/
+markdown_url: https://docs.vbc.ac.at/business-administration/sap/how-to-delegate-approvals/index.md
 last_updated: '2026-10-09'
 section: Business administration
 audience:

@@ -1,8 +1,8 @@
 ---
 title: Keep files and folders manageable
 description: Learn why folders should hold fewer than 10,000 files, why very large files are unwieldy, why paths must stay short, and how to reduce the number of files.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage-best-practices/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage-best-practices/index.md
+canonical_url: https://docs.vbc.ac.at/data-services/storage-best-practices/
+markdown_url: https://docs.vbc.ac.at/data-services/storage-best-practices/index.md
 last_updated: '2026-11-04'
 section: Data services
 audience:
@@ -57,7 +57,7 @@ example-good
     `-- ... up to 5,000 files
 ```
 
-Subfolders also help the storage itself: files in different folders are spread across different parts of the storage system. See [Spread your data across the storage](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage-parallelization/index.md>).
+Subfolders also help the storage itself: files in different folders are spread across different parts of the storage system. See [Spread your data across the storage](<https://docs.vbc.ac.at/data-services/storage-parallelization/index.md>).
 
 ### Count the files in a folder
 
@@ -119,6 +119,6 @@ Files larger than 1 TB become unwieldy. They take hours to copy or restore, and 
 
 ## Related
 
-- [Group folder structure](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/group-folder-structure/index.md>): Where to put which data.
-- [Spread your data across the storage](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage-parallelization/index.md>): Use subfolders to avoid slow hot spots on the storage.
-- [Storage](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage/index.md>): Storage locations and access paths.
+- [Group folder structure](<https://docs.vbc.ac.at/data-services/group-folder-structure/index.md>): Where to put which data.
+- [Spread your data across the storage](<https://docs.vbc.ac.at/data-services/storage-parallelization/index.md>): Use subfolders to avoid slow hot spots on the storage.
+- [Storage](<https://docs.vbc.ac.at/data-services/storage/index.md>): Storage locations and access paths.

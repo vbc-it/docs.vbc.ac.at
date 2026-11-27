@@ -1,8 +1,8 @@
 ---
 title: Analyze Wi-Fi performance problems
 description: Collect diagnostics and analyze Wi-Fi performance problems on campus networks.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/support/network-diagnostics/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/support/network-diagnostics/index.md
+canonical_url: https://docs.vbc.ac.at/support/network-diagnostics/
+markdown_url: https://docs.vbc.ac.at/support/network-diagnostics/index.md
 last_updated: '2026-11-25'
 section: Support
 audience:
@@ -19,7 +19,7 @@ status: current
 
 Poor Wi-Fi performance is not always caused by Wi-Fi itself. Several components are required for different services and can affect performance.
 
-![WiFi performance analysis flowchart showing network components from client device to internet uplink](<https://vbc-it.github.io/docs.vbc.ac.at/support/assets/network-diagnostics/graph.dot.png>)
+![WiFi performance analysis flowchart showing network components from client device to internet uplink](<https://docs.vbc.ac.at/support/assets/network-diagnostics/graph.dot.png>)
 
 *WiFi performance analysis flowchart showing network components affecting performance*
 

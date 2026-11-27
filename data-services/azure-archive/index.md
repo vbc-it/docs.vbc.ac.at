@@ -1,8 +1,8 @@
 ---
 title: Azure archive
 description: Use Azure Archive storage for long-term data retention workflows.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/azure-archive/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/azure-archive/index.md
+canonical_url: https://docs.vbc.ac.at/data-services/azure-archive/
+markdown_url: https://docs.vbc.ac.at/data-services/azure-archive/index.md
 last_updated: '2026-10-13'
 section: Data services
 audience:
@@ -23,8 +23,8 @@ We provide a storage solution for archiving purposes hosted on the public cloud 
 
 ## Access the Azure archive
 
-- **Command line:** [Use AzCopy on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>)
-- **Graphical interface:** [Use Azure Storage Explorer](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md>)
+- **Command line:** [Use AzCopy on CBE.next](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>)
+- **Graphical interface:** [Use Azure Storage Explorer](<https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md>)
 
 ## FAQ and best practices
 

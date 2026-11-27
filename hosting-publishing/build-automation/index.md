@@ -1,8 +1,8 @@
 ---
 title: Build automation
 description: Overview of build automation services for container, Docker, and Singularity image builds.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/build-automation/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/build-automation/index.md
+canonical_url: https://docs.vbc.ac.at/hosting-publishing/build-automation/
+markdown_url: https://docs.vbc.ac.at/hosting-publishing/build-automation/index.md
 last_updated: '2026-10-14'
 section: Hosting and publishing
 audience:
@@ -32,5 +32,5 @@ The build system picks up new branches and Git tags from your repositories and b
 
 ## Build guides
 
-- [Docker image builds](<https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/build-automation/docker-image-builds/index.md>)
-- [Singularity image builds](<https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/build-automation/singularity-image-builds/index.md>)
+- [Docker image builds](<https://docs.vbc.ac.at/hosting-publishing/build-automation/docker-image-builds/index.md>)
+- [Singularity image builds](<https://docs.vbc.ac.at/hosting-publishing/build-automation/singularity-image-builds/index.md>)

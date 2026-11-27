@@ -1,8 +1,8 @@
 ---
 title: Get started with MUSICA
 description: Sign up for MUSICA, create or join a project, set up ASC SSH access alongside VBC SSH access, and find EuroHPC access modes such as LEONARDO for larger projects.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/musica/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/musica/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/musica/
+markdown_url: https://docs.vbc.ac.at/research-computing/musica/index.md
 last_updated: '2026-11-10'
 section: Research computing
 audience:
@@ -42,9 +42,9 @@ MUSICA access is project-based. ASC distinguishes between project managers, who 
 
 Most CLIP users create a project this way, using a shared allocation the ÖAW Presidium funds for 2026. After you've signed up:
 
-1. Go to the [ASC projects portal](<https://projects.asc.ac.at>) and create a new project. The portal is reachable only from an institution's network, over VPN, or through ASC's WireGuard access. From outside the VBC network, connect with the VPN profile [`vpn-vbc`](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md#vpn-profile-vpn-vbc>) on a managed device or [`vpn-vbc-journal`](<https://vbc-it.github.io/docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md#vpn-profile-vpn-vbc-journal>) on a private device. The profile `vpn-vbc-only-secure` does not reach the portal.
+1. Go to the [ASC projects portal](<https://projects.asc.ac.at>) and create a new project. The portal is reachable only from an institution's network, over VPN, or through ASC's WireGuard access. From outside the VBC network, connect with the VPN profile [`vpn-vbc`](<https://docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md#vpn-profile-vpn-vbc>) on a managed device or [`vpn-vbc-journal`](<https://docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md#vpn-profile-vpn-vbc-journal>) on a private device. The profile `vpn-vbc-only-secure` does not reach the portal.
 2. When asked for a parent project, select **MUSICA\_OEAW\_2026**.
-3. Fill in the MUSICA OEAW project application form — available as [PDF](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/assets/musica_oeaw_project_application_2026.pdf>) (1.4 MB) or [Word document](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/assets/musica_oeaw_project_application_2026.docx>) (2.1 MB) — with your project details and abstract, and upload the completed form as part of the project application.
+3. Fill in the MUSICA OEAW project application form — available as [PDF](<https://docs.vbc.ac.at/research-computing/assets/musica_oeaw_project_application_2026.pdf>) (1.4 MB) or [Word document](<https://docs.vbc.ac.at/research-computing/assets/musica_oeaw_project_application_2026.docx>) (2.1 MB) — with your project details and abstract, and upload the completed form as part of the project application.
 
 > [!NOTE]
 >
@@ -90,7 +90,7 @@ To return to VBC certificate operations:
 step context select vbc
 ```
 
-See [context switching in the VBC SSH guide](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md#context-switching>) for how to list and select contexts. For CBE.next-specific login and troubleshooting, see [Access CBE.next with SSH](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>).
+See [context switching in the VBC SSH guide](<https://docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md#context-switching>) for how to list and select contexts. For CBE.next-specific login and troubleshooting, see [Access CBE.next with SSH](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>).
 
 > [!CAUTION]
 >
@@ -104,7 +104,7 @@ See [context switching in the VBC SSH guide](<https://vbc-it.github.io/docs.vbc.
 - Your initial home directory capacity is derived from your project's default site; other sites start with a smaller allocation. Request more through the ASC project resource workflow if you need it.
 - Use project-specific DATA and SCRATCH storage for real workloads instead of your home directory. SCRATCH (backed by WEKA) also gives a performance advantage.
 - MUSICA does not yet provide an automated cross-site transfer tool. Move data between sites with `scp` or `rsync` for now.
-- Back up anything you need before you lose project access; home directories are not retained afterward. Copy data you want to keep to [VBC storage](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage/index.md>) or another location you control, and see the [ASC storage documentation](<https://docs.asc.ac.at/musica/storage.html>) for the current storage retention policy.
+- Back up anything you need before you lose project access; home directories are not retained afterward. Copy data you want to keep to [VBC storage](<https://docs.vbc.ac.at/data-services/storage/index.md>) or another location you control, and see the [ASC storage documentation](<https://docs.asc.ac.at/musica/storage.html>) for the current storage retention policy.
 
 ## EuroHPC (beyond MUSICA)
 
@@ -130,10 +130,10 @@ All EuroHPC calls are continuously open, with cut-off dates that start the evalu
 
 - Select LEONARDO in your application. Each call page lists the node hours LEONARDO offers in that call. Start with Benchmark or Development Access if you have no scaling data on LEONARDO yet.
 - Read the eligibility criteria and terms of reference in the call text. Hosting sites can add their own restrictions on who may use their system, so check the LEONARDO access page as well.
-- If you are unsure whether LEONARDO, MUSICA, or CBE.next fits your workload, ask through the [HPC Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>).
+- If you are unsure whether LEONARDO, MUSICA, or CBE.next fits your workload, ask through the [HPC Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>).
 
 ## Get help
 
 - For MUSICA account, project, login, scheduler, software, or storage questions, use the support route in the [ASC MUSICA documentation](<https://docs.asc.ac.at/musica/index.html#support>), or email [support@asc.ac.at](<mailto:support@asc.ac.at>) for operational issues.
-- If you do not know who manages your institute's expected MUSICA allocation or whether your institute participates in the OEAW parent project, ask through the [HPC Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>).
-- For VBC or CBE.next SSH setup, follow [Set up SSH access](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md>) or open an HPC Servicedesk ticket.
+- If you do not know who manages your institute's expected MUSICA allocation or whether your institute participates in the OEAW parent project, ask through the [HPC Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>).
+- For VBC or CBE.next SSH setup, follow [Set up SSH access](<https://docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md>) or open an HPC Servicedesk ticket.

@@ -1,8 +1,8 @@
 ---
 title: Adobe license manager
 description: Request and manage Adobe Creative Cloud licenses with the campus license manager.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/adobe-license-manager/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/adobe-license-manager/index.md
+canonical_url: https://docs.vbc.ac.at/campus-services/adobe-license-manager/
+markdown_url: https://docs.vbc.ac.at/campus-services/adobe-license-manager/index.md
 last_updated: '2026-06-19'
 section: Campus services
 audience:

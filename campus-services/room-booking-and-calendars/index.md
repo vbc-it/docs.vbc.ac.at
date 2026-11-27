@@ -1,8 +1,8 @@
 ---
 title: Room booking and calendars
 description: Book campus meeting rooms in Outlook and subscribe to the VBC seminar calendar.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/room-booking-and-calendars/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/room-booking-and-calendars/index.md
+canonical_url: https://docs.vbc.ac.at/campus-services/room-booking-and-calendars/
+markdown_url: https://docs.vbc.ac.at/campus-services/room-booking-and-calendars/index.md
 last_updated: '2026-06-22'
 section: Campus services
 audience:
@@ -45,19 +45,19 @@ The following table lists rooms that are bookable by everyone or by whole depart
 
 1. Create a new meeting.
 
-[![Outlook new meeting request form](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/room-booking/outlook_1.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/room-booking/outlook_1.png>)
+[![Outlook new meeting request form](<https://docs.vbc.ac.at/campus-services/assets/room-booking/outlook_1.png>)](<https://docs.vbc.ac.at/campus-services/assets/room-booking/outlook_1.png>)
 
 Outlook new meeting request form
 
 1. Select **Room Finder** in the upper toolbar.
 
-[![Outlook meeting toolbar with Room Finder button highlighted](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/room-booking/outlook_2.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/room-booking/outlook_2.png>)
+[![Outlook meeting toolbar with Room Finder button highlighted](<https://docs.vbc.ac.at/campus-services/assets/room-booking/outlook_2.png>)](<https://docs.vbc.ac.at/campus-services/assets/room-booking/outlook_2.png>)
 
 Outlook meeting toolbar with Room Finder button highlighted
 
 1. Set the date and time of your meeting. In the right menu, select the room location: **All Rooms**, **IMBA Rooms**, **IMP Rooms**, or **GMI Conference Rooms**.
 
-[![Outlook Room Finder panel with date/time and room location selection](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/room-booking/outlook_3.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/room-booking/outlook_3.png>)
+[![Outlook Room Finder panel with date/time and room location selection](<https://docs.vbc.ac.at/campus-services/assets/room-booking/outlook_3.png>)](<https://docs.vbc.ac.at/campus-services/assets/room-booking/outlook_3.png>)
 
 Outlook Room Finder panel with date/time and room location selection
 
@@ -68,32 +68,32 @@ Outlook Room Finder panel with date/time and room location selection
 1. Open [Outlook on the web](<https://outlook.office365.com/owa>) and sign in.
 2. Select **New** \> **Calendar Event**.
 
-[![Outlook Webmail new calendar event popup form](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/room-booking/webmail_0.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/room-booking/webmail_0.png>)
+[![Outlook Webmail new calendar event popup form](<https://docs.vbc.ac.at/campus-services/assets/room-booking/webmail_0.png>)](<https://docs.vbc.ac.at/campus-services/assets/room-booking/webmail_0.png>)
 
 Outlook Webmail new calendar event popup form
 
 1. Set the date and time of your event.
 2. In the **Location** field, select **Add room**.
 
-[![Outlook Webmail calendar event location field with Add room option](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/room-booking/webmail_1.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/room-booking/webmail_1.png>)
+[![Outlook Webmail calendar event location field with Add room option](<https://docs.vbc.ac.at/campus-services/assets/room-booking/webmail_1.png>)](<https://docs.vbc.ac.at/campus-services/assets/room-booking/webmail_1.png>)
 
 Outlook Webmail calendar event location field with Add room option
 
 1. Select **Choose new room list**.
 
-[![Outlook Webmail choose new room list dialog](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/room-booking/webmail_2.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/room-booking/webmail_2.png>)
+[![Outlook Webmail choose new room list dialog](<https://docs.vbc.ac.at/campus-services/assets/room-booking/webmail_2.png>)](<https://docs.vbc.ac.at/campus-services/assets/room-booking/webmail_2.png>)
 
 Outlook Webmail choose new room list dialog
 
 1. Choose between **All rooms**, **IMP rooms**, **IMBA rooms**, and **GMI Conference Rooms**.
 
-[![Outlook Webmail room category selection with All rooms, IMP, IMBA, GMI options](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/room-booking/webmail_X.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/room-booking/webmail_X.png>)
+[![Outlook Webmail room category selection with All rooms, IMP, IMBA, GMI options](<https://docs.vbc.ac.at/campus-services/assets/room-booking/webmail_X.png>)](<https://docs.vbc.ac.at/campus-services/assets/room-booking/webmail_X.png>)
 
 Outlook Webmail room category selection with All rooms, IMP, IMBA, GMI options
 
 1. Select an available room for your date and room category. Add attendees, enter a subject and message, then send the invitation.
 
-[![Outlook Webmail available rooms list with selection for the chosen date and time](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/room-booking/webmail_x2.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/assets/room-booking/webmail_x2.png>)
+[![Outlook Webmail available rooms list with selection for the chosen date and time](<https://docs.vbc.ac.at/campus-services/assets/room-booking/webmail_x2.png>)](<https://docs.vbc.ac.at/campus-services/assets/room-booking/webmail_x2.png>)
 
 Outlook Webmail available rooms list with selection for the chosen date and time
 

@@ -1,8 +1,8 @@
 ---
 title: Virtual machine hosting
 description: Request and manage IT-hosted virtual machines for campus services and projects.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/virtual-machine-hosting/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/hosting-publishing/virtual-machine-hosting/index.md
+canonical_url: https://docs.vbc.ac.at/hosting-publishing/virtual-machine-hosting/
+markdown_url: https://docs.vbc.ac.at/hosting-publishing/virtual-machine-hosting/index.md
 last_updated: '2026-06-19'
 section: Hosting and publishing
 audience:

@@ -1,8 +1,8 @@
 ---
 title: Troubleshoot SSH access
 description: Fix common problems with certificate-based SSH access, such as expired certificates, agent issues, and blocked jump host connections.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-troubleshooting/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/ssh-troubleshooting/
+markdown_url: https://docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md
 last_updated: '2026-10-30'
 section: Research computing
 audience:
@@ -18,7 +18,7 @@ status: current
 
 # Troubleshoot SSH access
 
-This page helps when SSH access with a VBC certificate fails. For the setup, see [Set up SSH access](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md>).
+This page helps when SSH access with a VBC certificate fails. For the setup, see [Set up SSH access](<https://docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md>).
 
 ## Certificate expired or missing
 
@@ -40,7 +40,7 @@ If you suspect this has happened:
 
 - **Stop retrying.** Repeated attempts while blocked only prolong the problem.
 - Wait a few minutes, then try again with a freshly renewed certificate.
-- If it still does not work after a wait, contact the [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>) — the block may need to be lifted on the network side, separately from renewing your certificate.
+- If it still does not work after a wait, contact the [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>) — the block may need to be lifted on the network side, separately from renewing your certificate.
 
 ## `ssh-agent` is not running
 
@@ -48,13 +48,13 @@ If you suspect this has happened:
 
 ### macOS
 
-macOS starts the agent automatically with your login session. If `ssh-add -l` still cannot connect, contact the [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>).
+macOS starts the agent automatically with your login session. If `ssh-add -l` still cannot connect, contact the [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>).
 
 ### Windows
 
 On Windows, `ssh-add -l` reports `Error connecting to agent` when the **OpenSSH Authentication Agent** service is not running. The service is disabled by default.
 
-- **Managed device:** install the VBC SSH Certificates package, which starts the service. See [Managed device](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md#managed-device>). You do not have the administrator rights to start the service yourself.
+- **Managed device:** install the VBC SSH Certificates package, which starts the service. See [Managed device](<https://docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md#managed-device>). You do not have the administrator rights to start the service yourself.
 - **Personal or unmanaged device:** open PowerShell as administrator and run:
 
   ```powershell
@@ -74,7 +74,7 @@ eval "$(ssh-agent -s)"
 
 ## `ssh-add -l` shows no identities after `step ssh login`
 
-- Check the end of the `step ssh login` output for the `✔ CA` and `✔ SSH Agent: yes` lines. The sign-in in the browser can succeed while the CA still refuses to issue a certificate, for example because your account is not in the required group. The output of a failed and a successful attempt looks similar, so a missing checkmark is easy to overlook. In that case, contact the [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>).
+- Check the end of the `step ssh login` output for the `✔ CA` and `✔ SSH Agent: yes` lines. The sign-in in the browser can succeed while the CA still refuses to issue a certificate, for example because your account is not in the required group. The output of a failed and a successful attempt looks similar, so a missing checkmark is easy to overlook. In that case, contact the [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>).
 - Ensure you ran `step ssh login` in the same session/environment where the agent is running.
 - Desktop environments may run a different agent — confirm you are using the same one (multiple agents can cause confusion).
 - On Windows, use the OpenSSH client that comes with Windows (`ssh` and `ssh-add` in PowerShell or Windows Terminal). Git Bash has its own `ssh` and `ssh-add`, which do not use the Windows agent and ignore the VBC SSH configuration on managed devices.
@@ -112,4 +112,4 @@ Omit `grep <name>` to inspect every loaded identity at once.
 
 ## Get help
 
-If the problem persists, contact the support channel of the system you connect to, or the [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>).
+If the problem persists, contact the support channel of the system you connect to, or the [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>).

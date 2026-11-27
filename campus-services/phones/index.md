@@ -1,8 +1,8 @@
 ---
 title: Forward your phone
 description: Configure phone forwarding for campus telephone extensions.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/phones/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/campus-services/phones/index.md
+canonical_url: https://docs.vbc.ac.at/campus-services/phones/
+markdown_url: https://docs.vbc.ac.at/campus-services/phones/index.md
 last_updated: '2026-06-19'
 section: Campus services
 audience:

@@ -1,8 +1,8 @@
 ---
 title: Submit GPU jobs on CBE.next
 description: Request NVIDIA B200, NVIDIA A100, or Quadro RTX 6000 GPUs, whole or as MIG slices, on the CBE.next GPU nodes and verify your allocation.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/gpu-jobs/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/cbe/gpu-jobs/
+markdown_url: https://docs.vbc.ac.at/research-computing/cbe/gpu-jobs/index.md
 last_updated: '2026-11-11'
 section: Research computing
 audience:
@@ -16,7 +16,7 @@ status: current
 
 # Submit GPU jobs on CBE.next
 
-The GPU nodes of CBE.next (partition `g`) have NVIDIA B200, NVIDIA A100, and Quadro RTX 6000 GPUs. Some nodes offer their GPUs whole; others split them into smaller, isolated MIG (Multi-Instance GPU) slices. Request the GPU type that matches your workload instead of always requesting the largest GPU. For the node classes and their CPUs and memory, see [GPUs](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#gpus>).
+The GPU nodes of CBE.next (partition `g`) have NVIDIA B200, NVIDIA A100, and Quadro RTX 6000 GPUs. Some nodes offer their GPUs whole; others split them into smaller, isolated MIG (Multi-Instance GPU) slices. Request the GPU type that matches your workload instead of always requesting the largest GPU. For the node classes and their CPUs and memory, see [GPUs](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#gpus>).
 
 Upstream documentation (external): [Slurm generic resource scheduling (GRES)](<https://slurm.schedmd.com/gres.html>), [NVIDIA MIG user guide](<https://docs.nvidia.com/datacenter/tesla/mig-user-guide/>).
 
@@ -51,7 +51,7 @@ Request a GPU by its type, with `--gres=gpu:<type>:<count>`:
 | `nvidia_a100_3g.20gb` | MIG slice of an A100, 3 of 7 compute slices | 20 GB | G4 |
 | `quadro_rtx_6000` | Quadro RTX 6000, whole | 24 GB | G3 |
 
-The MIG layout is set per node: a node offers either whole GPUs or only MIG slices. A G5 MIG node has 56 slices (7 per GPU), and a G4 MIG node has 8 slices (2 per GPU). Larger GPUs count more toward your fair-share usage; see [GPUs](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#gpus>) for the weights.
+The MIG layout is set per node: a node offers either whole GPUs or only MIG slices. A G5 MIG node has 56 slices (7 per GPU), and a G4 MIG node has 8 slices (2 per GPU). Larger GPUs count more toward your fair-share usage; see [GPUs](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#gpus>) for the weights.
 
 > [!NOTE]
 >
@@ -111,7 +111,7 @@ nvidia-smi -L
 srun <application> <input-file>
 ```
 
-For a whole A100 or RTX 6000, use `--gres=gpu:nvidia_a100-sxm4-40gb:1` or `--gres=gpu:quadro_rtx_6000:1` instead. Increase the count up to the number of GPUs the node reports (8 B200, or 4 A100 or RTX 6000), and scale `--cpus-per-task` and `--mem` to match. Requesting a GPU does not automatically reserve CPUs or memory for you; set both explicitly for your workload. G4 and G3 nodes have fewer CPUs and less memory than G5 nodes, and Slurm counts their CPUs as hardware threads; see [GPUs](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#gpus>).
+For a whole A100 or RTX 6000, use `--gres=gpu:nvidia_a100-sxm4-40gb:1` or `--gres=gpu:quadro_rtx_6000:1` instead. Increase the count up to the number of GPUs the node reports (8 B200, or 4 A100 or RTX 6000), and scale `--cpus-per-task` and `--mem` to match. Requesting a GPU does not automatically reserve CPUs or memory for you; set both explicitly for your workload. G4 and G3 nodes have fewer CPUs and less memory than G5 nodes, and Slurm counts their CPUs as hardware threads; see [GPUs](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#gpus>).
 
 ## Request a MIG slice
 
@@ -175,7 +175,7 @@ A node has either `fullgpu` or `mig`, never both. The command in [Check the curr
 salloc --partition=g --gres=gpu:nvidia_b200_1g.23gb:1 --time=00:30:00 --cpus-per-task=4 --mem=16G
 ```
 
-`salloc` runs in the interactive QOS by default, so the session gets the highest priority and uses the [interactive GPU reservation](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-reservation>), which holds MIG instances during working hours. The [interactive QOS](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-qos>) allows at most 2 GPUs per user, and `salloc` sessions end after at most 4 hours. Replace `--gres=gpu:nvidia_b200_1g.23gb:1` with another [GPU type](<#gpu-types>), such as `--gres=gpu:nvidia_b200:1`, for a whole GPU; the reservation only holds B200 MIG slices, so other types start outside it. For notebook, RStudio, or other browser-based GPU sessions, use [OpenOnDemand](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>) where the application offers GPU options.
+`salloc` runs in the interactive QOS by default, so the session gets the highest priority and uses the [interactive GPU reservation](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-reservation>), which holds MIG instances during working hours. The [interactive QOS](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#interactive-qos>) allows at most 2 GPUs per user, and `salloc` sessions end after at most 4 hours. Replace `--gres=gpu:nvidia_b200_1g.23gb:1` with another [GPU type](<#gpu-types>), such as `--gres=gpu:nvidia_b200:1`, for a whole GPU; the reservation only holds B200 MIG slices, so other types start outside it. For notebook, RStudio, or other browser-based GPU sessions, use [OpenOnDemand](<https://docs.vbc.ac.at/research-computing/cbe/openondemand-web-applications/index.md>) where the application offers GPU options.
 
 ## Verify your allocation
 
@@ -211,7 +211,7 @@ The `AllocTRES` field lists the allocated GPUs by type, for example `gres/gpu:nv
 
 ## Related documentation
 
-- [Submit and manage Slurm jobs](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>)
-- [Use software on CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md>)
-- [CBE.next workflow](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/workflow/index.md>)
-- [Troubleshoot CBE.next and get support](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>)
+- [Submit and manage Slurm jobs](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md>)
+- [Use software on CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/software-environment-eessi/index.md>)
+- [CBE.next workflow](<https://docs.vbc.ac.at/research-computing/cbe/workflow/index.md>)
+- [Troubleshoot CBE.next and get support](<https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>)

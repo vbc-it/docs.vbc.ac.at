@@ -1,8 +1,8 @@
 ---
 title: How SSH certificates work
 description: Understand how VBC SSH certificates, the Step CA, and jump hosts work together when you connect with SSH.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-certificates-explained/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-certificates-explained/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/ssh-certificates-explained/
+markdown_url: https://docs.vbc.ac.at/research-computing/ssh-certificates-explained/index.md
 last_updated: '2026-10-30'
 section: Research computing
 audience:
@@ -18,7 +18,7 @@ status: current
 
 # How SSH certificates work
 
-VBC systems do not accept passwords or regular public keys in `~/.ssh/authorized_keys`. They accept two kinds of credentials: short-lived SSH certificates, and registered hardware security keys (`sk-*` key types such as `ed25519-sk`, for example on a YubiKey or with Touch ID). This page explains how certificates work when you sign in and connect. For hardware keys, see [Use hardware keys for SSH](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-hardware-keys/index.md>). For the steps, see [Set up SSH access](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md>).
+VBC systems do not accept passwords or regular public keys in `~/.ssh/authorized_keys`. They accept two kinds of credentials: short-lived SSH certificates, and registered hardware security keys (`sk-*` key types such as `ed25519-sk`, for example on a YubiKey or with Touch ID). This page explains how certificates work when you sign in and connect. For hardware keys, see [Use hardware keys for SSH](<https://docs.vbc.ac.at/research-computing/ssh-hardware-keys/index.md>). For the steps, see [Set up SSH access](<https://docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md>).
 
 ## Certificates instead of keys
 
@@ -69,13 +69,13 @@ The jump host only forwards a TCP channel. It does not pass your authentication 
 
 ## Host keys
 
-VBC hosts also have certificates, signed by the SSH host CA. When you [trust the VBC SSH CA](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md#trust-the-vbc-ssh-ca>), your client learns to trust every VBC host automatically.
+VBC hosts also have certificates, signed by the SSH host CA. When you [trust the VBC SSH CA](<https://docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md#trust-the-vbc-ssh-ca>), your client learns to trust every VBC host automatically.
 
 > [!WARNING]
 >
 > **Never accept a host key prompt**
 >
-> If everything is set up correctly, SSH never asks you to verify a host key when you connect to a VBC host. If it does, stop. The prompt means a configuration mismatch or an untrusted path, not something to accept. See [Troubleshoot SSH access](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md>), or ask in the support channel of your service.
+> If everything is set up correctly, SSH never asks you to verify a host key when you connect to a VBC host. If it does, stop. The prompt means a configuration mismatch or an untrusted path, not something to accept. See [Troubleshoot SSH access](<https://docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md>), or ask in the support channel of your service.
 
 ## Certificate lifetime
 

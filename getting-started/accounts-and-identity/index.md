@@ -1,8 +1,8 @@
 ---
 title: Your account
 description: Understand VBC account services, passwords, groups, and identity-related support.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/getting-started/accounts-and-identity/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/getting-started/accounts-and-identity/index.md
+canonical_url: https://docs.vbc.ac.at/getting-started/accounts-and-identity/
+markdown_url: https://docs.vbc.ac.at/getting-started/accounts-and-identity/index.md
 last_updated: '2026-10-09'
 section: Getting started
 audience:

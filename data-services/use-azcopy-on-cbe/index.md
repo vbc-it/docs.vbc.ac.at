@@ -1,8 +1,8 @@
 ---
 title: Use AzCopy on CBE.next
 description: Use AzCopy from CBE.next to transfer data to and from Azure Storage.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/use-azcopy-on-cbe/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md
+canonical_url: https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/
+markdown_url: https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md
 last_updated: '2026-11-26'
 section: Data services
 audience:
@@ -19,7 +19,7 @@ status: current
 
 ## Overview
 
-Because storage space on CBE.next is limited, users and groups are encouraged to clean up data they no longer need. Some data must be archived for a longer period. IT provides an archive storage solution on Microsoft Azure for cold data. For more information, see [Azure archive](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/azure-archive/index.md>). The archive solution can be used from client machines. For large datasets, IT recommends using the [AzCopy](<https://docs.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-v10>) tool on CBE.next.
+Because storage space on CBE.next is limited, users and groups are encouraged to clean up data they no longer need. Some data must be archived for a longer period. IT provides an archive storage solution on Microsoft Azure for cold data. For more information, see [Azure archive](<https://docs.vbc.ac.at/data-services/azure-archive/index.md>). The archive solution can be used from client machines. For large datasets, IT recommends using the [AzCopy](<https://docs.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-v10>) tool on CBE.next.
 
 ## Workflow
 
@@ -57,7 +57,7 @@ azcopy version 10.34.0
 
 ### Get a compute node within the tmux session
 
-How you get a compute node depends on how long the transfer takes. Sessions started with `salloc` end after at most 4 hours, even if you request more; see [Run interactive work](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md#run-interactive-work>).
+How you get a compute node depends on how long the transfer takes. Sessions started with `salloc` end after at most 4 hours, even if you request more; see [Run interactive work](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md#run-interactive-work>).
 
 **Transfers that take up to 4 hours:** inside the tmux session, start an interactive Slurm job. The prompt shows the name of the compute node once the session starts:
 
@@ -65,7 +65,7 @@ How you get a compute node depends on how long the transfer takes. Sessions star
 [username@cbe-login-1 ~]$ salloc --time=04:00:00 --cpus-per-task=16 --mem-per-cpu=2G
 ```
 
-**Longer transfers:** inside the tmux session, submit a placeholder batch job that holds the resources, and connect to its node with SSH. The QOS `medium` allows up to 2 days and `long` up to 14 days; see [Partitions, time limits, and QOS](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#partitions-time-limits-and-qos>). Set `--time` to your expected transfer time plus a margin:
+**Longer transfers:** inside the tmux session, submit a placeholder batch job that holds the resources, and connect to its node with SSH. The QOS `medium` allows up to 2 days and `long` up to 14 days; see [Partitions, time limits, and QOS](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#partitions-time-limits-and-qos>). Set `--time` to your expected transfer time plus a margin:
 
 ```console
 [username@cbe-login-1 ~]$ sbatch --job-name=azcopy-hold --partition=c --qos=medium --time=2-00:00:00 --cpus-per-task=16 --mem-per-cpu=2G --output=/dev/null --wrap "sleep infinity"
@@ -82,7 +82,7 @@ Submitted batch job 1234567
 [username@cbe-c3-1 ~]$
 ```
 
-You can connect to a compute node only while your job runs on it. Slurm adds your SSH session to the job, so AzCopy runs within the job's resources; see [Inspect a running job on its node](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md#inspect-a-running-job-on-its-node>).
+You can connect to a compute node only while your job runs on it. Slurm adds your SSH session to the job, so AzCopy runs within the job's resources; see [Inspect a running job on its node](<https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md#inspect-a-running-job-on-its-node>).
 
 ### Sync a folder to Azure archive storage
 
@@ -98,13 +98,13 @@ INFO: If you plan to use AzCopy with a B2B account (where the account's home ten
 
 Open [microsoft.com/devicelogin](<https://microsoft.com/devicelogin>) in your browser and enter the one-time code from the command line.
 
-[![Microsoft device login page with one-time code entry field for AzCopy authentication](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/assets/use-azcopy-on-cbe/azcopy1.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/assets/use-azcopy-on-cbe/azcopy1.png>)
+[![Microsoft device login page with one-time code entry field for AzCopy authentication](<https://docs.vbc.ac.at/data-services/assets/use-azcopy-on-cbe/azcopy1.png>)](<https://docs.vbc.ac.at/data-services/assets/use-azcopy-on-cbe/azcopy1.png>)
 
 Microsoft device login page with one-time code entry field for AzCopy authentication
 
 Choose your account.
 
-[![Microsoft Azure account selection page showing available accounts for AzCopy](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/assets/use-azcopy-on-cbe/azcopy2.png>)](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/assets/use-azcopy-on-cbe/azcopy2.png>)
+[![Microsoft Azure account selection page showing available accounts for AzCopy](<https://docs.vbc.ac.at/data-services/assets/use-azcopy-on-cbe/azcopy2.png>)](<https://docs.vbc.ac.at/data-services/assets/use-azcopy-on-cbe/azcopy2.png>)
 
 Microsoft Azure account selection page showing available accounts for AzCopy
 

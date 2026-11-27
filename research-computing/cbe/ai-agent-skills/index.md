@@ -1,8 +1,8 @@
 ---
 title: Use AI assistants with CBE.next
 description: Use, check, or install the CLIP-HPC agent plugins that teach Claude Code, Codex, and OpenCode how to work on CBE.next and the Vienna Tier-2.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ai-agent-skills/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ai-agent-skills/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/cbe/ai-agent-skills/
+markdown_url: https://docs.vbc.ac.at/research-computing/cbe/ai-agent-skills/index.md
 last_updated: '2026-10-30'
 section: Research computing
 audience:
@@ -28,11 +28,11 @@ The skills come in two plugins:
 | Plugin | For |
 | --- | --- |
 | `cbe` | Everyone who uses CBE.next: connecting, Slurm jobs and GPUs, software, data, performance, failed jobs, support tickets, and the migration from legacy CBE. |
-| `grid` | The grid experiment groups (ALICE, CMS, and Belle II): grid certificates and proxies, experiment software, EOS and XRootD, and jobs on the [Vienna Tier-2](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/grid/index.md>). Install it together with `cbe`. |
+| `grid` | The grid experiment groups (ALICE, CMS, and Belle II): grid certificates and proxies, experiment software, EOS and XRootD, and jobs on the [Vienna Tier-2](<https://docs.vbc.ac.at/research-computing/cbe/grid/index.md>). Install it together with `cbe`. |
 
 Install whole plugins, not single skills, because the skills refer to each other. The skills in each plugin change between releases; the [skill list in the repository](<https://github.com/CLIP-HPC/skills#skills>) is always current.
 
-The skills need no API key or extra server. To run commands on the cluster, the assistant uses your existing [SSH access](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>) and a valid certificate.
+The skills need no API key or extra server. To run commands on the cluster, the assistant uses your existing [SSH access](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>) and a valid certificate.
 
 ## Where the plugins are already installed
 
@@ -157,7 +157,7 @@ You can also call a skill directly:
 
 ## Related
 
-- [CBE.next quick start](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/quick-start/index.md>)
-- [Troubleshoot CBE.next and get support](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>)
-- [Migrate from legacy CBE to CBE.next](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>)
-- [Agent access to this documentation](<https://vbc-it.github.io/docs.vbc.ac.at/agent-access/index.md>)
+- [CBE.next quick start](<https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md>)
+- [Troubleshoot CBE.next and get support](<https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>)
+- [Migrate from legacy CBE to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/migrate-from-cbe/index.md>)
+- [Agent access to this documentation](<https://docs.vbc.ac.at/agent-access/index.md>)

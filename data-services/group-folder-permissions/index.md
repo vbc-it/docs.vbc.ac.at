@@ -1,8 +1,8 @@
 ---
 title: Permissions on group folders
 description: Understand the five permission groups of a group folder, how permissions are inherited, why access is granted to groups, and how group admins change permissions.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/group-folder-permissions/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/data-services/group-folder-permissions/index.md
+canonical_url: https://docs.vbc.ac.at/data-services/group-folder-permissions/
+markdown_url: https://docs.vbc.ac.at/data-services/group-folder-permissions/index.md
 last_updated: '2026-10-14'
 section: Data services
 audience:
@@ -36,7 +36,7 @@ Access to a group folder is granted through five groups, one for each level of a
 | Traverse | `.traverse` | Pass through the folder to reach a subfolder, without seeing what else is in it. |
 | Deny | `.deny` | Blocked, even if the person is a member of another group that has access. |
 
-You do not get these permissions directly on your account. Your membership in the groups decides what you can do. To change your access or the access of someone in your group, [request the change at the IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>).
+You do not get these permissions directly on your account. Your membership in the groups decides what you can do. To change your access or the access of someone in your group, [request the change at the IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>).
 
 ## How permissions are inherited
 
@@ -60,7 +60,7 @@ A subfolder can be made independent of the folder above it. This is called break
 >
 > Do not break the inheritance and do not add permissions for single accounts to subfolders. An exception applies only to that subfolder, and it has to be maintained by hand. When people join or leave the group, exceptions are easily forgotten, and nobody sees any more who has access. Folders with broken inheritance also make later changes of permissions slower and more error-prone.
 
-If a subfolder needs a different circle of people, for example because it holds restricted data, contact the [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>) first. IT can suggest a solution that keeps the permissions maintainable.
+If a subfolder needs a different circle of people, for example because it holds restricted data, contact the [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>) first. IT can suggest a solution that keeps the permissions maintainable.
 
 ## Why permissions are granted to groups
 
@@ -87,13 +87,13 @@ To see who has access to a folder:
 2. Open the **Security** tab and select **Advanced**.
 3. Look at the **Principal** column for the groups and users, and at the **Inherited from** column for where each entry comes from.
 
-Open the storage with the path `\\storage.vbc.ac.at\groups\[group]`. See [Storage](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage/index.md>) for all paths.
+Open the storage with the path `\\storage.vbc.ac.at\groups\[group]`. See [Storage](<https://docs.vbc.ac.at/data-services/storage/index.md>) for all paths.
 
 A change on a folder with many files runs for a long time. Change permissions only on the folder that needs the change, not on a higher folder.
 
 ### If your group has no Windows computer
 
-You do not need to own a Windows computer. Use Windows Explorer in [Remote Apps](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/remote-apps/index.md>) from any computer, for example a Mac:
+You do not need to own a Windows computer. Use Windows Explorer in [Remote Apps](<https://docs.vbc.ac.at/campus-services/remote-apps/index.md>) from any computer, for example a Mac:
 
 1. Open [remoteapps.vbc.ac.at](<https://remoteapps.vbc.ac.at/>) in your browser and sign in with your institute credentials.
 2. Start **Windows Explorer**.
@@ -103,7 +103,7 @@ Private computers that you connect to the campus network get only guest internet
 
 ## Related
 
-- [Group folder structure](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/group-folder-structure/index.md>): The usual folders in a group folder.
-- [Remote Apps](<https://vbc-it.github.io/docs.vbc.ac.at/campus-services/remote-apps/index.md>): Use Windows applications, including Windows Explorer, in your browser.
-- [Storage](<https://vbc-it.github.io/docs.vbc.ac.at/data-services/storage/index.md>): Storage locations and access paths.
-- [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>): Request a change of access.
+- [Group folder structure](<https://docs.vbc.ac.at/data-services/group-folder-structure/index.md>): The usual folders in a group folder.
+- [Remote Apps](<https://docs.vbc.ac.at/campus-services/remote-apps/index.md>): Use Windows applications, including Windows Explorer, in your browser.
+- [Storage](<https://docs.vbc.ac.at/data-services/storage/index.md>): Storage locations and access paths.
+- [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>): Request a change of access.

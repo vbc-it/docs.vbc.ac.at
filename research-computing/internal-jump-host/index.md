@@ -1,8 +1,8 @@
 ---
 title: Access internal service systems
 description: Reach approved internal core-facility service systems through certificate-based SSH access.
-canonical_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/internal-jump-host/
-markdown_url: https://vbc-it.github.io/docs.vbc.ac.at/research-computing/internal-jump-host/index.md
+canonical_url: https://docs.vbc.ac.at/research-computing/internal-jump-host/
+markdown_url: https://docs.vbc.ac.at/research-computing/internal-jump-host/index.md
 last_updated: '2026-10-29'
 section: Research computing
 audience:
@@ -33,7 +33,7 @@ This jump host is for operators and administrators of specific internal core-fac
 
 ## Prerequisites
 
-Access uses the same certificate-based SSH authentication as the rest of VBC. If you haven't set up `step` and obtained a certificate yet, see [Set up SSH access](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md>) first.
+Access uses the same certificate-based SSH authentication as the rest of VBC. If you haven't set up `step` and obtained a certificate yet, see [Set up SSH access](<https://docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md>) first.
 
 Request a certificate for this jump host:
 
@@ -57,7 +57,7 @@ step ssh login --provisioner=VBC_user vbc-jump
 
 ## Requesting access
 
-Access is granted per service group, and each group can only reach the hosts and ports assigned to it. Contact the [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>) to:
+Access is granted per service group, and each group can only reach the hosts and ports assigned to it. Contact the [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>) to:
 
 - request that your account be added to the access group for your service, and
 - get the exact target hostname(s) and port(s) approved for your group.
@@ -130,7 +130,7 @@ Note that `HostName` here is the jump host itself, not the target — there's no
 
 ## Troubleshooting
 
-- **Connection rejected / "administratively prohibited" when forwarding** — the target host or port most likely isn't in your group's allow-list. Contact the [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>) to confirm your approved targets.
-- **Certificate, agent, or host-key issues** — see [Troubleshoot SSH access](<https://vbc-it.github.io/docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md>).
+- **Connection rejected / "administratively prohibited" when forwarding** — the target host or port most likely isn't in your group's allow-list. Contact the [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>) to confirm your approved targets.
+- **Certificate, agent, or host-key issues** — see [Troubleshoot SSH access](<https://docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md>).
 
-If issues persist, contact the [IT Servicedesk](<https://vbc-it.github.io/docs.vbc.ac.at/support/it-servicedesk/index.md>).
+If issues persist, contact the [IT Servicedesk](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>).
