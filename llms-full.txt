@@ -3,8 +3,7 @@
 > VBC campus documentation covering getting started, campus services, data services, research computing (CBE.next, legacy CBE, CryoSPARC, and related services), business administration (SAP, SAGE DPW), hosting and publishing, and support.
 
 Every page is available as Markdown at `index.md` under its canonical URL
-(e.g. `https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md`),
-or by sending `Accept: text/markdown` to the canonical HTML URL.
+(e.g. `https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md`).
 
 For the full content of all pages in one file, see
 <https://docs.vbc.ac.at/llms-full.txt>.
@@ -68,7 +67,7 @@ Find documentation for VBC campus services, data, research computing, business a
 - **Share this site:** print a [QR code poster](<https://docs.vbc.ac.at/poster/index.md>) for your lab or office.
 
 Source: <https://docs.vbc.ac.at/agent-access/>
-Last updated: 2026-11-12
+Last updated: 2026-11-27
 
 # Agent access to this documentation
 
@@ -95,7 +94,7 @@ Every page on this site has a Markdown endpoint. Append `index.md` to the canoni
 | `https://docs.vbc.ac.at/research-computing/` | `https://docs.vbc.ac.at/research-computing/index.md` |
 | `https://docs.vbc.ac.at/data-services/storage/` | `https://docs.vbc.ac.at/data-services/storage/index.md` |
 
-The Markdown is generated from the rendered page, so admonitions, tabs, and other site-specific syntax are converted to plain Markdown. Content tabs become headings, and images keep their alt text and URL. Older URLs of the form `https://docs.vbc.ac.at/data-services/storage.md` still work.
+The Markdown is generated from the rendered page, so admonitions, tabs, and other site-specific syntax are converted to plain Markdown. Content tabs become headings, and images keep their alt text and URL.
 
 Each Markdown page starts with YAML front matter that helps an agent choose the right page:
 
@@ -116,31 +115,22 @@ status: current
 
 `status` is `legacy` for pages about systems that are being retired, such as legacy CBE. In `llms.txt`, each page is listed with its title and description, and `llms-full.txt` starts each page with its source URL and last update.
 
-Alternatively, send an `Accept: text/markdown` header to any canonical URL:
-
-```bash
-curl -H "Accept: text/markdown" https://docs.vbc.ac.at/research-computing/
-```
-
-The server responds with `Content-Type: text/markdown; charset=utf-8` and the page's Markdown.
+Request the Markdown URL itself. The site is served as static files, so the server returns the same HTML for every `Accept` header.
 
 ## Discovery signals
 
 The site implements the [agent-readiness specification](<https://specification.website/spec/agent-readiness/>) and [Content Signals](<https://contentsignals.org/>) so agents can discover capabilities automatically.
 
-### HTTP Link headers
+### Links in the HTML head
 
-Every HTML response includes a `Link` header pointing to the machine-readable surfaces. The header is one line; it is wrapped here for reading:
+Every HTML page links to its Markdown version and to `llms.txt` in its `<head>`:
 
-```text
-Link: </llms.txt>; rel="describedby";
-        type="text/plain"; title="Site index for LLMs",
-      </sitemap.xml>; rel="sitemap"; type="application/xml",
-      </.well-known/agent-skills/index.json>;
-        rel="agent-skills"; type="application/json"
+```html
+<link rel="describedby" href="../llms.txt">
+<link rel="alternate" type="text/markdown" href="./index.md">
 ```
 
-An agent hitting any page can parse these headers to find `llms.txt`, the sitemap, and the agent skills index without prior knowledge of the site structure.
+An agent that loads any page can follow these links to the page's Markdown and to the page index without prior knowledge of the site structure. The server sends no HTTP `Link` headers.
 
 ### robots.txt and Content Signals
 
@@ -167,7 +157,7 @@ The `/llms.txt` file is generated at build time and lists every page, grouped by
 
 ### Agent skills
 
-The site publishes an [agent skills](<https://specification.website/spec/agent-readiness/agent-skills-discovery/>) index at `/.well-known/agent-skills/index.json`. This JSON file lists available skill definitions that teach an agent how to navigate and use the documentation. The skill file itself (`SKILL.md`) contains structured instructions for content discovery, section summaries, and content negotiation details.
+The site publishes an [agent skills](<https://specification.website/spec/agent-readiness/agent-skills-discovery/>) index at `/.well-known/agent-skills/index.json`. This JSON file lists available skill definitions that teach an agent how to navigate and use the documentation. The skill file itself (`SKILL.md`) contains structured instructions for content discovery, section summaries, and the Markdown URL of each page.
 
 ## Connecting agents with MCP
 
@@ -7775,13 +7765,17 @@ Before your last working day:
 For technical questions, contact the IT Servicedesk through the [IT Service Portal](<https://support.vbc.ac.at>). For contract or collaboration questions, contact HR.
 
 Source: <https://docs.vbc.ac.at/support/documentation-changes/>
-Last updated: 2026-11-26
+Last updated: 2026-11-27
 
 # What's new in the documentation
 
 This page lists notable changes to this documentation: new pages, reworked guides, and corrections that change what you do. The newest entries come first. Small fixes such as typos are not listed.
 
 For changes to the CBE.next cluster itself, such as configuration, software, and maintenance outcomes, see the [CBE.next change notes](<https://docs.vbc.ac.at/research-computing/cbe/change-notes/index.md>).
+
+## 2026-11-27
+
+- **Markdown for agents:** request a page's Markdown version at `index.md` under its URL, as [Agent access to this documentation](<https://docs.vbc.ac.at/agent-access/index.md#retrieving-markdown>) describes. The site no longer returns Markdown for an `Accept: text/markdown` header, sends no HTTP `Link` headers, and no longer serves Markdown at older URLs that end in `.md`, such as `/data-services/storage.md`. The `index.md` URLs, `llms.txt`, and `llms-full.txt` are unchanged.
 
 ## 2026-11-26
 

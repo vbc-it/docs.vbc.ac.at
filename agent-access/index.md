@@ -3,7 +3,7 @@ title: Agent access to this documentation
 description: How AI agents and MCP-enabled tools can consume this site programmatically
 canonical_url: https://docs.vbc.ac.at/agent-access/
 markdown_url: https://docs.vbc.ac.at/agent-access/index.md
-last_updated: '2026-11-12'
+last_updated: '2026-11-27'
 section: About this site
 audience:
 - developers
@@ -38,7 +38,7 @@ Every page on this site has a Markdown endpoint. Append `index.md` to the canoni
 | `https://docs.vbc.ac.at/research-computing/` | `https://docs.vbc.ac.at/research-computing/index.md` |
 | `https://docs.vbc.ac.at/data-services/storage/` | `https://docs.vbc.ac.at/data-services/storage/index.md` |
 
-The Markdown is generated from the rendered page, so admonitions, tabs, and other site-specific syntax are converted to plain Markdown. Content tabs become headings, and images keep their alt text and URL. Older URLs of the form `https://docs.vbc.ac.at/data-services/storage.md` still work.
+The Markdown is generated from the rendered page, so admonitions, tabs, and other site-specific syntax are converted to plain Markdown. Content tabs become headings, and images keep their alt text and URL.
 
 Each Markdown page starts with YAML front matter that helps an agent choose the right page:
 
@@ -59,31 +59,22 @@ status: current
 
 `status` is `legacy` for pages about systems that are being retired, such as legacy CBE. In `llms.txt`, each page is listed with its title and description, and `llms-full.txt` starts each page with its source URL and last update.
 
-Alternatively, send an `Accept: text/markdown` header to any canonical URL:
-
-```bash
-curl -H "Accept: text/markdown" https://docs.vbc.ac.at/research-computing/
-```
-
-The server responds with `Content-Type: text/markdown; charset=utf-8` and the page's Markdown.
+Request the Markdown URL itself. The site is served as static files, so the server returns the same HTML for every `Accept` header.
 
 ## Discovery signals
 
 The site implements the [agent-readiness specification](<https://specification.website/spec/agent-readiness/>) and [Content Signals](<https://contentsignals.org/>) so agents can discover capabilities automatically.
 
-### HTTP Link headers
+### Links in the HTML head
 
-Every HTML response includes a `Link` header pointing to the machine-readable surfaces. The header is one line; it is wrapped here for reading:
+Every HTML page links to its Markdown version and to `llms.txt` in its `<head>`:
 
-```text
-Link: </llms.txt>; rel="describedby";
-        type="text/plain"; title="Site index for LLMs",
-      </sitemap.xml>; rel="sitemap"; type="application/xml",
-      </.well-known/agent-skills/index.json>;
-        rel="agent-skills"; type="application/json"
+```html
+<link rel="describedby" href="../llms.txt">
+<link rel="alternate" type="text/markdown" href="./index.md">
 ```
 
-An agent hitting any page can parse these headers to find `llms.txt`, the sitemap, and the agent skills index without prior knowledge of the site structure.
+An agent that loads any page can follow these links to the page's Markdown and to the page index without prior knowledge of the site structure. The server sends no HTTP `Link` headers.
 
 ### robots.txt and Content Signals
 
@@ -110,7 +101,7 @@ The `/llms.txt` file is generated at build time and lists every page, grouped by
 
 ### Agent skills
 
-The site publishes an [agent skills](<https://specification.website/spec/agent-readiness/agent-skills-discovery/>) index at `/.well-known/agent-skills/index.json`. This JSON file lists available skill definitions that teach an agent how to navigate and use the documentation. The skill file itself (`SKILL.md`) contains structured instructions for content discovery, section summaries, and content negotiation details.
+The site publishes an [agent skills](<https://specification.website/spec/agent-readiness/agent-skills-discovery/>) index at `/.well-known/agent-skills/index.json`. This JSON file lists available skill definitions that teach an agent how to navigate and use the documentation. The skill file itself (`SKILL.md`) contains structured instructions for content discovery, section summaries, and the Markdown URL of each page.
 
 ## Connecting agents with MCP
 

@@ -3,7 +3,7 @@ title: What's new in the documentation
 description: Notable changes to this documentation site, newest first.
 canonical_url: https://docs.vbc.ac.at/support/documentation-changes/
 markdown_url: https://docs.vbc.ac.at/support/documentation-changes/index.md
-last_updated: '2026-11-26'
+last_updated: '2026-11-27'
 section: Support
 audience:
 - campus-users
@@ -18,6 +18,10 @@ status: current
 This page lists notable changes to this documentation: new pages, reworked guides, and corrections that change what you do. The newest entries come first. Small fixes such as typos are not listed.
 
 For changes to the CBE.next cluster itself, such as configuration, software, and maintenance outcomes, see the [CBE.next change notes](<https://docs.vbc.ac.at/research-computing/cbe/change-notes/index.md>).
+
+## 2026-11-27
+
+- **Markdown for agents:** request a page's Markdown version at `index.md` under its URL, as [Agent access to this documentation](<https://docs.vbc.ac.at/agent-access/index.md#retrieving-markdown>) describes. The site no longer returns Markdown for an `Accept: text/markdown` header, sends no HTTP `Link` headers, and no longer serves Markdown at older URLs that end in `.md`, such as `/data-services/storage.md`. The `index.md` URLs, `llms.txt`, and `llms-full.txt` are unchanged.
 
 ## 2026-11-26
 

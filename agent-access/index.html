@@ -4530,10 +4530,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#http-link-headers" class="md-nav__link">
+  <a href="#links-in-the-html-head" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        HTTP Link headers
+        Links in the HTML head
       </span>
     </span>
   </a>
@@ -4740,7 +4740,7 @@
 </tr>
 </tbody>
 </table>
-<p>The Markdown is generated from the rendered page, so admonitions, tabs, and other site-specific syntax are converted to plain Markdown. Content tabs become headings, and images keep their alt text and URL. Older URLs of the form <code>https://docs.vbc.ac.at/data-services/storage.md</code> still work.</p>
+<p>The Markdown is generated from the rendered page, so admonitions, tabs, and other site-specific syntax are converted to plain Markdown. Content tabs become headings, and images keep their alt text and URL.</p>
 <p>Each Markdown page starts with YAML front matter that helps an agent choose the right page:</p>
 <div class="language-yaml highlight"><pre><span></span><code><span id="__span-0-1"><span class="nn">---</span>
 </span><span id="__span-0-2"><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Choose storage and transfer data</span>
@@ -4756,27 +4756,21 @@
 </span><span id="__span-0-12"><span class="nn">---</span>
 </span></code></pre></div>
 <p><code>status</code> is <code>legacy</code> for pages about systems that are being retired, such as legacy CBE. In <code>llms.txt</code>, each page is listed with its title and description, and <code>llms-full.txt</code> starts each page with its source URL and last update.</p>
-<p>Alternatively, send an <code>Accept: text/markdown</code> header to any canonical URL:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1">curl<span class="w"> </span>-H<span class="w"> </span><span class="s2">&quot;Accept: text/markdown&quot;</span><span class="w"> </span>https://docs.vbc.ac.at/research-computing/
-</span></code></pre></div>
-<p>The server responds with <code>Content-Type: text/markdown; charset=utf-8</code> and the page's Markdown.</p>
+<p>Request the Markdown URL itself. The site is served as static files, so the server returns the same HTML for every <code>Accept</code> header.</p>
 <h2 id="discovery-signals">Discovery signals<a class="headerlink" href="#discovery-signals" title="Permanent link">&para;</a></h2>
 <p>The site implements the <a href="https://specification.website/spec/agent-readiness/">agent-readiness specification</a> and <a href="https://contentsignals.org/">Content Signals</a> so agents can discover capabilities automatically.</p>
-<h3 id="http-link-headers">HTTP Link headers<a class="headerlink" href="#http-link-headers" title="Permanent link">&para;</a></h3>
-<p>Every HTML response includes a <code>Link</code> header pointing to the machine-readable surfaces. The header is one line; it is wrapped here for reading:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1">Link: &lt;/llms.txt&gt;; rel=&quot;describedby&quot;;
-</span><span id="__span-2-2">        type=&quot;text/plain&quot;; title=&quot;Site index for LLMs&quot;,
-</span><span id="__span-2-3">      &lt;/sitemap.xml&gt;; rel=&quot;sitemap&quot;; type=&quot;application/xml&quot;,
-</span><span id="__span-2-4">      &lt;/.well-known/agent-skills/index.json&gt;;
-</span><span id="__span-2-5">        rel=&quot;agent-skills&quot;; type=&quot;application/json&quot;
+<h3 id="links-in-the-html-head">Links in the HTML head<a class="headerlink" href="#links-in-the-html-head" title="Permanent link">&para;</a></h3>
+<p>Every HTML page links to its Markdown version and to <code>llms.txt</code> in its <code>&lt;head&gt;</code>:</p>
+<div class="language-html highlight"><pre><span></span><code><span id="__span-1-1"><span class="p">&lt;</span><span class="nt">link</span> <span class="na">rel</span><span class="o">=</span><span class="s">&quot;describedby&quot;</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;../llms.txt&quot;</span><span class="p">&gt;</span>
+</span><span id="__span-1-2"><span class="p">&lt;</span><span class="nt">link</span> <span class="na">rel</span><span class="o">=</span><span class="s">&quot;alternate&quot;</span> <span class="na">type</span><span class="o">=</span><span class="s">&quot;text/markdown&quot;</span> <span class="na">href</span><span class="o">=</span><span class="s">&quot;./index.md&quot;</span><span class="p">&gt;</span>
 </span></code></pre></div>
-<p>An agent hitting any page can parse these headers to find <code>llms.txt</code>, the sitemap, and the agent skills index without prior knowledge of the site structure.</p>
+<p>An agent that loads any page can follow these links to the page's Markdown and to the page index without prior knowledge of the site structure. The server sends no HTTP <code>Link</code> headers.</p>
 <h3 id="robotstxt-and-content-signals">robots.txt and Content Signals<a class="headerlink" href="#robotstxt-and-content-signals" title="Permanent link">&para;</a></h3>
 <p>The <code>robots.txt</code> file explicitly permits all crawlers and declares Content Signals:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1">User-agent: *
-</span><span id="__span-3-2">Allow: /
-</span><span id="__span-3-3">
-</span><span id="__span-3-4">Content-Signal: search=yes, ai-input=yes, ai-train=yes
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1">User-agent: *
+</span><span id="__span-2-2">Allow: /
+</span><span id="__span-2-3">
+</span><span id="__span-2-4">Content-Signal: search=yes, ai-input=yes, ai-train=yes
 </span></code></pre></div>
 <p>The three signals indicate:</p>
 <ul>
@@ -4788,20 +4782,20 @@
 <h3 id="llmstxt">llms.txt<a class="headerlink" href="#llmstxt" title="Permanent link">&para;</a></h3>
 <p>The <code>/llms.txt</code> file is generated at build time and lists every page, grouped by section, with its Markdown URL. It is designed for agents that need a quick overview of what content is available without parsing the full sitemap.</p>
 <h3 id="agent-skills">Agent skills<a class="headerlink" href="#agent-skills" title="Permanent link">&para;</a></h3>
-<p>The site publishes an <a href="https://specification.website/spec/agent-readiness/agent-skills-discovery/">agent skills</a> index at <code>/.well-known/agent-skills/index.json</code>. This JSON file lists available skill definitions that teach an agent how to navigate and use the documentation. The skill file itself (<code>SKILL.md</code>) contains structured instructions for content discovery, section summaries, and content negotiation details.</p>
+<p>The site publishes an <a href="https://specification.website/spec/agent-readiness/agent-skills-discovery/">agent skills</a> index at <code>/.well-known/agent-skills/index.json</code>. This JSON file lists available skill definitions that teach an agent how to navigate and use the documentation. The skill file itself (<code>SKILL.md</code>) contains structured instructions for content discovery, section summaries, and the Markdown URL of each page.</p>
 <h2 id="connecting-agents-with-mcp">Connecting agents with MCP<a class="headerlink" href="#connecting-agents-with-mcp" title="Permanent link">&para;</a></h2>
 <p><a href="https://modelcontextprotocol.io/">Model Context Protocol (MCP)</a> is an open standard for connecting AI agents to external data sources and tools. You can use MCP servers that support web fetching to give your agent direct access to this documentation.</p>
 <h3 id="using-the-fetch-mcp-server">Using the fetch MCP server<a class="headerlink" href="#using-the-fetch-mcp-server" title="Permanent link">&para;</a></h3>
 <p>The <a href="https://github.com/modelcontextprotocol/servers/tree/main/src/fetch">reference fetch MCP server</a> can retrieve any URL as Markdown. Once configured, your agent can fetch pages from this site on demand.</p>
 <p><strong>Example MCP server configuration (Claude Desktop, Cursor, or similar):</strong></p>
-<div class="language-json highlight"><pre><span></span><code><span id="__span-4-1"><span class="p">{</span>
-</span><span id="__span-4-2"><span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-4-3"><span class="w">    </span><span class="nt">&quot;fetch&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
-</span><span id="__span-4-4"><span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;uvx&quot;</span><span class="p">,</span>
-</span><span id="__span-4-5"><span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;mcp-server-fetch&quot;</span><span class="p">]</span>
-</span><span id="__span-4-6"><span class="w">    </span><span class="p">}</span>
-</span><span id="__span-4-7"><span class="w">  </span><span class="p">}</span>
-</span><span id="__span-4-8"><span class="p">}</span>
+<div class="language-json highlight"><pre><span></span><code><span id="__span-3-1"><span class="p">{</span>
+</span><span id="__span-3-2"><span class="w">  </span><span class="nt">&quot;mcpServers&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-3-3"><span class="w">    </span><span class="nt">&quot;fetch&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+</span><span id="__span-3-4"><span class="w">      </span><span class="nt">&quot;command&quot;</span><span class="p">:</span><span class="w"> </span><span class="s2">&quot;uvx&quot;</span><span class="p">,</span>
+</span><span id="__span-3-5"><span class="w">      </span><span class="nt">&quot;args&quot;</span><span class="p">:</span><span class="w"> </span><span class="p">[</span><span class="s2">&quot;mcp-server-fetch&quot;</span><span class="p">]</span>
+</span><span id="__span-3-6"><span class="w">    </span><span class="p">}</span>
+</span><span id="__span-3-7"><span class="w">  </span><span class="p">}</span>
+</span><span id="__span-3-8"><span class="p">}</span>
 </span></code></pre></div>
 <p>With this configured, an agent can:</p>
 <ol>
@@ -4811,14 +4805,14 @@
 </ol>
 <h3 id="using-a-custom-instructions-or-system-prompt">Using a custom instructions or system prompt<a class="headerlink" href="#using-a-custom-instructions-or-system-prompt" title="Permanent link">&para;</a></h3>
 <p>If your agent or coding assistant supports custom instructions, you can point it at the skill definition directly. Add something like this to your system prompt or agent configuration:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1">For questions about VBC IT services, research computing, or campus
-</span><span id="__span-5-2">applications, fetch https://docs.vbc.ac.at/llms.txt for a page index,
-</span><span id="__span-5-3">then retrieve individual pages by appending index.md to the canonical URL.
-</span><span id="__span-5-4">Full content: https://docs.vbc.ac.at/llms-full.txt
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1">For questions about VBC IT services, research computing, or campus
+</span><span id="__span-4-2">applications, fetch https://docs.vbc.ac.at/llms.txt for a page index,
+</span><span id="__span-4-3">then retrieve individual pages by appending index.md to the canonical URL.
+</span><span id="__span-4-4">Full content: https://docs.vbc.ac.at/llms-full.txt
 </span></code></pre></div>
 <h3 id="using-the-agent-skill-file">Using the agent skill file<a class="headerlink" href="#using-the-agent-skill-file" title="Permanent link">&para;</a></h3>
 <p>If your tool supports the agent skills specification, point it at:</p>
-<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1">https://docs.vbc.ac.at/.well-known/agent-skills/index.json
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1">https://docs.vbc.ac.at/.well-known/agent-skills/index.json
 </span></code></pre></div>
 <p>The skill file tells an agent how to navigate the site and how to help a user with a task. See <a href="#guidance-for-agents-that-act-for-users">Guidance for agents that act for users</a>.</p>
 <h2 id="guidance-for-agents-that-act-for-users">Guidance for agents that act for users<a class="headerlink" href="#guidance-for-agents-that-act-for-users" title="Permanent link">&para;</a></h2>
@@ -4952,10 +4946,10 @@
   · <a href="././">Agent access</a>
   · <a href="../poster/">Poster</a>
   
-    · Version: v1.3.2 (6c3ac8e81568)
+    · Version: v1.3.3 (e02d5ab0df70)
   
   
-      · page last updated: 2026-11-12
+      · page last updated: 2026-11-27
   
 
 </div>

@@ -37,8 +37,8 @@ hosting and support.
    Use it only when you need broad context; each page in it starts with its
    source URL and last update.
 
-Sending `Accept: text/markdown` to a canonical HTML URL also returns the
-Markdown version.
+Always request the `index.md` URL for Markdown. The server returns HTML for a
+canonical URL, whatever the `Accept` header says.
 
 ## How to help a user
 

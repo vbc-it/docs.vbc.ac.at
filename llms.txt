@@ -3,8 +3,7 @@
 > VBC campus documentation covering getting started, campus services, data services, research computing (CBE.next, legacy CBE, CryoSPARC, and related services), business administration (SAP, SAGE DPW), hosting and publishing, and support.
 
 Every page is available as Markdown at `index.md` under its canonical URL
-(e.g. `https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md`),
-or by sending `Accept: text/markdown` to the canonical HTML URL.
+(e.g. `https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md`).
 
 For the full content of all pages in one file, see
 <https://docs.vbc.ac.at/llms-full.txt>.
