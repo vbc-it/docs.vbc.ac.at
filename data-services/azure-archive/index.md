@@ -24,7 +24,7 @@ Don't use the archive as a second copy of data you still work with: getting data
 
 ## How the archive works
 
-- **One archive per group:** each research group has its own storage account with one archive container, usually at `https://<group>vbc.blob.core.windows.net/archive`. IT gives you the exact address.
+- **One archive per group:** each research group has its own storage account with one archive container, usually at `https://<group>vbc.blob.core.windows.net/<group>archive`. IT gives you the exact address.
 - **Uploaders and readers:** your group decides who can upload, with as many uploaders as it needs. Other group members can get read access.
 - **Tools:** upload large folders with [AzCopy on CBE.next](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>). Use [Azure Storage Explorer](<https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md>) to browse the archive and for small uploads.
 - **Storage location:** Azure keeps three copies of your data in one data centre in the EU. There is no copy in a second region and no separate backup. Once you delete the original, the archive copy is the only one.
@@ -89,7 +89,7 @@ To keep costs down:
 Files in the archive tier must be restored ("rehydrated") before anyone can download them. IT does this for you:
 
 1. [Open an IT Servicedesk ticket](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>) with the archive name and the exact folders or files you need.
-2. IT copies the files into a separate rehydration folder in your group's archive. Microsoft quotes up to 15 hours; plan for one to two days.
+2. IT copies the files into a separate rehydration container in your group's storage account, next to the archive container. Microsoft quotes up to 15 hours; plan for one to two days.
 3. When IT confirms, download the files with [AzCopy](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md#download-files-that-are-not-archived-yet>) or [Azure Storage Explorer](<https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md#download-files>).
 
 IT restores a copy because restored originals would go straight back to the archive tier at the next automatic run.

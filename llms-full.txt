@@ -1383,7 +1383,7 @@ Don't use the archive as a second copy of data you still work with: getting data
 
 ## How the archive works
 
-- **One archive per group:** each research group has its own storage account with one archive container, usually at `https://<group>vbc.blob.core.windows.net/archive`. IT gives you the exact address.
+- **One archive per group:** each research group has its own storage account with one archive container, usually at `https://<group>vbc.blob.core.windows.net/<group>archive`. IT gives you the exact address.
 - **Uploaders and readers:** your group decides who can upload, with as many uploaders as it needs. Other group members can get read access.
 - **Tools:** upload large folders with [AzCopy on CBE.next](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>). Use [Azure Storage Explorer](<https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md>) to browse the archive and for small uploads.
 - **Storage location:** Azure keeps three copies of your data in one data centre in the EU. There is no copy in a second region and no separate backup. Once you delete the original, the archive copy is the only one.
@@ -1448,7 +1448,7 @@ To keep costs down:
 Files in the archive tier must be restored ("rehydrated") before anyone can download them. IT does this for you:
 
 1. [Open an IT Servicedesk ticket](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>) with the archive name and the exact folders or files you need.
-2. IT copies the files into a separate rehydration folder in your group's archive. Microsoft quotes up to 15 hours; plan for one to two days.
+2. IT copies the files into a separate rehydration container in your group's storage account, next to the archive container. Microsoft quotes up to 15 hours; plan for one to two days.
 3. When IT confirms, download the files with [AzCopy](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md#download-files-that-are-not-archived-yet>) or [Azure Storage Explorer](<https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md#download-files>).
 
 IT restores a copy because restored originals would go straight back to the archive tier at the next automatic run.
@@ -1966,7 +1966,7 @@ AzCopy is Microsoft's command-line tool for Azure Storage. Use it on CBE.next fo
 ## Before you start
 
 - **Write access:** you must be one of your group's archive uploaders. See [Get access](<https://docs.vbc.ac.at/data-services/azure-archive/index.md#get-access>).
-- **Archive URL:** usually `https://<group>vbc.blob.core.windows.net/archive`, as in the examples below. If IT gave you a different one, use that.
+- **Archive URL:** usually `https://<group>vbc.blob.core.windows.net/<group>archive`, as in the examples below. For a group named `clipster` that is `https://clipstervbc.blob.core.windows.net/clipsterarchive`. If IT gave you a different one, use that.
 - **Final data:** upload data only when it no longer changes. See [Plan before you upload](<https://docs.vbc.ac.at/data-services/azure-archive/index.md#plan-before-you-upload>).
 
 AzCopy is installed on all CBE.next nodes; you don't need to load a module:
@@ -2006,7 +2006,7 @@ azcopy version 10.34.0
 4. Upload the folder. Name the destination after the folder, so that each upload gets its own folder in the archive:
 
    ```bash
-   azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/archive/project-x" --put-md5
+   azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/<group>archive/project-x" --put-md5
    ```
 
    `--put-md5` stores a checksum of each file, which step 6 and later downloads check against.
@@ -2014,7 +2014,7 @@ azcopy version 10.34.0
 6. Compare the folder with the archive. Don't delete the original until this check passes:
 
    ```bash
-   azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/archive/project-x" --compare-hash=MD5 --dry-run
+   azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/<group>archive/project-x" --compare-hash=MD5 --dry-run
    ```
 
    AzCopy compares the checksum of each local file with the checksum stored in the archive. It doesn't upload or change anything.
@@ -2044,7 +2044,7 @@ To reconnect to tmux after you disconnect, run `ssh cbe.next` and then `tmux att
 Run the same `azcopy sync` command again. AzCopy uploads only files that are new or have a newer modification time:
 
 ```bash
-azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/archive/project-x" --put-md5
+azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/<group>archive/project-x" --put-md5
 ```
 
 Files you deleted locally stay in the archive. Don't add `--delete-destination=true`: it deletes files from the archive, which can't be undone and costs extra for archived files.
@@ -2057,14 +2057,14 @@ The checksum is used in three ways:
 
 - **Downloads are checked automatically.** If a downloaded file doesn't match its stored checksum, the download fails instead of leaving a damaged file. Files without a stored checksum are downloaded unchecked; add `--check-md5 FailIfDifferentOrMissing` to refuse them instead.
 - **Before you delete the original,** compare your folder with the archive, as in step 6 of the [quick start](<#quick-start>).
-- **You can read it yourself.** List the stored checksums with `azcopy list "https://<group>vbc.blob.core.windows.net/archive/project-x" --properties "ContentMD5"`. To compute the same value for a local file, run `md5sum <file> | cut -d' ' -f1 | xxd -r -p | base64`.
+- **You can read it yourself.** List the stored checksums with `azcopy list "https://<group>vbc.blob.core.windows.net/<group>archive/project-x" --properties "ContentMD5"`. To compute the same value for a local file, run `md5sum <file> | cut -d' ' -f1 | xxd -r -p | base64`.
 
 ### Compare a folder with the archive before you delete it
 
 This is step 6 of the [quick start](<#quick-start>):
 
 ```bash
-azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/archive/project-x" --compare-hash=MD5 --dry-run
+azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/<group>archive/project-x" --compare-hash=MD5 --dry-run
 ```
 
 - **No restore needed:** the comparison also works for files that are already in the archive tier.
@@ -2077,7 +2077,7 @@ azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.
 Add `--dry-run` to list the files AzCopy would upload, without transferring anything:
 
 ```bash
-azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/archive/project-x" --dry-run
+azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/<group>archive/project-x" --dry-run
 ```
 
 ### Check what is in the archive
@@ -2085,13 +2085,13 @@ azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.
 List the files in an archive folder with their storage tier:
 
 ```bash
-azcopy list "https://<group>vbc.blob.core.windows.net/archive/project-x" --properties "BlobAccessTier;LastModifiedTime"
+azcopy list "https://<group>vbc.blob.core.windows.net/<group>archive/project-x" --properties "BlobAccessTier;LastModifiedTime"
 ```
 
 Count the files and their total size:
 
 ```bash
-azcopy list "https://<group>vbc.blob.core.windows.net/archive/project-x" --running-tally
+azcopy list "https://<group>vbc.blob.core.windows.net/<group>archive/project-x" --running-tally
 ```
 
 `Hot` or `Cool` means you can still download the file directly. `Archive` means IT must [restore it](<https://docs.vbc.ac.at/data-services/azure-archive/index.md#restore-archived-data>) first.
@@ -2142,7 +2142,7 @@ Most transfers finish before the sign-in expires: AzCopy uploads roughly 4 to 13
 For some weeks after upload, files are still in the Hot or Cool tier (see [How your data moves to the archive tier](<https://docs.vbc.ac.at/data-services/azure-archive/index.md#how-your-data-moves-to-the-archive-tier>)), and you can download them directly:
 
 ```bash
-azcopy copy "https://<group>vbc.blob.core.windows.net/archive/project-x/results.csv" /groups/<group>/lab/restore/ --check-md5 FailIfDifferent
+azcopy copy "https://<group>vbc.blob.core.windows.net/<group>archive/project-x/results.csv" /groups/<group>/lab/restore/ --check-md5 FailIfDifferent
 ```
 
 Add `--recursive` to download a whole folder. Downloads cost money even before data is archived, so download only what you need.
@@ -2234,7 +2234,7 @@ Select Azure Environment dialog with Azure selected
 
 ## Find your group's archive
 
-In **Explorer** (the top icon in the left bar), open your institute's subscription \> **Storage Accounts** \> your group's storage account (for example `<group>vbc`) \> **Blob Containers** \> `archive`. Ignore other containers such as `$logs`.
+In **Explorer** (the top icon in the left bar), open your institute's subscription \> **Storage Accounts** \> your group's storage account (for example `<group>vbc`) \> **Blob Containers** \> `<group>archive`. Ignore other containers such as `$logs`.
 
 The archive's files and folders open in the main pane, with **Upload** and **Download** in the toolbar above. The **Access Tier** column shows whether a file is still online (`Hot`, `Cool`) or archived (`Archive`).
 
@@ -2274,7 +2274,7 @@ New files show the access tier `Hot (inferred)`, the storage account's default.
 >
 > **Archive URL for AzCopy**
 >
-> Select the archive container in **Explorer**: the **Properties** pane at the bottom left shows its **URL**, for example `https://<group>vbc.blob.core.windows.net/archive`. [AzCopy](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>) needs this URL.
+> Select the archive container in **Explorer**: the **Properties** pane at the bottom left shows its **URL**, for example `https://<group>vbc.blob.core.windows.net/<group>archive`. [AzCopy](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>) needs this URL.
 
 ## Download files
 
@@ -7888,6 +7888,7 @@ For changes to the CBE.next cluster itself, such as configuration, software, and
 
 ## 2026-12-01
 
+- **Azure archive address corrected:** your group's archive container is named after your group, `<group>archive`, so the address is `https://<group>vbc.blob.core.windows.net/<group>archive`. Earlier today the [Azure archive](<https://docs.vbc.ac.at/data-services/azure-archive/index.md>) guides showed `.../archive`; use the corrected address in AzCopy commands.
 - **Azure archive reworked:** [Azure archive](<https://docs.vbc.ac.at/data-services/azure-archive/index.md>) now explains when uploaded files move to the archive tier, what deleting and restoring cost, how to get access, and how to request a restore. [Use AzCopy on CBE.next](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>) starts with a quick start that ends with comparing your folder with the archive before you delete it, and covers common tasks. You must now run `azcopy login` before a transfer; without it, AzCopy stops with `Autologin not specified`. [Use Azure Storage Explorer](<https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md>) also covers installing it on your own computer.
 
 ## 2026-11-27

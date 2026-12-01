@@ -4811,7 +4811,7 @@
 <figcaption>Select Azure Environment dialog with Azure selected</figcaption>
 </figure>
 <h2 id="find-your-groups-archive">Find your group's archive<a class="headerlink" href="#find-your-groups-archive" title="Permanent link">&para;</a></h2>
-<p>In <strong>Explorer</strong> (the top icon in the left bar), open your institute's subscription &gt; <strong>Storage Accounts</strong> &gt; your group's storage account (for example <code>&lt;group&gt;vbc</code>) &gt; <strong>Blob Containers</strong> &gt; <code>archive</code>. Ignore other containers such as <code>$logs</code>.</p>
+<p>In <strong>Explorer</strong> (the top icon in the left bar), open your institute's subscription &gt; <strong>Storage Accounts</strong> &gt; your group's storage account (for example <code>&lt;group&gt;vbc</code>) &gt; <strong>Blob Containers</strong> &gt; <code>&lt;group&gt;archive</code>. Ignore other containers such as <code>$logs</code>.</p>
 <p>The archive's files and folders open in the main pane, with <strong>Upload</strong> and <strong>Download</strong> in the toolbar above. The <strong>Access Tier</strong> column shows whether a file is still online (<code>Hot</code>, <code>Cool</code>) or archived (<code>Archive</code>).</p>
 <p>If you don't see your group's storage account, you may be missing the read permission that Storage Explorer needs. <a href="../../support/it-servicedesk/">Open an IT Servicedesk ticket</a> and ask for access to your group's archive.</p>
 <h2 id="upload-a-folder">Upload a folder<a class="headerlink" href="#upload-a-folder" title="Permanent link">&para;</a></h2>
@@ -4868,7 +4868,7 @@
 <p>New files show the access tier <code>Hot (inferred)</code>, the storage account's default.</p>
 <div class="admonition tip">
 <p class="admonition-title">Archive URL for AzCopy</p>
-<p>Select the archive container in <strong>Explorer</strong>: the <strong>Properties</strong> pane at the bottom left shows its <strong>URL</strong>, for example <code>https://&lt;group&gt;vbc.blob.core.windows.net/archive</code>. <a href="../use-azcopy-on-cbe/">AzCopy</a> needs this URL.</p>
+<p>Select the archive container in <strong>Explorer</strong>: the <strong>Properties</strong> pane at the bottom left shows its <strong>URL</strong>, for example <code>https://&lt;group&gt;vbc.blob.core.windows.net/&lt;group&gt;archive</code>. <a href="../use-azcopy-on-cbe/">AzCopy</a> needs this URL.</p>
 </div>
 <h2 id="download-files">Download files<a class="headerlink" href="#download-files" title="Permanent link">&para;</a></h2>
 <ol>
@@ -4978,7 +4978,7 @@
   · <a href="../../agent-access/">Agent access</a>
   · <a href="../../poster/">Poster</a>
   
-    · Version: v1.3.4 (52afe734cf2a)
+    · Version: v1.3.5 (a7ff4459f8ae)
   
   
       · page last updated: 2026-12-01

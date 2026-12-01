@@ -4981,7 +4981,7 @@
 <h2 id="before-you-start">Before you start<a class="headerlink" href="#before-you-start" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>Write access:</strong> you must be one of your group's archive uploaders. See <a href="../azure-archive/#get-access">Get access</a>.</li>
-<li><strong>Archive URL:</strong> usually <code>https://&lt;group&gt;vbc.blob.core.windows.net/archive</code>, as in the examples below. If IT gave you a different one, use that.</li>
+<li><strong>Archive URL:</strong> usually <code>https://&lt;group&gt;vbc.blob.core.windows.net/&lt;group&gt;archive</code>, as in the examples below. For a group named <code>clipster</code> that is <code>https://clipstervbc.blob.core.windows.net/clipsterarchive</code>. If IT gave you a different one, use that.</li>
 <li><strong>Final data:</strong> upload data only when it no longer changes. See <a href="../azure-archive/#plan-before-you-upload">Plan before you upload</a>.</li>
 </ul>
 <p>AzCopy is installed on all CBE.next nodes; you don't need to load a module:</p>
@@ -5012,7 +5012,7 @@
 </li>
 <li>
 <p>Upload the folder. Name the destination after the folder, so that each upload gets its own folder in the archive:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1">azcopy<span class="w"> </span>sync<span class="w"> </span>/groups/&lt;group&gt;/lab/project-x<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x&quot;</span><span class="w"> </span>--put-md5
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1">azcopy<span class="w"> </span>sync<span class="w"> </span>/groups/&lt;group&gt;/lab/project-x<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/&lt;group&gt;archive/project-x&quot;</span><span class="w"> </span>--put-md5
 </span></code></pre></div>
 <p><code>--put-md5</code> stores a checksum of each file, which step 6 and later downloads check against.</p>
 </li>
@@ -5021,7 +5021,7 @@
 </li>
 <li>
 <p>Compare the folder with the archive. Don't delete the original until this check passes:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1">azcopy<span class="w"> </span>sync<span class="w"> </span>/groups/&lt;group&gt;/lab/project-x<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x&quot;</span><span class="w"> </span>--compare-hash<span class="o">=</span>MD5<span class="w"> </span>--dry-run
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1">azcopy<span class="w"> </span>sync<span class="w"> </span>/groups/&lt;group&gt;/lab/project-x<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/&lt;group&gt;archive/project-x&quot;</span><span class="w"> </span>--compare-hash<span class="o">=</span>MD5<span class="w"> </span>--dry-run
 </span></code></pre></div>
 <p>AzCopy compares the checksum of each local file with the checksum stored in the archive. It doesn't upload or change anything.</p>
 <p><strong>If everything matches, AzCopy lists no files.</strong> It prints only a few lines starting with <code>INFO:</code> and then stops:</p>
@@ -5042,7 +5042,7 @@
 <h2 id="common-tasks">Common tasks<a class="headerlink" href="#common-tasks" title="Permanent link">&para;</a></h2>
 <h3 id="add-new-files-to-an-archived-folder">Add new files to an archived folder<a class="headerlink" href="#add-new-files-to-an-archived-folder" title="Permanent link">&para;</a></h3>
 <p>Run the same <code>azcopy sync</code> command again. AzCopy uploads only files that are new or have a newer modification time:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1">azcopy<span class="w"> </span>sync<span class="w"> </span>/groups/&lt;group&gt;/lab/project-x<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x&quot;</span><span class="w"> </span>--put-md5
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1">azcopy<span class="w"> </span>sync<span class="w"> </span>/groups/&lt;group&gt;/lab/project-x<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/&lt;group&gt;archive/project-x&quot;</span><span class="w"> </span>--put-md5
 </span></code></pre></div>
 <p>Files you deleted locally stay in the archive. Don't add <code>--delete-destination=true</code>: it deletes files from the archive, which can't be undone and costs extra for archived files.</p>
 <h3 id="check-that-your-files-arrived-intact">Check that your files arrived intact<a class="headerlink" href="#check-that-your-files-arrived-intact" title="Permanent link">&para;</a></h3>
@@ -5051,11 +5051,11 @@
 <ul>
 <li><strong>Downloads are checked automatically.</strong> If a downloaded file doesn't match its stored checksum, the download fails instead of leaving a damaged file. Files without a stored checksum are downloaded unchecked; add <code>--check-md5 FailIfDifferentOrMissing</code> to refuse them instead.</li>
 <li><strong>Before you delete the original,</strong> compare your folder with the archive, as in step 6 of the <a href="#quick-start">quick start</a>.</li>
-<li><strong>You can read it yourself.</strong> List the stored checksums with <code>azcopy list "https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x" --properties "ContentMD5"</code>. To compute the same value for a local file, run <code>md5sum &lt;file&gt; | cut -d' ' -f1 | xxd -r -p | base64</code>.</li>
+<li><strong>You can read it yourself.</strong> List the stored checksums with <code>azcopy list "https://&lt;group&gt;vbc.blob.core.windows.net/&lt;group&gt;archive/project-x" --properties "ContentMD5"</code>. To compute the same value for a local file, run <code>md5sum &lt;file&gt; | cut -d' ' -f1 | xxd -r -p | base64</code>.</li>
 </ul>
 <h3 id="compare-a-folder-with-the-archive-before-you-delete-it">Compare a folder with the archive before you delete it<a class="headerlink" href="#compare-a-folder-with-the-archive-before-you-delete-it" title="Permanent link">&para;</a></h3>
 <p>This is step 6 of the <a href="#quick-start">quick start</a>:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1">azcopy<span class="w"> </span>sync<span class="w"> </span>/groups/&lt;group&gt;/lab/project-x<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x&quot;</span><span class="w"> </span>--compare-hash<span class="o">=</span>MD5<span class="w"> </span>--dry-run
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1">azcopy<span class="w"> </span>sync<span class="w"> </span>/groups/&lt;group&gt;/lab/project-x<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/&lt;group&gt;archive/project-x&quot;</span><span class="w"> </span>--compare-hash<span class="o">=</span>MD5<span class="w"> </span>--dry-run
 </span></code></pre></div>
 <ul>
 <li><strong>No restore needed:</strong> the comparison also works for files that are already in the archive tier.</li>
@@ -5065,14 +5065,14 @@
 </ul>
 <h3 id="preview-what-a-sync-would-do">Preview what a sync would do<a class="headerlink" href="#preview-what-a-sync-would-do" title="Permanent link">&para;</a></h3>
 <p>Add <code>--dry-run</code> to list the files AzCopy would upload, without transferring anything:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1">azcopy<span class="w"> </span>sync<span class="w"> </span>/groups/&lt;group&gt;/lab/project-x<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x&quot;</span><span class="w"> </span>--dry-run
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1">azcopy<span class="w"> </span>sync<span class="w"> </span>/groups/&lt;group&gt;/lab/project-x<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/&lt;group&gt;archive/project-x&quot;</span><span class="w"> </span>--dry-run
 </span></code></pre></div>
 <h3 id="check-what-is-in-the-archive">Check what is in the archive<a class="headerlink" href="#check-what-is-in-the-archive" title="Permanent link">&para;</a></h3>
 <p>List the files in an archive folder with their storage tier:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1">azcopy<span class="w"> </span>list<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x&quot;</span><span class="w"> </span>--properties<span class="w"> </span><span class="s2">&quot;BlobAccessTier;LastModifiedTime&quot;</span>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1">azcopy<span class="w"> </span>list<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/&lt;group&gt;archive/project-x&quot;</span><span class="w"> </span>--properties<span class="w"> </span><span class="s2">&quot;BlobAccessTier;LastModifiedTime&quot;</span>
 </span></code></pre></div>
 <p>Count the files and their total size:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1">azcopy<span class="w"> </span>list<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x&quot;</span><span class="w"> </span>--running-tally
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1">azcopy<span class="w"> </span>list<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/&lt;group&gt;archive/project-x&quot;</span><span class="w"> </span>--running-tally
 </span></code></pre></div>
 <p><code>Hot</code> or <code>Cool</code> means you can still download the file directly. <code>Archive</code> means IT must <a href="../azure-archive/#restore-archived-data">restore it</a> first.</p>
 <h3 id="resume-an-interrupted-or-failed-transfer">Resume an interrupted or failed transfer<a class="headerlink" href="#resume-an-interrupted-or-failed-transfer" title="Permanent link">&para;</a></h3>
@@ -5098,7 +5098,7 @@
 <p>Most transfers finish before the sign-in expires: AzCopy uploads roughly 4 to 13 TB of large files in two hours. For longer transfers, check the tmux session every two hours.</p>
 <h3 id="download-files-that-are-not-archived-yet">Download files that are not archived yet<a class="headerlink" href="#download-files-that-are-not-archived-yet" title="Permanent link">&para;</a></h3>
 <p>For some weeks after upload, files are still in the Hot or Cool tier (see <a href="../azure-archive/#how-your-data-moves-to-the-archive-tier">How your data moves to the archive tier</a>), and you can download them directly:</p>
-<div class="language-bash highlight"><pre><span></span><code><span id="__span-17-1">azcopy<span class="w"> </span>copy<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x/results.csv&quot;</span><span class="w"> </span>/groups/&lt;group&gt;/lab/restore/<span class="w"> </span>--check-md5<span class="w"> </span>FailIfDifferent
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-17-1">azcopy<span class="w"> </span>copy<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/&lt;group&gt;archive/project-x/results.csv&quot;</span><span class="w"> </span>/groups/&lt;group&gt;/lab/restore/<span class="w"> </span>--check-md5<span class="w"> </span>FailIfDifferent
 </span></code></pre></div>
 <p>Add <code>--recursive</code> to download a whole folder. Downloads cost money even before data is archived, so download only what you need.</p>
 <h2 id="get-a-compute-node-for-a-long-transfer">Get a compute node for a long transfer<a class="headerlink" href="#get-a-compute-node-for-a-long-transfer" title="Permanent link">&para;</a></h2>
@@ -5282,7 +5282,7 @@
   · <a href="../../agent-access/">Agent access</a>
   · <a href="../../poster/">Poster</a>
   
-    · Version: v1.3.4 (52afe734cf2a)
+    · Version: v1.3.5 (a7ff4459f8ae)
   
   
       · page last updated: 2026-12-01

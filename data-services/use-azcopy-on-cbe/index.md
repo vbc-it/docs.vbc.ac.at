@@ -22,7 +22,7 @@ AzCopy is Microsoft's command-line tool for Azure Storage. Use it on CBE.next fo
 ## Before you start
 
 - **Write access:** you must be one of your group's archive uploaders. See [Get access](<https://docs.vbc.ac.at/data-services/azure-archive/index.md#get-access>).
-- **Archive URL:** usually `https://<group>vbc.blob.core.windows.net/archive`, as in the examples below. If IT gave you a different one, use that.
+- **Archive URL:** usually `https://<group>vbc.blob.core.windows.net/<group>archive`, as in the examples below. For a group named `clipster` that is `https://clipstervbc.blob.core.windows.net/clipsterarchive`. If IT gave you a different one, use that.
 - **Final data:** upload data only when it no longer changes. See [Plan before you upload](<https://docs.vbc.ac.at/data-services/azure-archive/index.md#plan-before-you-upload>).
 
 AzCopy is installed on all CBE.next nodes; you don't need to load a module:
@@ -62,7 +62,7 @@ azcopy version 10.34.0
 4. Upload the folder. Name the destination after the folder, so that each upload gets its own folder in the archive:
 
    ```bash
-   azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/archive/project-x" --put-md5
+   azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/<group>archive/project-x" --put-md5
    ```
 
    `--put-md5` stores a checksum of each file, which step 6 and later downloads check against.
@@ -70,7 +70,7 @@ azcopy version 10.34.0
 6. Compare the folder with the archive. Don't delete the original until this check passes:
 
    ```bash
-   azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/archive/project-x" --compare-hash=MD5 --dry-run
+   azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/<group>archive/project-x" --compare-hash=MD5 --dry-run
    ```
 
    AzCopy compares the checksum of each local file with the checksum stored in the archive. It doesn't upload or change anything.
@@ -100,7 +100,7 @@ To reconnect to tmux after you disconnect, run `ssh cbe.next` and then `tmux att
 Run the same `azcopy sync` command again. AzCopy uploads only files that are new or have a newer modification time:
 
 ```bash
-azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/archive/project-x" --put-md5
+azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/<group>archive/project-x" --put-md5
 ```
 
 Files you deleted locally stay in the archive. Don't add `--delete-destination=true`: it deletes files from the archive, which can't be undone and costs extra for archived files.
@@ -113,14 +113,14 @@ The checksum is used in three ways:
 
 - **Downloads are checked automatically.** If a downloaded file doesn't match its stored checksum, the download fails instead of leaving a damaged file. Files without a stored checksum are downloaded unchecked; add `--check-md5 FailIfDifferentOrMissing` to refuse them instead.
 - **Before you delete the original,** compare your folder with the archive, as in step 6 of the [quick start](<#quick-start>).
-- **You can read it yourself.** List the stored checksums with `azcopy list "https://<group>vbc.blob.core.windows.net/archive/project-x" --properties "ContentMD5"`. To compute the same value for a local file, run `md5sum <file> | cut -d' ' -f1 | xxd -r -p | base64`.
+- **You can read it yourself.** List the stored checksums with `azcopy list "https://<group>vbc.blob.core.windows.net/<group>archive/project-x" --properties "ContentMD5"`. To compute the same value for a local file, run `md5sum <file> | cut -d' ' -f1 | xxd -r -p | base64`.
 
 ### Compare a folder with the archive before you delete it
 
 This is step 6 of the [quick start](<#quick-start>):
 
 ```bash
-azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/archive/project-x" --compare-hash=MD5 --dry-run
+azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/<group>archive/project-x" --compare-hash=MD5 --dry-run
 ```
 
 - **No restore needed:** the comparison also works for files that are already in the archive tier.
@@ -133,7 +133,7 @@ azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.
 Add `--dry-run` to list the files AzCopy would upload, without transferring anything:
 
 ```bash
-azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/archive/project-x" --dry-run
+azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.net/<group>archive/project-x" --dry-run
 ```
 
 ### Check what is in the archive
@@ -141,13 +141,13 @@ azcopy sync /groups/<group>/lab/project-x "https://<group>vbc.blob.core.windows.
 List the files in an archive folder with their storage tier:
 
 ```bash
-azcopy list "https://<group>vbc.blob.core.windows.net/archive/project-x" --properties "BlobAccessTier;LastModifiedTime"
+azcopy list "https://<group>vbc.blob.core.windows.net/<group>archive/project-x" --properties "BlobAccessTier;LastModifiedTime"
 ```
 
 Count the files and their total size:
 
 ```bash
-azcopy list "https://<group>vbc.blob.core.windows.net/archive/project-x" --running-tally
+azcopy list "https://<group>vbc.blob.core.windows.net/<group>archive/project-x" --running-tally
 ```
 
 `Hot` or `Cool` means you can still download the file directly. `Archive` means IT must [restore it](<https://docs.vbc.ac.at/data-services/azure-archive/index.md#restore-archived-data>) first.
@@ -198,7 +198,7 @@ Most transfers finish before the sign-in expires: AzCopy uploads roughly 4 to 13
 For some weeks after upload, files are still in the Hot or Cool tier (see [How your data moves to the archive tier](<https://docs.vbc.ac.at/data-services/azure-archive/index.md#how-your-data-moves-to-the-archive-tier>)), and you can download them directly:
 
 ```bash
-azcopy copy "https://<group>vbc.blob.core.windows.net/archive/project-x/results.csv" /groups/<group>/lab/restore/ --check-md5 FailIfDifferent
+azcopy copy "https://<group>vbc.blob.core.windows.net/<group>archive/project-x/results.csv" /groups/<group>/lab/restore/ --check-md5 FailIfDifferent
 ```
 
 Add `--recursive` to download a whole folder. Downloads cost money even before data is archived, so download only what you need.

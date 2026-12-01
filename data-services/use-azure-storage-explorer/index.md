@@ -42,7 +42,7 @@ Select Azure Environment dialog with Azure selected
 
 ## Find your group's archive
 
-In **Explorer** (the top icon in the left bar), open your institute's subscription \> **Storage Accounts** \> your group's storage account (for example `<group>vbc`) \> **Blob Containers** \> `archive`. Ignore other containers such as `$logs`.
+In **Explorer** (the top icon in the left bar), open your institute's subscription \> **Storage Accounts** \> your group's storage account (for example `<group>vbc`) \> **Blob Containers** \> `<group>archive`. Ignore other containers such as `$logs`.
 
 The archive's files and folders open in the main pane, with **Upload** and **Download** in the toolbar above. The **Access Tier** column shows whether a file is still online (`Hot`, `Cool`) or archived (`Archive`).
 
@@ -82,7 +82,7 @@ New files show the access tier `Hot (inferred)`, the storage account's default.
 >
 > **Archive URL for AzCopy**
 >
-> Select the archive container in **Explorer**: the **Properties** pane at the bottom left shows its **URL**, for example `https://<group>vbc.blob.core.windows.net/archive`. [AzCopy](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>) needs this URL.
+> Select the archive container in **Explorer**: the **Properties** pane at the bottom left shows its **URL**, for example `https://<group>vbc.blob.core.windows.net/<group>archive`. [AzCopy](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>) needs this URL.
 
 ## Download files
 

@@ -21,6 +21,7 @@ For changes to the CBE.next cluster itself, such as configuration, software, and
 
 ## 2026-12-01
 
+- **Azure archive address corrected:** your group's archive container is named after your group, `<group>archive`, so the address is `https://<group>vbc.blob.core.windows.net/<group>archive`. Earlier today the [Azure archive](<https://docs.vbc.ac.at/data-services/azure-archive/index.md>) guides showed `.../archive`; use the corrected address in AzCopy commands.
 - **Azure archive reworked:** [Azure archive](<https://docs.vbc.ac.at/data-services/azure-archive/index.md>) now explains when uploaded files move to the archive tier, what deleting and restoring cost, how to get access, and how to request a restore. [Use AzCopy on CBE.next](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>) starts with a quick start that ends with comparing your folder with the archive before you delete it, and covers common tasks. You must now run `azcopy login` before a transfer; without it, AzCopy stops with `Autologin not specified`. [Use Azure Storage Explorer](<https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md>) also covers installing it on your own computer.
 
 ## 2026-11-27

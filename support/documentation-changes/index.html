@@ -4868,6 +4868,7 @@
 <p>For changes to the CBE.next cluster itself, such as configuration, software, and maintenance outcomes, see the <a href="../../research-computing/cbe/change-notes/">CBE.next change notes</a>.</p>
 <h2 id="2026-12-01">2026-12-01<a class="headerlink" href="#2026-12-01" title="Permanent link">&para;</a></h2>
 <ul>
+<li><strong>Azure archive address corrected:</strong> your group's archive container is named after your group, <code>&lt;group&gt;archive</code>, so the address is <code>https://&lt;group&gt;vbc.blob.core.windows.net/&lt;group&gt;archive</code>. Earlier today the <a href="../../data-services/azure-archive/">Azure archive</a> guides showed <code>.../archive</code>; use the corrected address in AzCopy commands.</li>
 <li><strong>Azure archive reworked:</strong> <a href="../../data-services/azure-archive/">Azure archive</a> now explains when uploaded files move to the archive tier, what deleting and restoring cost, how to get access, and how to request a restore. <a href="../../data-services/use-azcopy-on-cbe/">Use AzCopy on CBE.next</a> starts with a quick start that ends with comparing your folder with the archive before you delete it, and covers common tasks. You must now run <code>azcopy login</code> before a transfer; without it, AzCopy stops with <code>Autologin not specified</code>. <a href="../../data-services/use-azure-storage-explorer/">Use Azure Storage Explorer</a> also covers installing it on your own computer.</li>
 </ul>
 <h2 id="2026-11-27">2026-11-27<a class="headerlink" href="#2026-11-27" title="Permanent link">&para;</a></h2>
@@ -4998,7 +4999,7 @@
   · <a href="../../agent-access/">Agent access</a>
   · <a href="../../poster/">Poster</a>
   
-    · Version: v1.3.4 (52afe734cf2a)
+    · Version: v1.3.5 (a7ff4459f8ae)
   
   
       · page last updated: 2026-12-01
