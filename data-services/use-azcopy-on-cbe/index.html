@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Use AzCopy from CBE.next to transfer data to and from Azure Storage.">
+        <meta name="description" content="Upload folders to your group&#x27;s Azure archive from CBE.next with AzCopy, check what is archived, and resume interrupted transfers.">
       
       
       
@@ -70,7 +70,7 @@
   <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Documentation" />
 <meta property="og:title" content="Use AzCopy on CBE.next" />
-<meta property="og:description" content="Use AzCopy from CBE.next to transfer data to and from Azure Storage." />
+<meta property="og:description" content="Upload folders to your group&#39;s Azure archive from CBE.next with AzCopy, check what is archived, and resume interrupted transfers." />
 <meta property="og:url" content="https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/" />
 <meta property="og:image" content="https://docs.vbc.ac.at/assets/images/social/data-services/use-azcopy-on-cbe.png" />
 <meta property="og:image:type" content="image/png" />
@@ -79,7 +79,7 @@
 <meta property="og:image:alt" content="Vienna BioCenter documentation preview card" />
 <meta property="twitter:card" content="summary_large_image" />
 <meta property="twitter:title" content="Use AzCopy on CBE.next" />
-<meta property="twitter:description" content="Use AzCopy from CBE.next to transfer data to and from Azure Storage." />
+<meta property="twitter:description" content="Upload folders to your group&#39;s Azure archive from CBE.next with AzCopy, check what is archived, and resume interrupted transfers." />
 <meta property="twitter:image" content="https://docs.vbc.ac.at/assets/images/social/data-services/use-azcopy-on-cbe.png" />
 </head>
   
@@ -1739,10 +1739,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#overview" class="md-nav__link">
+  <a href="#before-you-start" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Overview
+        Before you start
       </span>
     </span>
   </a>
@@ -1750,22 +1750,33 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#workflow" class="md-nav__link">
+  <a href="#quick-start" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Workflow
+        Quick start
       </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Workflow">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#common-tasks" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Common tasks
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Common tasks">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#sync-a-local-folder-with-azure-archive" class="md-nav__link">
+  <a href="#add-new-files-to-an-archived-folder" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Sync a local folder with Azure archive
+        Add new files to an archived folder
       </span>
     </span>
   </a>
@@ -1773,10 +1784,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#start-a-tmux-session-on-the-login-node" class="md-nav__link">
+  <a href="#check-that-your-files-arrived-intact" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Start a tmux session on the login node
+        Check that your files arrived intact
       </span>
     </span>
   </a>
@@ -1784,10 +1795,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#check-azcopy" class="md-nav__link">
+  <a href="#compare-a-folder-with-the-archive-before-you-delete-it" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Check AzCopy
+        Compare a folder with the archive before you delete it
       </span>
     </span>
   </a>
@@ -1795,10 +1806,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#get-a-compute-node-within-the-tmux-session" class="md-nav__link">
+  <a href="#preview-what-a-sync-would-do" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Get a compute node within the tmux session
+        Preview what a sync would do
       </span>
     </span>
   </a>
@@ -1806,10 +1817,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#sync-a-folder-to-azure-archive-storage" class="md-nav__link">
+  <a href="#check-what-is-in-the-archive" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Sync a folder to Azure archive storage
+        Check what is in the archive
       </span>
     </span>
   </a>
@@ -1817,10 +1828,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#release-the-compute-node" class="md-nav__link">
+  <a href="#resume-an-interrupted-or-failed-transfer" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Release the compute node
+        Resume an interrupted or failed transfer
       </span>
     </span>
   </a>
@@ -1828,10 +1839,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#list-files-in-the-azure-archive-blob" class="md-nav__link">
+  <a href="#continue-a-transfer-that-runs-longer-than-two-hours" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        List files in the Azure archive blob
+        Continue a transfer that runs longer than two hours
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#download-files-that-are-not-archived-yet" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Download files that are not archived yet
       </span>
     </span>
   </a>
@@ -1840,6 +1862,39 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#get-a-compute-node-for-a-long-transfer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Get a compute node for a long transfer
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Troubleshooting
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#more-information" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        More information
+      </span>
+    </span>
+  </a>
   
 </li>
       
@@ -4670,10 +4725,10 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#overview" class="md-nav__link">
+  <a href="#before-you-start" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Overview
+        Before you start
       </span>
     </span>
   </a>
@@ -4681,22 +4736,33 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#workflow" class="md-nav__link">
+  <a href="#quick-start" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Workflow
+        Quick start
       </span>
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Workflow">
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#common-tasks" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Common tasks
+      </span>
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Common tasks">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#sync-a-local-folder-with-azure-archive" class="md-nav__link">
+  <a href="#add-new-files-to-an-archived-folder" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Sync a local folder with Azure archive
+        Add new files to an archived folder
       </span>
     </span>
   </a>
@@ -4704,10 +4770,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#start-a-tmux-session-on-the-login-node" class="md-nav__link">
+  <a href="#check-that-your-files-arrived-intact" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Start a tmux session on the login node
+        Check that your files arrived intact
       </span>
     </span>
   </a>
@@ -4715,10 +4781,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#check-azcopy" class="md-nav__link">
+  <a href="#compare-a-folder-with-the-archive-before-you-delete-it" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Check AzCopy
+        Compare a folder with the archive before you delete it
       </span>
     </span>
   </a>
@@ -4726,10 +4792,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#get-a-compute-node-within-the-tmux-session" class="md-nav__link">
+  <a href="#preview-what-a-sync-would-do" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Get a compute node within the tmux session
+        Preview what a sync would do
       </span>
     </span>
   </a>
@@ -4737,10 +4803,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#sync-a-folder-to-azure-archive-storage" class="md-nav__link">
+  <a href="#check-what-is-in-the-archive" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Sync a folder to Azure archive storage
+        Check what is in the archive
       </span>
     </span>
   </a>
@@ -4748,10 +4814,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#release-the-compute-node" class="md-nav__link">
+  <a href="#resume-an-interrupted-or-failed-transfer" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        Release the compute node
+        Resume an interrupted or failed transfer
       </span>
     </span>
   </a>
@@ -4759,10 +4825,21 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#list-files-in-the-azure-archive-blob" class="md-nav__link">
+  <a href="#continue-a-transfer-that-runs-longer-than-two-hours" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
-        List files in the Azure archive blob
+        Continue a transfer that runs longer than two hours
+      </span>
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#download-files-that-are-not-archived-yet" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Download files that are not archived yet
       </span>
     </span>
   </a>
@@ -4771,6 +4848,39 @@
         
       </ul>
     </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#get-a-compute-node-for-a-long-transfer" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Get a compute node for a long transfer
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troubleshooting" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        Troubleshooting
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#more-information" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        More information
+      </span>
+    </span>
+  </a>
   
 </li>
       
@@ -4867,170 +4977,226 @@
 
 
 <h1 id="use-azcopy-on-cbenext">Use AzCopy on CBE.next<a class="headerlink" href="#use-azcopy-on-cbenext" title="Permanent link">&para;</a></h1>
-<h2 id="overview">Overview<a class="headerlink" href="#overview" title="Permanent link">&para;</a></h2>
-<p>Because storage space on CBE.next is limited, users and groups are encouraged to clean up data they no longer need. Some data must be archived for a longer period. IT provides an archive storage solution on Microsoft Azure for cold data. For more information, see <a href="../azure-archive/">Azure archive</a>. The archive solution can be used from client machines. For large datasets, IT recommends using the <a href="https://docs.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-v10">AzCopy</a> tool on CBE.next.</p>
-<h2 id="workflow">Workflow<a class="headerlink" href="#workflow" title="Permanent link">&para;</a></h2>
-<p>Each research group owns an Azure storage blob for archival storage. To upload to the Azure storage blob, you have to authenticate. This is an interactive process that requires user input. As a result, you run AzCopy in a terminal on a compute node that a Slurm job holds for you. To make sure that the transfer keeps running independently of your login session, we recommend starting it inside a <a href="https://linuxize.com/post/getting-started-with-tmux/">tmux</a> session. The following steps show how to synchronize a local folder with the Azure storage blob.</p>
-<h3 id="sync-a-local-folder-with-azure-archive">Sync a local folder with Azure archive<a class="headerlink" href="#sync-a-local-folder-with-azure-archive" title="Permanent link">&para;</a></h3>
-<p>For more detailed information about AzCopy sync, see the <a href="https://docs.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-blobs-synchronize">official AzCopy sync documentation</a>.</p>
-<h3 id="start-a-tmux-session-on-the-login-node">Start a tmux session on the login node<a class="headerlink" href="#start-a-tmux-session-on-the-login-node" title="Permanent link">&para;</a></h3>
-<p>After you sign in to one of the CBE.next login nodes with <code>ssh cbe.next</code>, start a tmux session:</p>
-<div class="language-console highlight"><pre><span></span><code><span id="__span-0-1"><span class="gp">[username@cbe-login-1 ~]$ </span>tmux
-</span><span id="__span-0-2"><span class="go">[detached]</span>
-</span><span id="__span-0-3"><span class="gp">[username@cbe-login-1 ~]$ </span>tmux<span class="w"> </span>ls
-</span><span id="__span-0-4"><span class="go">0: 1 windows (created Thu Jan 27 09:20:48 2022) [204x49]</span>
-</span></code></pre></div>
-<p>Reattach to your existing tmux session with:</p>
-<div class="language-console highlight"><pre><span></span><code><span id="__span-1-1"><span class="gp">[username@cbe-login-1 ~]$ </span>tmux<span class="w"> </span>a
-</span></code></pre></div>
-<h3 id="check-azcopy">Check AzCopy<a class="headerlink" href="#check-azcopy" title="Permanent link">&para;</a></h3>
-<p>AzCopy is installed centrally on CBE.next, in the helper tool directory <code>/software/system/utils/bin</code>, which is on your <code>PATH</code> by default. You do not need to install it yourself. To check that the shell finds it, run:</p>
-<div class="language-console highlight"><pre><span></span><code><span id="__span-2-1"><span class="gp">[username@cbe-login-1 ~]$ </span>azcopy<span class="w"> </span>--version
-</span><span id="__span-2-2"><span class="go">azcopy version 10.34.0</span>
-</span></code></pre></div>
-<h3 id="get-a-compute-node-within-the-tmux-session">Get a compute node within the tmux session<a class="headerlink" href="#get-a-compute-node-within-the-tmux-session" title="Permanent link">&para;</a></h3>
-<p>How you get a compute node depends on how long the transfer takes. Sessions started with <code>salloc</code> end after at most 4 hours, even if you request more; see <a href="../../research-computing/cbe/slurm-jobs/#run-interactive-work">Run interactive work</a>.</p>
-<p><strong>Transfers that take up to 4 hours:</strong> inside the tmux session, start an interactive Slurm job. The prompt shows the name of the compute node once the session starts:</p>
-<div class="language-console highlight"><pre><span></span><code><span id="__span-3-1"><span class="gp">[username@cbe-login-1 ~]$ </span>salloc<span class="w"> </span>--time<span class="o">=</span><span class="m">04</span>:00:00<span class="w"> </span>--cpus-per-task<span class="o">=</span><span class="m">16</span><span class="w"> </span>--mem-per-cpu<span class="o">=</span>2G
-</span></code></pre></div>
-<p><strong>Longer transfers:</strong> inside the tmux session, submit a placeholder batch job that holds the resources, and connect to its node with SSH. The QOS <code>medium</code> allows up to 2 days and <code>long</code> up to 14 days; see <a href="../../research-computing/cbe/cluster-resources/#partitions-time-limits-and-qos">Partitions, time limits, and QOS</a>. Set <code>--time</code> to your expected transfer time plus a margin:</p>
-<div class="language-console highlight"><pre><span></span><code><span id="__span-4-1"><span class="gp">[username@cbe-login-1 ~]$ </span>sbatch<span class="w"> </span>--job-name<span class="o">=</span>azcopy-hold<span class="w"> </span>--partition<span class="o">=</span>c<span class="w"> </span>--qos<span class="o">=</span>medium<span class="w"> </span>--time<span class="o">=</span><span class="m">2</span>-00:00:00<span class="w"> </span>--cpus-per-task<span class="o">=</span><span class="m">16</span><span class="w"> </span>--mem-per-cpu<span class="o">=</span>2G<span class="w"> </span>--output<span class="o">=</span>/dev/null<span class="w"> </span>--wrap<span class="w"> </span><span class="s2">&quot;sleep infinity&quot;</span>
-</span><span id="__span-4-2"><span class="go">Submitted batch job 1234567</span>
-</span><span id="__span-4-3"><span class="gp">[username@cbe-login-1 ~]$ </span>squeue<span class="w"> </span>--me
-</span><span id="__span-4-4"><span class="go">             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)</span>
-</span><span id="__span-4-5"><span class="go">           1234567         c azcopy-h username  R       0:12      1 cbe-c3-1</span>
-</span></code></pre></div>
-<p><code>sbatch</code> prints the job ID. Once the job shows <code>R</code> (running) in the <code>ST</code> column of <code>squeue</code>, the <code>NODELIST</code> column shows its compute node, for example <code>cbe-c3-1</code>. While the job shows <code>PD</code> (pending), it is still waiting for free resources; check again later with <code>squeue --me</code>. Then connect to the node:</p>
-<div class="language-console highlight"><pre><span></span><code><span id="__span-5-1"><span class="gp">[username@cbe-login-1 ~]$ </span>ssh<span class="w"> </span>cbe-c3-1
-</span><span id="__span-5-2"><span class="gp">[username@cbe-c3-1 ~]$</span>
-</span></code></pre></div>
-<p>You can connect to a compute node only while your job runs on it. Slurm adds your SSH session to the job, so AzCopy runs within the job's resources; see <a href="../../research-computing/cbe/troubleshooting-and-support/#inspect-a-running-job-on-its-node">Inspect a running job on its node</a>.</p>
-<h3 id="sync-a-folder-to-azure-archive-storage">Sync a folder to Azure archive storage<a class="headerlink" href="#sync-a-folder-to-azure-archive-storage" title="Permanent link">&para;</a></h3>
-<p>Once you have a shell on the compute node, you can start to sync local data and folders with the Azure archive storage using the <code>azcopy sync</code> command. The <code>azcopy sync</code> command takes as the first argument a local folder and as a second argument the Azure archive blob (you will receive the URL from IT). AzCopy syncs the contents (files and folders) located inside the local folder into the Azure archive blob. When you run the <code>azcopy sync</code> command, authenticate with a one-time code in your browser.</p>
-<div class="language-console highlight"><pre><span></span><code><span id="__span-6-1"><span class="gp">[username@cbe-c3-1 ~]$ </span>azcopy<span class="w"> </span>sync<span class="w"> </span>myfolder<span class="w"> </span><span class="s2">&quot;https://groupXYZvbc.blob.core.windows.net/groupXYZarchive&quot;</span><span class="w"> </span>--put-md5
-</span><span id="__span-6-2"><span class="go">To sign in, use a web browser to open the page https://microsoft.com/devicelogin and enter the code CPB9UVLTM to authenticate.</span>
-</span><span id="__span-6-3">
-</span><span id="__span-6-4"><span class="go">INFO: Logging in under the &quot;Common&quot; tenant. This will log the account in under its home tenant.</span>
-</span><span id="__span-6-5"><span class="go">INFO: If you plan to use AzCopy with a B2B account (where the account&#39;s home tenant is separate from the tenant of the target storage account), please sign in under the target tenant with --tenant-id</span>
-</span></code></pre></div>
-<p>Open <a href="https://microsoft.com/devicelogin">microsoft.com/devicelogin</a> in your browser and enter the one-time code from the command line.</p>
-<figure>
-<p><a class="glightbox" data-type="image" href="../assets/use-azcopy-on-cbe/azcopy1.png"><img alt="Microsoft device login page with one-time code entry field for AzCopy authentication" src="../assets/use-azcopy-on-cbe/azcopy1.png" width="972" height="740"/></a></p>
-<figcaption>Microsoft device login page with one-time code entry field for AzCopy authentication</figcaption>
-</figure>
-<p>Choose your account.</p>
-<figure>
-<p><a class="glightbox" data-type="image" href="../assets/use-azcopy-on-cbe/azcopy2.png"><img alt="Microsoft Azure account selection page showing available accounts for AzCopy" src="../assets/use-azcopy-on-cbe/azcopy2.png" width="940" height="938" loading="lazy" decoding="async"/></a></p>
-<figcaption>Microsoft Azure account selection page showing available accounts for AzCopy</figcaption>
-</figure>
-<p>Confirm access.</p>
-<div class="admonition info">
-<p class="admonition-title">Note</p>
-<p>You need to authenticate every time you use an AzCopy command to access Azure archive storage.</p>
-</div>
-<p>After you finish the browser-based authentication, the sync upload starts:</p>
-<div class="language-console highlight"><pre><span></span><code><span id="__span-7-1"><span class="gp">[username@cbe-c3-1 ~]$ </span>azcopy<span class="w"> </span>sync<span class="w"> </span>myfolder<span class="w"> </span><span class="s2">&quot;https://groupXYZvbc.blob.core.windows.net/groupXYZarchive&quot;</span><span class="w"> </span>--put-md5
-</span><span id="__span-7-2"><span class="go">To sign in, use a web browser to open the page https://microsoft.com/devicelogin and enter the code CPB9UVLTM to authenticate.</span>
-</span><span id="__span-7-3">
-</span><span id="__span-7-4"><span class="go">INFO: Logging in under the &quot;Common&quot; tenant. This will log the account in under its home tenant.</span>
-</span><span id="__span-7-5"><span class="go">INFO: If you plan to use AzCopy with a B2B account (where the account&#39;s home tenant is separate from the tenant of the target storage account), please sign in under the target tenant with --tenant-id</span>
-</span><span id="__span-7-6"><span class="go">INFO: Login succeeded.</span>
-</span><span id="__span-7-7"><span class="go">INFO: Authenticating to destination using Azure AD</span>
-</span><span id="__span-7-8"><span class="go">INFO: Any empty folders will not be processed, because source and/or destination doesn&#39;t have full folder support</span>
-</span><span id="__span-7-9">
-</span><span id="__span-7-10"><span class="go">Job 21a0a80c-c812-4745-7a3a-109c8c39c888 has started</span>
-</span><span id="__span-7-11"><span class="go">Log file is located at: /users/username/.azcopy/21a0a80c-c812-4745-7a3a-109c8c39c888.log</span>
-</span><span id="__span-7-12">
-</span><span id="__span-7-13"><span class="go">100.0 %, 91 Done, 0 Failed, 9 Pending, 100 Total, 2-sec Throughput (Mb/s): 1377.5986</span>
-</span><span id="__span-7-14">
-</span><span id="__span-7-15"><span class="go">Job 21a0a80c-c812-4745-7a3a-109c8c39c888 Summary</span>
-</span><span id="__span-7-16"><span class="go">Files Scanned at Source: 100</span>
-</span><span id="__span-7-17"><span class="go">Files Scanned at Destination: 0</span>
-</span><span id="__span-7-18"><span class="go">Elapsed Time (Minutes): 1.2337</span>
-</span><span id="__span-7-19"><span class="go">Number of Copy Transfers for Files: 0</span>
-</span><span id="__span-7-20"><span class="go">Number of Copy Transfers for Folder Properties: 0</span>
-</span><span id="__span-7-21"><span class="go">Total Number Of Copy Transfers: 100</span>
-</span><span id="__span-7-22"><span class="go">Number of Copy Transfers Completed: 100</span>
-</span><span id="__span-7-23"><span class="go">Number of Copy Transfers Failed: 0</span>
-</span><span id="__span-7-24"><span class="go">Number of Deletions at Destination: 0</span>
-</span><span id="__span-7-25"><span class="go">Total Number of Bytes Transferred: 50877956096</span>
-</span><span id="__span-7-26"><span class="go">Total Number of Bytes Enumerated: 0</span>
-</span><span id="__span-7-27"><span class="go">Final Job Status: Completed</span>
-</span></code></pre></div>
-<p>If all files are uploaded successfully, the <code>Final Job Status</code> is <strong>Completed</strong>. If errors occur, the <code>Final Job Status</code> is <strong>CompletedWithErrors</strong>.</p>
-<div class="language-console highlight"><pre><span></span><code><span id="__span-8-1"><span class="go">INFO: Reducing progress output frequency to 2m0s, because there are over 1000000 files</span>
-</span><span id="__span-8-2"><span class="go">100.0 %, 1474747 Done, 19 Failed, 1 Pending, 1474767 Total, 2-sec Throughput (Mb/s): 828.1156</span>
-</span><span id="__span-8-3">
-</span><span id="__span-8-4"><span class="go">Job 646191b2-10c3-bd41-4a05-cdbaa10c42ec Summary</span>
-</span><span id="__span-8-5"><span class="go">Files Scanned at Source: 1474767</span>
-</span><span id="__span-8-6"><span class="go">Files Scanned at Destination: 1070685</span>
-</span><span id="__span-8-7"><span class="go">Elapsed Time (Minutes): 612.6615</span>
-</span><span id="__span-8-8"><span class="go">Number of Copy Transfers for Files: 1474767</span>
-</span><span id="__span-8-9"><span class="go">Number of Copy Transfers for Folder Properties: 0</span>
-</span><span id="__span-8-10"><span class="go">Total Number Of Copy Transfers: 1474767</span>
-</span><span id="__span-8-11"><span class="go">Number of Copy Transfers Completed: 1474748</span>
-</span><span id="__span-8-12"><span class="go">Number of Copy Transfers Failed: 19</span>
-</span><span id="__span-8-13"><span class="go">Number of Deletions at Destination: 0</span>
-</span><span id="__span-8-14"><span class="go">Total Number of Bytes Transferred: 17289706947049</span>
-</span><span id="__span-8-15"><span class="go">Total Number of Bytes Enumerated: 17289706949291</span>
-</span><span id="__span-8-16"><span class="go">Final Job Status: CompletedWithErrors</span>
-</span></code></pre></div>
-<p>List executed jobs with <code>azcopy jobs list</code>:</p>
-<div class="language-console highlight"><pre><span></span><code><span id="__span-9-1"><span class="gp">[username@cbe-c3-1 ~]$ </span>azcopy<span class="w"> </span><span class="nb">jobs</span><span class="w"> </span>list
-</span><span id="__span-9-2">
-</span><span id="__span-9-3"><span class="go">Existing Jobs</span>
-</span><span id="__span-9-4"><span class="go">JobId: 646191b2-10c3-bd41-4a05-cdbaa10c42ec</span>
-</span><span id="__span-9-5"><span class="go">Start Time: Thursday, 27-Jan-22 09:39:58 CET</span>
-</span><span id="__span-9-6"><span class="go">Status: CompletedWithErrors</span>
-</span><span id="__span-9-7"><span class="go">Command: sync myfolder &quot;https://groupXYZvbc.blob.core.windows.net/groupXYZarchive&quot; --put-md5</span>
-</span></code></pre></div>
-<p>Resume failed jobs with <code>azcopy jobs resume</code>:</p>
-<div class="language-console highlight"><pre><span></span><code><span id="__span-10-1"><span class="gp">[username@cbe-c3-1 ~]$ </span>azcopy<span class="w"> </span><span class="nb">jobs</span><span class="w"> </span>resume<span class="w"> </span>646191b2-10c3-bd41-4a05-cdbaa10c42ec
-</span><span id="__span-10-2"><span class="go">INFO: Authenticating to destination using Azure AD</span>
-</span><span id="__span-10-3">
-</span><span id="__span-10-4"><span class="go">Job 646191b2-10c3-bd41-4a05-cdbaa10c42ec has started</span>
-</span><span id="__span-10-5"><span class="go">Log file is located at: /users/username/.azcopy/646191b2-10c3-bd41-4a05-cdbaa10c42ec.log</span>
-</span><span id="__span-10-6">
-</span><span id="__span-10-7"><span class="go">INFO: Reducing progress output frequency to 2m0s, because there are over 1000000 files</span>
-</span><span id="__span-10-8"><span class="go">100.0 %, 1474748 Done, 19 Failed, 0 Pending, 0 Skipped, 1474767 Total,</span>
-</span><span id="__span-10-9">
-</span><span id="__span-10-10"><span class="go">Job 646191b2-10c3-bd41-4a05-cdbaa10c42ec summary</span>
-</span><span id="__span-10-11"><span class="go">Elapsed Time (Minutes): 2</span>
-</span><span id="__span-10-12"><span class="go">Number of File Transfers: 1474767</span>
-</span><span id="__span-10-13"><span class="go">Number of Folder Property Transfers: 0</span>
-</span><span id="__span-10-14"><span class="go">Total Number Of Transfers: 1474767</span>
-</span><span id="__span-10-15"><span class="go">Number of Transfers Completed: 1474767</span>
-</span><span id="__span-10-16"><span class="go">Number of Transfers Failed: 0</span>
-</span><span id="__span-10-17"><span class="go">Number of Transfers Skipped: 0</span>
-</span><span id="__span-10-18"><span class="go">TotalBytesTransferred: 17289706947049</span>
-</span><span id="__span-10-19"><span class="go">Final Job Status: Completed</span>
-</span></code></pre></div>
-<h3 id="release-the-compute-node">Release the compute node<a class="headerlink" href="#release-the-compute-node" title="Permanent link">&para;</a></h3>
-<p>When the transfer is done, end the Slurm job so that its resources are free for others:</p>
+<p>AzCopy is Microsoft's command-line tool for Azure Storage. Use it on CBE.next for large uploads to your group's <a href="../azure-archive/">Azure archive</a>: it transfers many files in parallel, checks each file, and can resume an interrupted transfer. To browse the archive or for small uploads, <a href="../use-azure-storage-explorer/">Azure Storage Explorer</a> is easier.</p>
+<h2 id="before-you-start">Before you start<a class="headerlink" href="#before-you-start" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong><code>salloc</code> session:</strong> type <code>exit</code> on the compute node.</li>
+<li><strong>Write access:</strong> you must be one of your group's archive uploaders. See <a href="../azure-archive/#get-access">Get access</a>.</li>
+<li><strong>Archive URL:</strong> usually <code>https://&lt;group&gt;vbc.blob.core.windows.net/archive</code>, as in the examples below. If IT gave you a different one, use that.</li>
+<li><strong>Final data:</strong> upload data only when it no longer changes. See <a href="../azure-archive/#plan-before-you-upload">Plan before you upload</a>.</li>
+</ul>
+<p>AzCopy is installed on all CBE.next nodes; you don't need to load a module:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-0-1"><span class="gp">[username@cbe-login-0 ~]$ </span>azcopy<span class="w"> </span>--version
+</span><span id="__span-0-2"><span class="go">azcopy version 10.34.0</span>
+</span></code></pre></div>
+<h2 id="quick-start">Quick start<a class="headerlink" href="#quick-start" title="Permanent link">&para;</a></h2>
+<ol>
 <li>
-<p><strong>Placeholder job:</strong> type <code>exit</code> to leave the compute node, then cancel the job on the login node with the job ID that <code>sbatch</code> printed, or that <code>squeue --me</code> shows:</p>
-<div class="language-console highlight"><pre><span></span><code><span id="__span-11-1"><span class="gp">[username@cbe-c3-1 ~]$ </span><span class="nb">exit</span>
-</span><span id="__span-11-2"><span class="gp">[username@cbe-login-1 ~]$ </span>scancel<span class="w"> </span><span class="m">1234567</span>
+<p>Connect with <code>ssh cbe.next</code> and start a tmux session, so the transfer keeps running when you disconnect:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-1-1">tmux<span class="w"> </span>new<span class="w"> </span>-s<span class="w"> </span>archive
 </span></code></pre></div>
 </li>
-</ul>
-<h3 id="list-files-in-the-azure-archive-blob">List files in the Azure archive blob<a class="headerlink" href="#list-files-in-the-azure-archive-blob" title="Permanent link">&para;</a></h3>
-<p>List files uploaded into the Azure archive blob with <code>azcopy list</code>:</p>
-<div class="language-console highlight"><pre><span></span><code><span id="__span-12-1"><span class="gp">[username@cbe-c3-1 ~]$ </span>azcopy<span class="w"> </span>list<span class="w"> </span><span class="s2">&quot;https://groupXYZvbc.blob.core.windows.net/groupXYZarchive&quot;</span>
-</span><span id="__span-12-2"><span class="go">To sign in, use a web browser to open the page https://microsoft.com/devicelogin and enter the code CQ6WQF3JH to authenticate.</span>
-</span><span id="__span-12-3">
-</span><span id="__span-12-4"><span class="go">INFO: Logging in under the &quot;Common&quot; tenant. This will log the account in under its home tenant.</span>
-</span><span id="__span-12-5"><span class="go">INFO: If you plan to use AzCopy with a B2B account (where the account&#39;s home tenant is separate from the tenant of the target storage account), please sign in under the target tenant with --tenant-id</span>
-</span><span id="__span-12-6"><span class="go">INFO: Login succeeded.</span>
-</span><span id="__span-12-7"><span class="go">INFO: file56;  Content Length: 922.00 MiB</span>
-</span><span id="__span-12-8"><span class="go">INFO: file57;  Content Length: 670.00 MiB</span>
-</span><span id="__span-12-9"><span class="go">INFO: file58;  Content Length: 276.00 MiB</span>
-</span><span id="__span-12-10"><span class="go">INFO: file59;  Content Length: 869.00 MiB</span>
-</span><span id="__span-12-11"><span class="go">INFO: file6;  Content Length: 710.00 MiB</span>
-</span><span id="__span-12-12"><span class="go">INFO: file60;  Content Length: 414.00 MiB</span>
+<li>
+<p>Inside tmux, start an interactive job. Transfers must not run on the login nodes.</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-2-1">salloc<span class="w"> </span>--time<span class="o">=</span><span class="m">04</span>:00:00<span class="w"> </span>--cpus-per-task<span class="o">=</span><span class="m">16</span><span class="w"> </span>--mem-per-cpu<span class="o">=</span>2G
 </span></code></pre></div>
+<p><strong>CPUs:</strong> AzCopy uses more parallel connections with more CPUs. 16 CPUs upload large files about three times faster than 4.</p>
+<p><strong>Memory:</strong> keep <code>--mem-per-cpu=2G</code>. With Slurm's default memory, AzCopy is killed as soon as it uploads larger files.</p>
+<p><strong>Time:</strong> interactive jobs end after at most 4 hours. For longer transfers, see <a href="#get-a-compute-node-for-a-long-transfer">Get a compute node for a long transfer</a>.</p>
+</li>
+<li>
+<p>On the compute node, sign in:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-3-1">azcopy<span class="w"> </span>login
+</span></code></pre></div>
+<p>AzCopy prints a code. Open <a href="https://login.microsoft.com/device">login.microsoft.com/device</a> in a browser, enter the code, confirm <strong>Azure Storage AzCopy</strong>, and sign in with your institute account.</p>
+<p>The sign-in is valid only on this node and lasts about two hours, so sign in right before the transfer.</p>
+</li>
+<li>
+<p>Upload the folder. Name the destination after the folder, so that each upload gets its own folder in the archive:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-4-1">azcopy<span class="w"> </span>sync<span class="w"> </span>/groups/&lt;group&gt;/lab/project-x<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x&quot;</span><span class="w"> </span>--put-md5
+</span></code></pre></div>
+<p><code>--put-md5</code> stores a checksum of each file, which step 6 and later downloads check against.</p>
+</li>
+<li>
+<p>Check the summary at the end. <code>Final Job Status: Completed</code> means every file arrived. <code>CompletedWithErrors</code> means some files failed; see <a href="#resume-an-interrupted-or-failed-transfer">Resume an interrupted or failed transfer</a>.</p>
+</li>
+<li>
+<p>Compare the folder with the archive. Don't delete the original until this check passes:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-5-1">azcopy<span class="w"> </span>sync<span class="w"> </span>/groups/&lt;group&gt;/lab/project-x<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x&quot;</span><span class="w"> </span>--compare-hash<span class="o">=</span>MD5<span class="w"> </span>--dry-run
+</span></code></pre></div>
+<p>AzCopy compares the checksum of each local file with the checksum stored in the archive. It doesn't upload or change anything.</p>
+<p><strong>If everything matches, AzCopy lists no files.</strong> It prints only a few lines starting with <code>INFO:</code> and then stops:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-6-1"><span class="go">INFO: Autologin not specified.</span>
+</span><span id="__span-6-2"><span class="go">INFO: Authenticating to destination using Azure AD</span>
+</span><span id="__span-6-3"><span class="go">INFO: XAttr hash storage mode is selected. This assumes all files indexed on the source are on filesystem(s) that support user_xattr.</span>
+</span><span id="__span-6-4"><span class="go">INFO: One or more hash storage operations (read/write) have failed. Check the scanning log for details.</span>
+</span></code></pre></div>
+<p>The last line only means that AzCopy can't cache the checksums it computed on <code>/groups</code> or <code>/scratch</code> for later runs; it doesn't affect the comparison. Every file is in the archive with the right content, and you can delete the original.</p>
+<p><strong>If a file is missing or different,</strong> AzCopy lists it on a line starting with <code>DRYRUN: copy</code>. Run the upload from step 4 again, then repeat this check.</p>
+<p>More details: <a href="#compare-a-folder-with-the-archive-before-you-delete-it">Compare a folder with the archive before you delete it</a>.</p>
+</li>
+<li>
+<p>End the job with <code>exit</code>, and leave tmux with <code>exit</code> as well.</p>
+</li>
+</ol>
+<p>To reconnect to tmux after you disconnect, run <code>ssh cbe.next</code> and then <code>tmux attach -t archive</code>.</p>
+<h2 id="common-tasks">Common tasks<a class="headerlink" href="#common-tasks" title="Permanent link">&para;</a></h2>
+<h3 id="add-new-files-to-an-archived-folder">Add new files to an archived folder<a class="headerlink" href="#add-new-files-to-an-archived-folder" title="Permanent link">&para;</a></h3>
+<p>Run the same <code>azcopy sync</code> command again. AzCopy uploads only files that are new or have a newer modification time:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-7-1">azcopy<span class="w"> </span>sync<span class="w"> </span>/groups/&lt;group&gt;/lab/project-x<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x&quot;</span><span class="w"> </span>--put-md5
+</span></code></pre></div>
+<p>Files you deleted locally stay in the archive. Don't add <code>--delete-destination=true</code>: it deletes files from the archive, which can't be undone and costs extra for archived files.</p>
+<h3 id="check-that-your-files-arrived-intact">Check that your files arrived intact<a class="headerlink" href="#check-that-your-files-arrived-intact" title="Permanent link">&para;</a></h3>
+<p>Always upload with <code>--put-md5</code>. AzCopy then stores a checksum (an MD5 fingerprint) with each file. Without it, files larger than a few MB get no checksum. It costs nothing extra and doesn't slow uploads down. <a href="../use-azure-storage-explorer/">Azure Storage Explorer</a> stores checksums as well.</p>
+<p>The checksum is used in three ways:</p>
+<ul>
+<li><strong>Downloads are checked automatically.</strong> If a downloaded file doesn't match its stored checksum, the download fails instead of leaving a damaged file. Files without a stored checksum are downloaded unchecked; add <code>--check-md5 FailIfDifferentOrMissing</code> to refuse them instead.</li>
+<li><strong>Before you delete the original,</strong> compare your folder with the archive, as in step 6 of the <a href="#quick-start">quick start</a>.</li>
+<li><strong>You can read it yourself.</strong> List the stored checksums with <code>azcopy list "https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x" --properties "ContentMD5"</code>. To compute the same value for a local file, run <code>md5sum &lt;file&gt; | cut -d' ' -f1 | xxd -r -p | base64</code>.</li>
+</ul>
+<h3 id="compare-a-folder-with-the-archive-before-you-delete-it">Compare a folder with the archive before you delete it<a class="headerlink" href="#compare-a-folder-with-the-archive-before-you-delete-it" title="Permanent link">&para;</a></h3>
+<p>This is step 6 of the <a href="#quick-start">quick start</a>:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-8-1">azcopy<span class="w"> </span>sync<span class="w"> </span>/groups/&lt;group&gt;/lab/project-x<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x&quot;</span><span class="w"> </span>--compare-hash<span class="o">=</span>MD5<span class="w"> </span>--dry-run
+</span></code></pre></div>
+<ul>
+<li><strong>No restore needed:</strong> the comparison also works for files that are already in the archive tier.</li>
+<li><strong>Time:</strong> AzCopy reads every local file, so it takes about as long as reading the folder once.</li>
+<li><strong>Files without a checksum</strong> are always listed as <code>DRYRUN: copy</code>, even if their content is the same.</li>
+<li><strong>The hash storage message:</strong> to avoid <code>One or more hash storage operations (read/write) have failed</code>, add <code>--local-hash-storage-mode=HiddenFiles --hash-meta-dir=$SCRATCHDIR/azcopy-hashes</code>.</li>
+</ul>
+<h3 id="preview-what-a-sync-would-do">Preview what a sync would do<a class="headerlink" href="#preview-what-a-sync-would-do" title="Permanent link">&para;</a></h3>
+<p>Add <code>--dry-run</code> to list the files AzCopy would upload, without transferring anything:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-9-1">azcopy<span class="w"> </span>sync<span class="w"> </span>/groups/&lt;group&gt;/lab/project-x<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x&quot;</span><span class="w"> </span>--dry-run
+</span></code></pre></div>
+<h3 id="check-what-is-in-the-archive">Check what is in the archive<a class="headerlink" href="#check-what-is-in-the-archive" title="Permanent link">&para;</a></h3>
+<p>List the files in an archive folder with their storage tier:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-10-1">azcopy<span class="w"> </span>list<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x&quot;</span><span class="w"> </span>--properties<span class="w"> </span><span class="s2">&quot;BlobAccessTier;LastModifiedTime&quot;</span>
+</span></code></pre></div>
+<p>Count the files and their total size:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-11-1">azcopy<span class="w"> </span>list<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x&quot;</span><span class="w"> </span>--running-tally
+</span></code></pre></div>
+<p><code>Hot</code> or <code>Cool</code> means you can still download the file directly. <code>Archive</code> means IT must <a href="../azure-archive/#restore-archived-data">restore it</a> first.</p>
+<h3 id="resume-an-interrupted-or-failed-transfer">Resume an interrupted or failed transfer<a class="headerlink" href="#resume-an-interrupted-or-failed-transfer" title="Permanent link">&para;</a></h3>
+<p>AzCopy records every transfer as a job. List your jobs:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-12-1">azcopy<span class="w"> </span><span class="nb">jobs</span><span class="w"> </span>list
+</span></code></pre></div>
+<p>Show the files that failed in a job:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-13-1">azcopy<span class="w"> </span><span class="nb">jobs</span><span class="w"> </span>show<span class="w"> </span>&lt;job-id&gt;<span class="w"> </span>--with-status<span class="o">=</span>Failed
+</span></code></pre></div>
+<p>Resume the job. AzCopy retries only the files that didn't complete:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-14-1">azcopy<span class="w"> </span><span class="nb">jobs</span><span class="w"> </span>resume<span class="w"> </span>&lt;job-id&gt;
+</span></code></pre></div>
+<p>Running the original <code>azcopy sync</code> command again works too: it skips files that are already in the archive.</p>
+<h3 id="continue-a-transfer-that-runs-longer-than-two-hours">Continue a transfer that runs longer than two hours<a class="headerlink" href="#continue-a-transfer-that-runs-longer-than-two-hours" title="Permanent link">&para;</a></h3>
+<p>About two hours after you signed in, AzCopy pauses the transfer and waits:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-15-1"><span class="go">Authentication is required to continue the job. Reauthorize and continue?        Please confirm with: [Y] Yes</span>
+</span></code></pre></div>
+<p>Reattach to tmux, press Ctrl-C, then sign in again and resume the job:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-16-1">azcopy<span class="w"> </span>login
+</span><span id="__span-16-2">azcopy<span class="w"> </span><span class="nb">jobs</span><span class="w"> </span>resume<span class="w"> </span>&lt;job-id&gt;
+</span></code></pre></div>
+<p>The job ID is in the line <code>Job &lt;job-id&gt; has started</code> at the beginning of the transfer, or in <code>azcopy jobs list</code>.</p>
+<p>Most transfers finish before the sign-in expires: AzCopy uploads roughly 4 to 13 TB of large files in two hours. For longer transfers, check the tmux session every two hours.</p>
+<h3 id="download-files-that-are-not-archived-yet">Download files that are not archived yet<a class="headerlink" href="#download-files-that-are-not-archived-yet" title="Permanent link">&para;</a></h3>
+<p>For some weeks after upload, files are still in the Hot or Cool tier (see <a href="../azure-archive/#how-your-data-moves-to-the-archive-tier">How your data moves to the archive tier</a>), and you can download them directly:</p>
+<div class="language-bash highlight"><pre><span></span><code><span id="__span-17-1">azcopy<span class="w"> </span>copy<span class="w"> </span><span class="s2">&quot;https://&lt;group&gt;vbc.blob.core.windows.net/archive/project-x/results.csv&quot;</span><span class="w"> </span>/groups/&lt;group&gt;/lab/restore/<span class="w"> </span>--check-md5<span class="w"> </span>FailIfDifferent
+</span></code></pre></div>
+<p>Add <code>--recursive</code> to download a whole folder. Downloads cost money even before data is archived, so download only what you need.</p>
+<h2 id="get-a-compute-node-for-a-long-transfer">Get a compute node for a long transfer<a class="headerlink" href="#get-a-compute-node-for-a-long-transfer" title="Permanent link">&para;</a></h2>
+<p>Interactive jobs started with <code>salloc</code> end after at most 4 hours, even if you request more; see <a href="../../research-computing/cbe/slurm-jobs/#run-interactive-work">Run interactive work</a>. For longer transfers, submit a placeholder job that holds a compute node, and connect to the node with SSH. Plan to <a href="#continue-a-transfer-that-runs-longer-than-two-hours">sign in again</a> every two hours.</p>
+<ol>
+<li>
+<p>Inside tmux on the login node, submit the placeholder job. Set <code>--time</code> to your expected transfer time plus a margin. The QOS <code>medium</code> allows up to 2 days and <code>long</code> up to 14 days; see <a href="../../research-computing/cbe/cluster-resources/#partitions-time-limits-and-qos">Partitions, time limits, and QOS</a>.</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-18-1"><span class="gp">[username@cbe-login-0 ~]$ </span>sbatch<span class="w"> </span>--job-name<span class="o">=</span>azcopy-hold<span class="w"> </span>--partition<span class="o">=</span>c<span class="w"> </span>--qos<span class="o">=</span>medium<span class="w"> </span>--time<span class="o">=</span><span class="m">2</span>-00:00:00<span class="w"> </span>--cpus-per-task<span class="o">=</span><span class="m">16</span><span class="w"> </span>--mem-per-cpu<span class="o">=</span>2G<span class="w"> </span>--output<span class="o">=</span>/dev/null<span class="w"> </span>--wrap<span class="w"> </span><span class="s2">&quot;sleep infinity&quot;</span>
+</span><span id="__span-18-2"><span class="go">Submitted batch job 1234567</span>
+</span></code></pre></div>
+</li>
+<li>
+<p>Wait until the job runs, and note its node:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-19-1"><span class="gp">[username@cbe-login-0 ~]$ </span>squeue<span class="w"> </span>--me
+</span><span id="__span-19-2"><span class="go">             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)</span>
+</span><span id="__span-19-3"><span class="go">           1234567         c azcopy-h username  R       0:12      1 cbe-c3-1</span>
+</span></code></pre></div>
+<p><code>R</code> in the <code>ST</code> column means the job runs on the node in <code>NODELIST</code>. <code>PD</code> means it is still waiting.</p>
+</li>
+<li>
+<p>Connect to the node, then continue with step 3 of the <a href="#quick-start">quick start</a>:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-20-1"><span class="gp">[username@cbe-login-0 ~]$ </span>ssh<span class="w"> </span>cbe-c3-1
+</span><span id="__span-20-2"><span class="gp">[username@cbe-c3-1 ~]$</span>
+</span></code></pre></div>
+<p>You can connect only while your job runs on the node. Slurm adds your SSH session to the job, so AzCopy uses the job's resources; see <a href="../../research-computing/cbe/troubleshooting-and-support/#inspect-a-running-job-on-its-node">Inspect a running job on its node</a>.</p>
+</li>
+<li>
+<p>When the transfer is done, leave the node and cancel the job, so its resources are free for others:</p>
+<div class="language-console highlight"><pre><span></span><code><span id="__span-21-1"><span class="gp">[username@cbe-c3-1 ~]$ </span><span class="nb">exit</span>
+</span><span id="__span-21-2"><span class="gp">[username@cbe-login-0 ~]$ </span>scancel<span class="w"> </span><span class="m">1234567</span>
+</span></code></pre></div>
+</li>
+</ol>
+<h2 id="troubleshooting">Troubleshooting<a class="headerlink" href="#troubleshooting" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Message or symptom</th>
+<th>Cause and fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>azcopy login</code> ends with <code>failed to save key, permission denied</code></td>
+<td>AzCopy can't store your sign-in in your job's session keyring. Run <code>keyctl session</code> to start a shell with your own keyring, and run <code>azcopy login</code> again in it.</td>
+</tr>
+<tr>
+<td><code>INFO: Autologin not specified.</code> followed by <code>RESPONSE 401</code> and <code>NoAuthenticationInformation</code></td>
+<td>You aren't signed in. Run <code>azcopy login</code> and repeat the command.</td>
+</tr>
+<tr>
+<td><code>RESPONSE 403</code> and <code>AuthorizationPermissionMismatch</code></td>
+<td>Your account has no upload or read permission for this archive. Ask the <a href="../../support/it-servicedesk/">IT Servicedesk</a> to add you.</td>
+</tr>
+<tr>
+<td><code>Authentication is required to continue the job. Reauthorize and continue?</code></td>
+<td>Your sign-in expired during the transfer. Press Ctrl-C, run <code>azcopy login</code>, then <code>azcopy jobs resume &lt;job-id&gt;</code>.</td>
+</tr>
+<tr>
+<td><code>Killed</code> or <code>Command terminated by signal 9</code> during an upload</td>
+<td>AzCopy ran out of memory. Start the job with <code>--mem-per-cpu=2G</code> as in the <a href="#quick-start">quick start</a>.</td>
+</tr>
+<tr>
+<td><code>please log in with azcopy's login command again</code></td>
+<td>Your sign-in expired, or you signed in on another node. Run <code>azcopy login</code> and repeat the command.</td>
+</tr>
+<tr>
+<td><code>Final Job Status: Failed</code> when downloading, and <code>409 This operation is not permitted on an archived blob</code> in the log file</td>
+<td>The file is in the archive tier. Ask IT to <a href="../azure-archive/#restore-archived-data">restore it</a>.</td>
+</tr>
+<tr>
+<td><code>Final Job Status: CompletedWithErrors</code></td>
+<td>Some files failed. Show them with <code>azcopy jobs show &lt;job-id&gt; --with-status=Failed</code> and run <code>azcopy jobs resume &lt;job-id&gt;</code>. The log file named in the output has the details.</td>
+</tr>
+<tr>
+<td>Symbolic links are missing in the archive</td>
+<td>AzCopy skips them without a message, and the summary doesn't count them. List them before you upload with <code>find &lt;folder&gt; -type l</code>, and upload the data they point to or replace them with copies.</td>
+</tr>
+<tr>
+<td>Empty folders are missing in the archive</td>
+<td>Azure Blob storage has no real folders, so AzCopy doesn't upload empty ones.</td>
+</tr>
+<tr>
+<td>Every sync uploads the same file again</td>
+<td>The file name ends with a dot, which Azure drops, so AzCopy never finds the file in the archive. Rename the file before you upload.</td>
+</tr>
+<tr>
+<td>Your home folder fills up during large transfers</td>
+<td>AzCopy keeps logs and job files in <code>~/.azcopy</code>. Remove finished jobs with <code>azcopy jobs clean</code>, or before the transfer run <code>export AZCOPY_LOG_LOCATION=$SCRATCHDIR/azcopy</code> and <code>export AZCOPY_JOB_PLAN_LOCATION=$SCRATCHDIR/azcopy/plans</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>For other problems, open an <a href="https://vbc.atlassian.net/servicedesk/customer/portal/5/group/6">HPC Servicedesk ticket</a> with the job ID and the path of the log file that AzCopy printed.</p>
+<h2 id="more-information">More information<a class="headerlink" href="#more-information" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-v10" rel="noopener" target="_blank">AzCopy documentation</a> (external)</li>
+<li><a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-ref-azcopy-sync" rel="noopener" target="_blank"><code>azcopy sync</code> reference</a> (external)</li>
+</ul>
 
 
   <nav class="md-tags" >
@@ -5116,10 +5282,10 @@
   · <a href="../../agent-access/">Agent access</a>
   · <a href="../../poster/">Poster</a>
   
-    · Version: v1.3.3 (e02d5ab0df70)
+    · Version: v1.3.4 (52afe734cf2a)
   
   
-      · page last updated: 2026-11-26
+      · page last updated: 2026-12-01
   
 
 </div>

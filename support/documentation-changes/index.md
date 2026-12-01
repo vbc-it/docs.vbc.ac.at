@@ -3,7 +3,7 @@ title: What's new in the documentation
 description: Notable changes to this documentation site, newest first.
 canonical_url: https://docs.vbc.ac.at/support/documentation-changes/
 markdown_url: https://docs.vbc.ac.at/support/documentation-changes/index.md
-last_updated: '2026-11-27'
+last_updated: '2026-12-01'
 section: Support
 audience:
 - campus-users
@@ -19,13 +19,17 @@ This page lists notable changes to this documentation: new pages, reworked guide
 
 For changes to the CBE.next cluster itself, such as configuration, software, and maintenance outcomes, see the [CBE.next change notes](<https://docs.vbc.ac.at/research-computing/cbe/change-notes/index.md>).
 
+## 2026-12-01
+
+- **Azure archive reworked:** [Azure archive](<https://docs.vbc.ac.at/data-services/azure-archive/index.md>) now explains when uploaded files move to the archive tier, what deleting and restoring cost, how to get access, and how to request a restore. [Use AzCopy on CBE.next](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>) starts with a quick start that ends with comparing your folder with the archive before you delete it, and covers common tasks. You must now run `azcopy login` before a transfer; without it, AzCopy stops with `Autologin not specified`. [Use Azure Storage Explorer](<https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md>) also covers installing it on your own computer.
+
 ## 2026-11-27
 
 - **Markdown for agents:** request a page's Markdown version at `index.md` under its URL, as [Agent access to this documentation](<https://docs.vbc.ac.at/agent-access/index.md#retrieving-markdown>) describes. The site no longer returns Markdown for an `Accept: text/markdown` header, sends no HTTP `Link` headers, and no longer serves Markdown at older URLs that end in `.md`, such as `/data-services/storage.md`. The `index.md` URLs, `llms.txt`, and `llms-full.txt` are unchanged.
 
 ## 2026-11-26
 
-- **Long AzCopy transfers:** `salloc` sessions end after at most 4 hours, so [Use AzCopy on CBE.next](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md#get-a-compute-node-within-the-tmux-session>) now shows how to run longer transfers in a placeholder batch job with the QOS `medium` or `long`, and how to release the compute node afterwards.
+- **Long AzCopy transfers:** `salloc` sessions end after at most 4 hours, so [Use AzCopy on CBE.next](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md#get-a-compute-node-for-a-long-transfer>) now shows how to run longer transfers in a placeholder batch job with the QOS `medium` or `long`, and how to release the compute node afterwards.
 
 ## 2026-11-25
 

@@ -47,7 +47,7 @@ in robots.txt. See <https://contentsignals.org/> for the specification.
 - [Data services](<https://docs.vbc.ac.at/data-services/index.md>): Manage, store, archive, transfer, and request access to research and campus data services.
 - [Access storage.vbc.ac.at from an Apple computer](<https://docs.vbc.ac.at/data-services/accessing-storage-vbc-ac-at-from-apple-computer/index.md>): Connect to storage.vbc.ac.at from macOS using supported file-sharing settings.
 - [How to transfer data with ACOnet FileSender](<https://docs.vbc.ac.at/data-services/aconet-filesender/index.md>): Transfer large files with ACOnet FileSender when email attachments are not suitable.
-- [Azure archive](<https://docs.vbc.ac.at/data-services/azure-archive/index.md>): Use Azure Archive storage for long-term data retention workflows.
+- [Azure archive](<https://docs.vbc.ac.at/data-services/azure-archive/index.md>): Long-term cold storage for finished research data on Microsoft Azure, with costs, limits, access, and restores.
 - [CERNBox sync and share](<https://docs.vbc.ac.at/data-services/cernbox-sync-and-share/index.md>): Use CERNBox file sync and sharing for high-energy physics data.
 - [Permissions on group folders](<https://docs.vbc.ac.at/data-services/group-folder-permissions/index.md>): Understand the five permission groups of a group folder, how permissions are inherited, why access is granted to groups, and how group admins change permissions.
 - [Group folder structure](<https://docs.vbc.ac.at/data-services/group-folder-structure/index.md>): Learn how group folders on the campus storage are usually organised and where to put which data.
@@ -55,8 +55,8 @@ in robots.txt. See <https://contentsignals.org/> for the specification.
 - [Spread your data across the storage](<https://docs.vbc.ac.at/data-services/storage-parallelization/index.md>): Split large datasets into subfolders so the campus storage spreads the load and stays fast for you, your colleagues, and cluster jobs.
 - [Storage quotas](<https://docs.vbc.ac.at/data-services/storage-quotas/index.md>): View group folder storage quotas and subscribe to quota alert emails through apps.vbc.ac.at.
 - [Storage](<https://docs.vbc.ac.at/data-services/storage/index.md>): Understand campus storage services, group folders, archive options, and access methods.
-- [Use AzCopy on CBE.next](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>): Use AzCopy from CBE.next to transfer data to and from Azure Storage.
-- [Use Azure Storage Explorer](<https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md>): Use Azure Storage Explorer to browse and transfer data in Azure Storage accounts.
+- [Use AzCopy on CBE.next](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>): Upload folders to your group's Azure archive from CBE.next with AzCopy, check what is archived, and resume interrupted transfers.
+- [Use Azure Storage Explorer](<https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md>): Browse your group's Azure archive, upload folders, and download files that are not archived yet with Azure Storage Explorer.
 
 ## Research computing
 

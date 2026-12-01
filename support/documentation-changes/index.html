@@ -4495,6 +4495,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#2026-12-01" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2026-12-01
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#2026-11-27" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -4660,6 +4671,17 @@
       On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#2026-12-01" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2026-12-01
+      </span>
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#2026-11-27" class="md-nav__link">
@@ -4844,13 +4866,17 @@
 <h1 id="whats-new-in-the-documentation">What's new in the documentation<a class="headerlink" href="#whats-new-in-the-documentation" title="Permanent link">&para;</a></h1>
 <p>This page lists notable changes to this documentation: new pages, reworked guides, and corrections that change what you do. The newest entries come first. Small fixes such as typos are not listed.</p>
 <p>For changes to the CBE.next cluster itself, such as configuration, software, and maintenance outcomes, see the <a href="../../research-computing/cbe/change-notes/">CBE.next change notes</a>.</p>
+<h2 id="2026-12-01">2026-12-01<a class="headerlink" href="#2026-12-01" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Azure archive reworked:</strong> <a href="../../data-services/azure-archive/">Azure archive</a> now explains when uploaded files move to the archive tier, what deleting and restoring cost, how to get access, and how to request a restore. <a href="../../data-services/use-azcopy-on-cbe/">Use AzCopy on CBE.next</a> starts with a quick start that ends with comparing your folder with the archive before you delete it, and covers common tasks. You must now run <code>azcopy login</code> before a transfer; without it, AzCopy stops with <code>Autologin not specified</code>. <a href="../../data-services/use-azure-storage-explorer/">Use Azure Storage Explorer</a> also covers installing it on your own computer.</li>
+</ul>
 <h2 id="2026-11-27">2026-11-27<a class="headerlink" href="#2026-11-27" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>Markdown for agents:</strong> request a page's Markdown version at <code>index.md</code> under its URL, as <a href="../../agent-access/#retrieving-markdown">Agent access to this documentation</a> describes. The site no longer returns Markdown for an <code>Accept: text/markdown</code> header, sends no HTTP <code>Link</code> headers, and no longer serves Markdown at older URLs that end in <code>.md</code>, such as <code>/data-services/storage.md</code>. The <code>index.md</code> URLs, <code>llms.txt</code>, and <code>llms-full.txt</code> are unchanged.</li>
 </ul>
 <h2 id="2026-11-26">2026-11-26<a class="headerlink" href="#2026-11-26" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>Long AzCopy transfers:</strong> <code>salloc</code> sessions end after at most 4 hours, so <a href="../../data-services/use-azcopy-on-cbe/#get-a-compute-node-within-the-tmux-session">Use AzCopy on CBE.next</a> now shows how to run longer transfers in a placeholder batch job with the QOS <code>medium</code> or <code>long</code>, and how to release the compute node afterwards.</li>
+<li><strong>Long AzCopy transfers:</strong> <code>salloc</code> sessions end after at most 4 hours, so <a href="../../data-services/use-azcopy-on-cbe/#get-a-compute-node-for-a-long-transfer">Use AzCopy on CBE.next</a> now shows how to run longer transfers in a placeholder batch job with the QOS <code>medium</code> or <code>long</code>, and how to release the compute node afterwards.</li>
 </ul>
 <h2 id="2026-11-25">2026-11-25<a class="headerlink" href="#2026-11-25" title="Permanent link">&para;</a></h2>
 <ul>
@@ -4972,10 +4998,10 @@
   · <a href="../../agent-access/">Agent access</a>
   · <a href="../../poster/">Poster</a>
   
-    · Version: v1.3.3 (e02d5ab0df70)
+    · Version: v1.3.4 (52afe734cf2a)
   
   
-      · page last updated: 2026-11-27
+      · page last updated: 2026-12-01
   
 
 </div>
