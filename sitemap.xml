@@ -85,6 +85,9 @@
         <loc>https://docs.vbc.ac.at/data-services/azure-archive/</loc>
       </url>
       <url>
+        <loc>https://docs.vbc.ac.at/data-services/azure-transfer-links/</loc>
+      </url>
+      <url>
         <loc>https://docs.vbc.ac.at/data-services/cernbox-sync-and-share/</loc>
       </url>
       <url>
@@ -176,6 +179,9 @@
       </url>
       <url>
         <loc>https://docs.vbc.ac.at/research-computing/cbe/change-notes/</loc>
+      </url>
+      <url>
+        <loc>https://docs.vbc.ac.at/research-computing/cbe/claude-science/</loc>
       </url>
       <url>
         <loc>https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/</loc>

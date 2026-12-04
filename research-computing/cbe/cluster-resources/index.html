@@ -1808,6 +1808,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../data-services/azure-transfer-links/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Azure transfer links
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../data-services/cernbox-sync-and-share/" class="md-nav__link">
         
   
@@ -2167,6 +2194,33 @@
     
   
   AI assistants
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../claude-science/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Claude Science
 
     
   </span>
@@ -5209,7 +5263,7 @@
 
 <p>Further CPU nodes form the partition <code>grid</code> for grid experiment jobs; see <a href="#partitions-time-limits-and-qos">Partitions, time limits, and QOS</a>.</p>
 <p>The <code>c</code>, <code>m</code>, and G5 nodes do not use simultaneous multithreading (SMT), so one CPU in Slurm is one physical core. The G4 and G3 GPU nodes use SMT with two hardware threads per core: Slurm counts 64 CPUs on their 32 cores, and <code>--cpus-per-task</code> counts hardware threads.</p>
-<p>Use the partition <code>m</code> only for jobs that need more memory than a <code>c</code> node has. Slurm rejects <code>m</code> batch jobs that do not request memory, or that request less than 200 GB (204,800 MB) per node. Interactive sessions on <code>m</code> need at least 128 GB (131,072 MB). Request the memory per node with <code>--mem</code>, for example <code>--mem=2T</code>.</p>
+<p>Use the partition <code>m</code> only for jobs that need at least 200 GB (204,800 MB) of memory per node. Slurm rejects <code>m</code> batch jobs that do not request memory, or that request less than that. Interactive sessions on <code>m</code> need at least 128 GB (131,072 MB). Request the memory per node with <code>--mem</code>, for example <code>--mem=2T</code>.</p>
 <p>Every job gets a private <code>/tmp</code> (<code>$TMPDIR</code>) on the fast BeeGFS filesystem and a private <code>/dev/shm</code> in its memory. Slurm deletes both when the job ends. See <a href="../storage-and-data/#per-job-temporary-storage">Per-job temporary storage</a>.</p>
 <p>Slurm accepts job arrays with indices 0 to 3000.</p>
 <h2 id="gpus">GPUs<a class="headerlink" href="#gpus" title="Permanent link">&para;</a></h2>
@@ -5683,10 +5737,10 @@
   · <a href="../../../agent-access/">Agent access</a>
   · <a href="../../../poster/">Poster</a>
   
-    · Version: v1.3.5 (a7ff4459f8ae)
+    · Version: v1.3.6 (867e9dc79d7a)
   
   
-      · page last updated: 2026-11-11
+      · page last updated: 2026-12-01
   
 
 </div>

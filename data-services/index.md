@@ -3,7 +3,7 @@ title: Data services
 description: Manage, store, archive, transfer, and request access to research and campus data services.
 canonical_url: https://docs.vbc.ac.at/data-services/
 markdown_url: https://docs.vbc.ac.at/data-services/index.md
-last_updated: '2026-10-14'
+last_updated: '2026-12-03'
 section: Data services
 audience:
 - data-stewards
@@ -37,6 +37,7 @@ Manage, store, archive, and transfer research and campus data.
 ## Share and send
 
 - [Transfer data with ACOnet FileSender](<https://docs.vbc.ac.at/data-services/aconet-filesender/index.md>): Send large files when email is not suitable.
+- [Transfer data with an Azure Storage link](<https://docs.vbc.ac.at/data-services/azure-transfer-links/index.md>): Exchange data with external collaborators through a link from IT and Azure Storage Explorer.
 - [CERNBox sync and share](<https://docs.vbc.ac.at/data-services/cernbox-sync-and-share/index.md>): File sync and sharing for high-energy physics users.
 
 ## Related

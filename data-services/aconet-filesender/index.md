@@ -3,7 +3,7 @@ title: How to transfer data with ACOnet FileSender
 description: Transfer large files with ACOnet FileSender when email attachments are not suitable.
 canonical_url: https://docs.vbc.ac.at/data-services/aconet-filesender/
 markdown_url: https://docs.vbc.ac.at/data-services/aconet-filesender/index.md
-last_updated: '2026-06-22'
+last_updated: '2026-12-03'
 section: Data services
 audience:
 - campus-users
@@ -24,7 +24,7 @@ For short German-language instructions, see the University of Vienna wiki pages 
 
 ### Limitations
 
-Each transfer is limited to 90 files and a total maximum size of 250 GB.
+Each transfer is limited to 90 files and a total maximum size of 250 GB. For larger transfers, [request an Azure Storage link](<https://docs.vbc.ac.at/data-services/azure-transfer-links/index.md>).
 
 If you have many files, compress them into one file before starting the transfer. Finder on macOS and File Explorer on Windows both include built-in support for creating `.zip` files.
 

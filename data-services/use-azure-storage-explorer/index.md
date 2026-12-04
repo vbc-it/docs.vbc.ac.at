@@ -3,7 +3,7 @@ title: Use Azure Storage Explorer
 description: Browse your group's Azure archive, upload folders, and download files that are not archived yet with Azure Storage Explorer.
 canonical_url: https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/
 markdown_url: https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md
-last_updated: '2026-12-01'
+last_updated: '2026-12-03'
 section: Data services
 audience:
 - data-stewards
@@ -19,6 +19,8 @@ status: current
 # Use Azure Storage Explorer
 
 Azure Storage Explorer is Microsoft's desktop application for Azure Storage. Use it to browse your group's [Azure archive](<https://docs.vbc.ac.at/data-services/azure-archive/index.md>), upload smaller folders, and download files that are still online. For terabytes of data, use [AzCopy on CBE.next](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>).
+
+To exchange data with external collaborators through a link from IT, see [Transfer data with an Azure Storage link](<https://docs.vbc.ac.at/data-services/azure-transfer-links/index.md>).
 
 ## Open Storage Explorer
 

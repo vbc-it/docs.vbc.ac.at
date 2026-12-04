@@ -3,7 +3,7 @@ title: AI tools
 description: Overview of the AI services IT provides at the VBC (Abacus AI, Claude, and cortecs.ai) and how to get a seat.
 canonical_url: https://docs.vbc.ac.at/campus-services/ai-tools/
 markdown_url: https://docs.vbc.ac.at/campus-services/ai-tools/index.md
-last_updated: '2026-10-13'
+last_updated: '2026-12-02'
 section: Campus services
 audience:
 - campus-users
@@ -85,7 +85,8 @@ To submit jobs on CBE.next, you need a cluster account:
 
 1. Request an account as described in [Research computing](<https://docs.vbc.ac.at/research-computing/index.md>).
 2. Set up access as described in [Access CBE.next with SSH](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>).
-3. Read the [CBE.next quick start](<https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md>) to see how jobs are submitted.
+3. Add CBE.next as compute in Claude Science as described in [Connect Claude Science to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/claude-science/index.md>).
+4. Read the [CBE.next quick start](<https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md>) to see how jobs are submitted.
 
 ## cortecs.ai for API access and programming
 

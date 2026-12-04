@@ -1806,6 +1806,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../data-services/azure-transfer-links/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Azure transfer links
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../data-services/cernbox-sync-and-share/" class="md-nav__link">
         
   
@@ -2157,6 +2184,33 @@
     
   
   AI assistants
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../research-computing/cbe/claude-science/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Claude Science
 
     
   </span>
@@ -4495,6 +4549,28 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#2026-12-03" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2026-12-03
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2026-12-02" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2026-12-02
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#2026-12-01" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -4671,6 +4747,28 @@
       On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#2026-12-03" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2026-12-03
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2026-12-02" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2026-12-02
+      </span>
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#2026-12-01" class="md-nav__link">
@@ -4866,10 +4964,19 @@
 <h1 id="whats-new-in-the-documentation">What's new in the documentation<a class="headerlink" href="#whats-new-in-the-documentation" title="Permanent link">&para;</a></h1>
 <p>This page lists notable changes to this documentation: new pages, reworked guides, and corrections that change what you do. The newest entries come first. Small fixes such as typos are not listed.</p>
 <p>For changes to the CBE.next cluster itself, such as configuration, software, and maintenance outcomes, see the <a href="../../research-computing/cbe/change-notes/">CBE.next change notes</a>.</p>
+<h2 id="2026-12-03">2026-12-03<a class="headerlink" href="#2026-12-03" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Azure Storage links for external transfers:</strong> <a href="../../data-services/azure-transfer-links/">Transfer data with an Azure Storage link</a> shows how you and your external partners use a link from IT in Azure Storage Explorer to upload and download data, without a VBC account. Send external partners the section <a href="../../data-services/azure-transfer-links/#use-a-link-you-received">Use a link you received</a>.</li>
+</ul>
+<h2 id="2026-12-02">2026-12-02<a class="headerlink" href="#2026-12-02" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Claude Science and CBE.next:</strong> <a href="../../research-computing/cbe/claude-science/">Connect Claude Science to CBE.next</a> shows how to add CBE.next as compute on a managed Mac, and what to check when a session times out. Outside the campus network, connect through the jump host or with VPN.</li>
+</ul>
 <h2 id="2026-12-01">2026-12-01<a class="headerlink" href="#2026-12-01" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>Azure archive address corrected:</strong> your group's archive container is named after your group, <code>&lt;group&gt;archive</code>, so the address is <code>https://&lt;group&gt;vbc.blob.core.windows.net/&lt;group&gt;archive</code>. Earlier today the <a href="../../data-services/azure-archive/">Azure archive</a> guides showed <code>.../archive</code>; use the corrected address in AzCopy commands.</li>
 <li><strong>Azure archive reworked:</strong> <a href="../../data-services/azure-archive/">Azure archive</a> now explains when uploaded files move to the archive tier, what deleting and restoring cost, how to get access, and how to request a restore. <a href="../../data-services/use-azcopy-on-cbe/">Use AzCopy on CBE.next</a> starts with a quick start that ends with comparing your folder with the archive before you delete it, and covers common tasks. You must now run <code>azcopy login</code> before a transfer; without it, AzCopy stops with <code>Autologin not specified</code>. <a href="../../data-services/use-azure-storage-explorer/">Use Azure Storage Explorer</a> also covers installing it on your own computer.</li>
+<li><strong>Partition <code>m</code> on CBE.next:</strong> <a href="../../research-computing/cbe/cluster-resources/#compute-nodes">Cluster resources</a> now says to use <code>m</code> for jobs that need at least 200 GB of memory per node, instead of only for jobs that need more memory than a <code>c</code> node has.</li>
 </ul>
 <h2 id="2026-11-27">2026-11-27<a class="headerlink" href="#2026-11-27" title="Permanent link">&para;</a></h2>
 <ul>
@@ -4999,10 +5106,10 @@
   · <a href="../../agent-access/">Agent access</a>
   · <a href="../../poster/">Poster</a>
   
-    · Version: v1.3.5 (a7ff4459f8ae)
+    · Version: v1.3.6 (867e9dc79d7a)
   
   
-      · page last updated: 2026-12-01
+      · page last updated: 2026-12-03
   
 
 </div>

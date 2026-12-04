@@ -768,7 +768,7 @@ Adobe Creative Cloud licenses are pooled because the number of licenses is limit
 3. If all licenses are issued, the website shows who is currently using a license. You can ask them to return the license to the pool.
 
 Source: <https://docs.vbc.ac.at/campus-services/ai-tools/>
-Last updated: 2026-10-13
+Last updated: 2026-12-02
 
 # AI tools
 
@@ -839,7 +839,8 @@ To submit jobs on CBE.next, you need a cluster account:
 
 1. Request an account as described in [Research computing](<https://docs.vbc.ac.at/research-computing/index.md>).
 2. Set up access as described in [Access CBE.next with SSH](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md>).
-3. Read the [CBE.next quick start](<https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md>) to see how jobs are submitted.
+3. Add CBE.next as compute in Claude Science as described in [Connect Claude Science to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/claude-science/index.md>).
+4. Read the [CBE.next quick start](<https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md>) to see how jobs are submitted.
 
 ## cortecs.ai for API access and programming
 
@@ -1276,7 +1277,7 @@ You record vacation and holidays, sick leave, overtime, time for the hazard allo
 # Data services
 
 Source: <https://docs.vbc.ac.at/data-services/>
-Last updated: 2026-10-14
+Last updated: 2026-12-03
 
 # Data services
 
@@ -1301,6 +1302,7 @@ Manage, store, archive, and transfer research and campus data.
 ## Share and send
 
 - [Transfer data with ACOnet FileSender](<https://docs.vbc.ac.at/data-services/aconet-filesender/index.md>): Send large files when email is not suitable.
+- [Transfer data with an Azure Storage link](<https://docs.vbc.ac.at/data-services/azure-transfer-links/index.md>): Exchange data with external collaborators through a link from IT and Azure Storage Explorer.
 - [CERNBox sync and share](<https://docs.vbc.ac.at/data-services/cernbox-sync-and-share/index.md>): File sync and sharing for high-energy physics users.
 
 ## Related
@@ -1326,7 +1328,7 @@ Then sign out of your macOS account and sign back in.
 For more details, see [Apple support article HT208209](<https://support.apple.com/en-us/HT208209>).
 
 Source: <https://docs.vbc.ac.at/data-services/aconet-filesender/>
-Last updated: 2026-06-22
+Last updated: 2026-12-03
 
 # How to transfer data with ACOnet FileSender
 
@@ -1338,7 +1340,7 @@ For short German-language instructions, see the University of Vienna wiki pages 
 
 ### Limitations
 
-Each transfer is limited to 90 files and a total maximum size of 250 GB.
+Each transfer is limited to 90 files and a total maximum size of 250 GB. For larger transfers, [request an Azure Storage link](<https://docs.vbc.ac.at/data-services/azure-transfer-links/index.md>).
 
 If you have many files, compress them into one file before starting the transfer. Finder on macOS and File Explorer on Windows both include built-in support for creating `.zip` files.
 
@@ -1469,6 +1471,112 @@ At these speeds, 100 TB take roughly 15 to 45 hours, so plan to [sign in again](
 ### Can I use the archive from my own computer?
 
 Yes, with [Azure Storage Explorer](<https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md>) for browsing and smaller uploads. For terabytes of data, use [AzCopy on CBE.next](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>): it reaches campus storage directly and can resume interrupted transfers.
+
+Source: <https://docs.vbc.ac.at/data-services/azure-transfer-links/>
+Last updated: 2026-12-04
+
+# Transfer data with an Azure Storage link
+
+To exchange data with people outside the VBC, ask IT for an Azure Storage link, a *shared access signature (SAS) URL*. You and your partner open it in Azure Storage Explorer to upload and download files. Neither of you needs a VBC or Azure account for this.
+
+**Received a link?** Go to [Use a link you received](<#use-a-link-you-received>).
+
+For up to 250 GB and 90 files, [ACOnet FileSender](<https://docs.vbc.ac.at/data-services/aconet-filesender/index.md>) is simpler.
+
+Upstream documentation (external): [Azure Storage Explorer](<https://learn.microsoft.com/azure/storage/storage-explorer/vs-azure-tools-storage-manage-with-storage-explorer>), [Shared access signatures](<https://learn.microsoft.com/azure/storage/common/storage-sas-overview>)
+
+## Request a link
+
+[Open an IT Servicedesk ticket](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>). Say whether data goes to you, to your partner, or both ways, about how much data, and until when you need the link.
+
+The link is one long line, for example:
+
+```text
+https://clipstervbc.blob.core.windows.net/transfer?sp=racwl&st=2026-12-01T09:00:00Z&se=2026-12-15T17:00:00Z&spr=https&sv=2026-02-06&sr=c&sig=YOUR_SIGNATURE
+```
+
+`sp` lists what the link allows (`r` read, `a` add, `c` create, `w` write, `d` delete, `l` list), and `se` when it expires, in UTC. Storage Explorer shows both before you connect.
+
+> [!WARNING]
+>
+> **Treat the link like a password**
+>
+> Anyone who has the link can use it until it expires. Send it only to the people who take part in the transfer. If it reaches the wrong person, tell IT.
+
+Send your partner the link and the address of [Use a link you received](<#use-a-link-you-received>). On campus, you can run Storage Explorer without installing it from [remoteapps.vbc.ac.at](<https://remoteapps.vbc.ac.at/>) (see [Remote apps](<https://docs.vbc.ac.at/campus-services/remote-apps/index.md>)). When the transfer is complete, tell IT in your ticket.
+
+## Use a link you received
+
+Someone at the Vienna BioCenter (VBC) sent you a link to an Azure Storage container. You need the free Azure Storage Explorer, but no VBC or Azure account. Keep the link to yourself: anyone who has it can use it.
+
+### Install Storage Explorer
+
+Download Azure Storage Explorer for Windows, macOS, or Linux from [Microsoft](<https://azure.microsoft.com/products/storage/storage-explorer>) and install it. You can skip the Azure sign-in it offers.
+
+### Connect with the link
+
+1. On the **Get Started** page, select **Attach to a resource**. You can also select the plug icon in the left bar.
+
+   [![Storage Explorer Get Started page with Attach to a resource highlighted](<https://docs.vbc.ac.at/data-services/assets/azure-transfer-links/get-started.png>)](<https://docs.vbc.ac.at/data-services/assets/azure-transfer-links/get-started.png>)
+
+   Get Started page
+2. Select **Blob container or directory**.
+
+   [![Select Resource page of the Connect to Azure Storage dialog with Blob container or directory highlighted](<https://docs.vbc.ac.at/data-services/assets/azure-transfer-links/select-resource.png>)](<https://docs.vbc.ac.at/data-services/assets/azure-transfer-links/select-resource.png>)
+
+   Select Resource
+3. Select **Shared access signature URL (SAS)**, then **Next**.
+
+   [![Select Connection Method page with Shared access signature URL (SAS) selected](<https://docs.vbc.ac.at/data-services/assets/azure-transfer-links/connection-method.png>)](<https://docs.vbc.ac.at/data-services/assets/azure-transfer-links/connection-method.png>)
+
+   Select Connection Method
+4. Enter a **Display name**, for example your project name. Paste the whole link into **Blob container or directory SAS URL** and select **Next**.
+
+   [![Enter Connection Info page with a display name and an example SAS URL](<https://docs.vbc.ac.at/data-services/assets/azure-transfer-links/connection-info.png>)](<https://docs.vbc.ac.at/data-services/assets/azure-transfer-links/connection-info.png>)
+
+   Enter Connection Info
+5. Check **Permissions**: downloading needs `Read` and `List`, uploading needs `Write`. Select **Connect**.
+
+   [![Summary page with the display name, the blob endpoint, the SAS, and the permissions Read, Add, Create, Write, List](<https://docs.vbc.ac.at/data-services/assets/azure-transfer-links/summary.png>)](<https://docs.vbc.ac.at/data-services/assets/azure-transfer-links/summary.png>)
+
+   Summary
+
+The container opens. To find it again later, go to **Explorer** \> **Emulator &amp; Attached** \> **Storage Accounts** \> **(Attached Containers)** \> **Blob Containers**.
+
+### Download files
+
+1. Select the files and folders. Hold <kbd class="key-control">Ctrl</kbd> (<kbd class="key-command">Cmd</kbd> on macOS) to select several, or use **Select All**.
+2. Select **Download** and choose a folder on your computer.
+
+   [![Attached container with a selected file and Download highlighted in the toolbar](<https://docs.vbc.ac.at/data-services/assets/azure-transfer-links/download.png>)](<https://docs.vbc.ac.at/data-services/assets/azure-transfer-links/download.png>)
+
+   Download a selected file
+3. Wait until the **Activities** pane at the bottom reports `Transfer from '…' to '…' complete`.
+
+If the container looks empty, select **Refresh**. If it stays empty, ask the sender whether the data is uploaded yet.
+
+### Upload files
+
+1. Open the container, or the folder you want to upload into.
+2. Select **Upload** \> **Upload Files…** or **Upload Directory…** and choose what to upload. Keep **Overwrite option** at `Prompt`.
+3. Select **Upload** and wait until the **Activities** pane reports `Transfer of '…' to '…' complete`.
+
+Tell the sender when the upload is complete.
+
+### When you are done
+
+Right-click the container in the Explorer tree and select **Detach**. This removes the link from Storage Explorer.
+
+[![Context menu of an attached container in the Explorer tree with Detach](<https://docs.vbc.ac.at/data-services/assets/azure-transfer-links/detach.png>)](<https://docs.vbc.ac.at/data-services/assets/azure-transfer-links/detach.png>)
+
+Detach the container
+
+### If something goes wrong
+
+- **`AuthorizationPermissionMismatch`:** the link doesn't allow this action, for example an upload. Ask for a link with the rights you need.
+- **`AuthenticationFailed`:** the link has expired or is incomplete. Copy it again in full, or ask for a new one.
+- **A transfer stops:** start it again. For an upload, skip the files that are already there.
+- **An error in a web browser:** expected. Open the link in Storage Explorer instead.
 
 Source: <https://docs.vbc.ac.at/data-services/cernbox-sync-and-share/>
 Last updated: 2026-07-10
@@ -2206,11 +2314,13 @@ For other problems, open an [HPC Servicedesk ticket](<https://vbc.atlassian.net/
 - [`azcopy sync` reference](<https://learn.microsoft.com/en-us/azure/storage/common/storage-ref-azcopy-sync>) (external)
 
 Source: <https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/>
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 # Use Azure Storage Explorer
 
 Azure Storage Explorer is Microsoft's desktop application for Azure Storage. Use it to browse your group's [Azure archive](<https://docs.vbc.ac.at/data-services/azure-archive/index.md>), upload smaller folders, and download files that are still online. For terabytes of data, use [AzCopy on CBE.next](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>).
+
+To exchange data with external collaborators through a link from IT, see [Transfer data with an Azure Storage link](<https://docs.vbc.ac.at/data-services/azure-transfer-links/index.md>).
 
 ## Open Storage Explorer
 
@@ -2661,11 +2771,15 @@ No. End-user licenses that require an email address and password cannot be used 
 Check that the cluster can reach the hostname and port in the `SERVER` line of the license file. If the connection still fails, open an [HPC Servicedesk](<https://vbc.atlassian.net/servicedesk/customer/portal/5/group/6>) and contact the license server administrator.
 
 Source: <https://docs.vbc.ac.at/research-computing/cbe/change-notes/>
-Last updated: 2026-11-25
+Last updated: 2026-12-01
 
 # CBE.next change notes
 
 This page records user-facing changes to CBE.next: system configuration, software stack, maintenance outcomes, and the documentation. The newest entries come first. Maintenance windows are announced ahead of time; this page records what changed afterwards.
+
+## 2026-12-01
+
+- **Hint for the partition `m`.** The submit hook suggests the partition `m` only for jobs on `c` that request more than 14,336 MB per core and at least 200 GB per node (128 GB for interactive sessions), so `m` accepts every job it suggests `m` for. Before, it suggested `m` from 10,000 MB per core, also for jobs that `m` then rejected. Its messages for rejected `m` jobs now link to [Submission rules](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#submission-rules>). See [Messages at submission](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md#messages-at-submission>).
 
 ## 2026-11-25
 
@@ -2735,8 +2849,93 @@ This page records user-facing changes to CBE.next: system configuration, softwar
 
 For current operational changes, use the CBE.next MS Teams channel. For problems and requests, open an [HPC Servicedesk ticket](<https://docs.vbc.ac.at/support/it-servicedesk/index.md>).
 
+Source: <https://docs.vbc.ac.at/research-computing/cbe/claude-science/>
+Last updated: 2026-12-03
+
+# Connect Claude Science to CBE.next
+
+[Claude Science](<https://docs.vbc.ac.at/campus-services/ai-tools/index.md#claude-science>) reaches the cluster over SSH and submits jobs through Slurm. This page shows how to add CBE.next as compute in Claude Science on a managed Mac. For other devices, ask in the CBE.next MS Teams channel.
+
+Upstream documentation (external): [Claude Science remote compute clusters](<https://claude.com/docs/claude-science/remote-compute-clusters>)
+
+## Before you start
+
+- You have a CBE.next [account](<https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md#account>).
+- SSH access is set up as described in [Managed device](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md#managed-device>), and `ssh cbe.next` connects in a terminal.
+- You are on the campus network. From elsewhere, see [Outside the campus network](<#outside-the-campus-network>).
+
+## Add CBE.next as compute
+
+1. Get a certificate:
+
+   ```bash
+   step ssh login vbc-cbe
+   ```
+2. Add a `Host cbe.next` line at the end of your SSH configuration file `~/.ssh/config`. The end of the file then looks like this:
+
+   ```text
+   # ... your existing entries, if any ...
+
+   Host cbe.next
+   ```
+
+   To append the line from a terminal, run:
+
+   ```bash
+   printf '\nHost cbe.next\n' >> ~/.ssh/config
+   ```
+
+   This line is the current workaround for a limit of Claude Science. Claude Science does not read the SSH configuration the way OpenSSH does. The managed entry for `cbe.next` is in `/etc/ssh/ssh_config.d/vbc_campus.conf`, and Claude Science also needs the alias in your own file.
+3. In Claude Science, open **Customize** \> **Compute** and add `cbe.next` as the host. Use the alias with the dot.
+
+Claude Science shows the cluster as connected, and a session can run commands on CBE.next.
+
+## Outside the campus network
+
+Outside the campus network, Claude Science connects to CBE.next through the jump host `sshjump.vbc.ac.at`. Claude Science takes the address, user, port, and any `ProxyJump` for a host from your file `~/.ssh/config`, not from the managed file `/etc/ssh/ssh_config.d/vbc_campus.conf`. Put the jump host into your own entry:
+
+1. Replace the line `Host cbe.next` at the end of `~/.ssh/config` with these lines:
+
+   ```text
+   Host cbe.next
+       HostName cbenext.vbc.ac.at
+       ProxyJump sshjump.vbc.ac.at
+   ```
+2. If your Mac account name is not your VBC username, also add the `User` entry from [Managed device](<https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md#managed-device>).
+
+With these lines, `ssh cbe.next` in a terminal also goes through the jump host, on the campus network too. To go back, replace them with the single line `Host cbe.next`.
+
+Alternatively, connect with [VPN](<https://docs.vbc.ac.at/getting-started/network-access-and-vpn/index.md>) before you start a session, and keep the single line `Host cbe.next`.
+
+## The session times out
+
+Claude Science shows CBE.next as connected under **Customize** \> **Compute**, but a session times out. Do these checks in a terminal:
+
+1. Show your SSH configuration:
+
+   ```bash
+   cat ~/.ssh/config
+   ```
+
+   The file must contain the line `Host cbe.next`, or the entry with `ProxyJump` from [Outside the campus network](<#outside-the-campus-network>). If it does not, add it as described in [Add CBE.next as compute](<#add-cbenext-as-compute>).
+2. Show the settings that SSH uses for the alias:
+
+   ```bash
+   ssh -G cbe.next
+   ```
+
+   The output must contain this line:
+
+   ```console
+   hostname cbenext.vbc.ac.at
+   ```
+3. If you are outside the campus network, check that your entry has the `ProxyJump` line from [Outside the campus network](<#outside-the-campus-network>), or connect with VPN.
+4. If the certificate is older than 16 hours, get a new one with `step ssh login vbc-cbe`.
+
+If the session still times out, see [SSH access fails](<https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md#ssh-access-fails>), or ask in the CBE.next MS Teams channel.
+
 Source: <https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/>
-Last updated: 2026-11-11
+Last updated: 2026-12-01
 
 # CBE.next cluster resources and scheduling
 
@@ -2762,7 +2961,7 @@ Further CPU nodes form the partition `grid` for grid experiment jobs; see [Parti
 
 The `c`, `m`, and G5 nodes do not use simultaneous multithreading (SMT), so one CPU in Slurm is one physical core. The G4 and G3 GPU nodes use SMT with two hardware threads per core: Slurm counts 64 CPUs on their 32 cores, and `--cpus-per-task` counts hardware threads.
 
-Use the partition `m` only for jobs that need more memory than a `c` node has. Slurm rejects `m` batch jobs that do not request memory, or that request less than 200 GB (204,800 MB) per node. Interactive sessions on `m` need at least 128 GB (131,072 MB). Request the memory per node with `--mem`, for example `--mem=2T`.
+Use the partition `m` only for jobs that need at least 200 GB (204,800 MB) of memory per node. Slurm rejects `m` batch jobs that do not request memory, or that request less than that. Interactive sessions on `m` need at least 128 GB (131,072 MB). Request the memory per node with `--mem`, for example `--mem=2T`.
 
 Every job gets a private `/tmp` (`$TMPDIR`) on the fast BeeGFS filesystem and a private `/dev/shm` in its memory. Slurm deletes both when the job ends. See [Per-job temporary storage](<https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md#per-job-temporary-storage>).
 
@@ -4462,7 +4661,7 @@ scancel <job-id>
 - [Troubleshoot CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>) when access, jobs, software, or storage do not behave as expected.
 
 Source: <https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/>
-Last updated: 2026-11-25
+Last updated: 2026-12-01
 
 # Submit and manage Slurm jobs
 
@@ -4552,7 +4751,7 @@ A submit hook checks every job before Slurm accepts it. It prints these messages
 | Message | Meaning |
 | --- | --- |
 | `WARNING: No --time specified.` | The job runs with the maximum time of its QOS, which makes backfill less likely. Add `--time`. |
-| `WARNING: Job requested a high memory/core ratio` | A single-node job on `c` requests more than 10,000 MB per core. Consider the partition `m`, if the job needs more memory than a `c` node has. |
+| `WARNING: Job requested a high memory/core ratio` | A single-node job on `c` requests more than 14,336 MB per core and at least 200 GB per node (128 GB for interactive sessions). Such a job fits the `m` nodes better than the `c` nodes; consider the partition `m`. |
 | `NOTICE: Job script is missing, assuming an interactive job` | The job comes from `salloc` or `srun` without a batch script. Its time limit is set to at most 4 hours, and without `--qos` it runs in the QOS `interactive`. |
 | `NOTICE: --exclusive allocates all memory of each node, the memory request is ignored` | The job uses `--exclusive` and also requests memory. It gets all memory of each node. |
 | `NOTICE: QOS ... replaced by interactive for interactive sessions` | The job requested an interactive reservation with another QOS. It runs with the QOS `interactive`. |
@@ -5075,7 +5274,7 @@ Search spelling and versions with `module spider`, then check whether prerequisi
 For concepts and upstream behavior, see the [EESSI documentation](<https://www.eessi.io/docs/>). CBE.next-specific availability and policy take precedence over upstream examples.
 
 Source: <https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/>
-Last updated: 2026-11-19
+Last updated: 2026-12-02
 
 # Access CBE.next with SSH
 
@@ -5282,6 +5481,7 @@ ssh cbe.next
 - **Graphical applications:** add `-Y`, for example `ssh -Y cbe.next`.
 - **Hardware keys:** to register one, ask in the CBE.next MS Teams channel or open a support ticket. See [Use hardware keys for SSH](<https://docs.vbc.ac.at/research-computing/ssh-hardware-keys/index.md>).
 - **Other clusters:** if you also use `step` for MUSICA/ASC, switch between them as described in [Context switching](<https://docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md#context-switching>).
+- **Claude Science:** to use CBE.next as compute in Claude Science, see [Connect Claude Science to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/claude-science/index.md>).
 - **Problems:** see [SSH access fails](<https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md#ssh-access-fails>).
 
 Next: run your first job with the [CBE.next quick start](<https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md#2-inspect-the-scheduler-and-software>).
@@ -5677,7 +5877,7 @@ The grid experiments ALICE, Belle II, and CMS use the EOS storage of the Vienna 
 EOS has no snapshots and no backup. For grid certificates, VOMS proxies in Slurm jobs, and XRootD examples, see [Grid computing and the Vienna Tier-2](<https://docs.vbc.ac.at/research-computing/cbe/grid/index.md>).
 
 Source: <https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/>
-Last updated: 2026-10-30
+Last updated: 2026-12-02
 
 # Troubleshoot CBE.next and get support
 
@@ -5699,6 +5899,7 @@ Then look up what you see:
 | `step ssh login` does not end with `✔ SSH Agent: yes`, or `ssh-add -l` cannot connect to the agent. | The SSH agent is not running. | See [`ssh-agent` is not running](<https://docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md#ssh-agent-is-not-running>). |
 | The connection hangs after several failed attempts. | The jump host blocks your address for a while. | Stop retrying. See [Connection hangs or times out through a jump host](<https://docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md#connection-hangs-or-times-out-through-a-jump-host>). |
 | SSH asks you to accept a host key. | A configuration mismatch or an untrusted path. | **Do not accept it.** Ask in the CBE.next MS Teams channel. |
+| Claude Science shows CBE.next as connected under **Customize** \> **Compute**, but a session times out. | Claude Science does not read the SSH configuration the way OpenSSH does. | See [The session times out](<https://docs.vbc.ac.at/research-computing/cbe/claude-science/index.md#the-session-times-out>). |
 
 ### Windows with WSL
 
@@ -5919,7 +6120,7 @@ Keep the final submission script, exact software versions, environment or contai
 Start with [CBE.next troubleshooting and support](<https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md>). Include the job ID, commands, relevant log excerpts, and time of the problem. Never include passwords, private keys, or access tokens.
 
 Source: <https://docs.vbc.ac.at/research-computing/external-resources/>
-Last updated: 2026-11-10
+Last updated: 2026-12-02
 
 # External research computing resources
 
@@ -5948,6 +6149,7 @@ Use these upstream resources for tool concepts, command references, and portable
 ## Workflows and development
 
 - [Nextflow documentation](<https://docs.seqera.io/nextflow>): Develop and run portable data-analysis workflows, including execution through batch schedulers.
+- [Claude Science remote compute clusters](<https://claude.com/docs/claude-science/remote-compute-clusters>): Add an SSH host as compute in Claude Science. See also [Connect Claude Science to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/claude-science/index.md>).
 
 ## Grid computing and data transfer
 
@@ -7878,7 +8080,7 @@ Before your last working day:
 For technical questions, contact the IT Servicedesk through the [IT Service Portal](<https://support.vbc.ac.at>). For contract or collaboration questions, contact HR.
 
 Source: <https://docs.vbc.ac.at/support/documentation-changes/>
-Last updated: 2026-12-01
+Last updated: 2026-12-03
 
 # What's new in the documentation
 
@@ -7886,10 +8088,19 @@ This page lists notable changes to this documentation: new pages, reworked guide
 
 For changes to the CBE.next cluster itself, such as configuration, software, and maintenance outcomes, see the [CBE.next change notes](<https://docs.vbc.ac.at/research-computing/cbe/change-notes/index.md>).
 
+## 2026-12-03
+
+- **Azure Storage links for external transfers:** [Transfer data with an Azure Storage link](<https://docs.vbc.ac.at/data-services/azure-transfer-links/index.md>) shows how you and your external partners use a link from IT in Azure Storage Explorer to upload and download data, without a VBC account. Send external partners the section [Use a link you received](<https://docs.vbc.ac.at/data-services/azure-transfer-links/index.md#use-a-link-you-received>).
+
+## 2026-12-02
+
+- **Claude Science and CBE.next:** [Connect Claude Science to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/claude-science/index.md>) shows how to add CBE.next as compute on a managed Mac, and what to check when a session times out. Outside the campus network, connect through the jump host or with VPN.
+
 ## 2026-12-01
 
 - **Azure archive address corrected:** your group's archive container is named after your group, `<group>archive`, so the address is `https://<group>vbc.blob.core.windows.net/<group>archive`. Earlier today the [Azure archive](<https://docs.vbc.ac.at/data-services/azure-archive/index.md>) guides showed `.../archive`; use the corrected address in AzCopy commands.
 - **Azure archive reworked:** [Azure archive](<https://docs.vbc.ac.at/data-services/azure-archive/index.md>) now explains when uploaded files move to the archive tier, what deleting and restoring cost, how to get access, and how to request a restore. [Use AzCopy on CBE.next](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>) starts with a quick start that ends with comparing your folder with the archive before you delete it, and covers common tasks. You must now run `azcopy login` before a transfer; without it, AzCopy stops with `Autologin not specified`. [Use Azure Storage Explorer](<https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md>) also covers installing it on your own computer.
+- **Partition `m` on CBE.next:** [Cluster resources](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#compute-nodes>) now says to use `m` for jobs that need at least 200 GB of memory per node, instead of only for jobs that need more memory than a `c` node has.
 
 ## 2026-11-27
 

@@ -3,7 +3,7 @@ title: Troubleshoot CBE.next and get support
 description: Diagnose common CBE.next access, scheduling, software, and storage problems and prepare a useful support request.
 canonical_url: https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/
 markdown_url: https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md
-last_updated: '2026-10-30'
+last_updated: '2026-12-02'
 section: Research computing
 audience:
 - hpc-users
@@ -35,6 +35,7 @@ Then look up what you see:
 | `step ssh login` does not end with `✔ SSH Agent: yes`, or `ssh-add -l` cannot connect to the agent. | The SSH agent is not running. | See [`ssh-agent` is not running](<https://docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md#ssh-agent-is-not-running>). |
 | The connection hangs after several failed attempts. | The jump host blocks your address for a while. | Stop retrying. See [Connection hangs or times out through a jump host](<https://docs.vbc.ac.at/research-computing/ssh-troubleshooting/index.md#connection-hangs-or-times-out-through-a-jump-host>). |
 | SSH asks you to accept a host key. | A configuration mismatch or an untrusted path. | **Do not accept it.** Ask in the CBE.next MS Teams channel. |
+| Claude Science shows CBE.next as connected under **Customize** \> **Compute**, but a session times out. | Claude Science does not read the SSH configuration the way OpenSSH does. | See [The session times out](<https://docs.vbc.ac.at/research-computing/cbe/claude-science/index.md#the-session-times-out>). |
 
 ### Windows with WSL
 

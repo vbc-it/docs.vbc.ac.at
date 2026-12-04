@@ -19,7 +19,7 @@
         
       
       
-        <link rel="prev" href="../ai-agent-skills/">
+        <link rel="prev" href="../claude-science/">
       
       
         <link rel="next" href="../cluster-resources/">
@@ -1808,6 +1808,33 @@
   
   
     <li class="md-nav__item">
+      <a href="../../../data-services/azure-transfer-links/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Azure transfer links
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../../data-services/cernbox-sync-and-share/" class="md-nav__link">
         
   
@@ -2185,6 +2212,33 @@
                   
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../claude-science/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+  Claude Science
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+                
+              
+                
+                  
+  
+  
     
   
   
@@ -2245,6 +2299,17 @@
       On this page
     </label>
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#2026-12-01" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2026-12-01
+      </span>
+    </span>
+  </a>
+  
+</li>
       
         <li class="md-nav__item">
   <a href="#2026-11-25" class="md-nav__link">
@@ -4712,6 +4777,17 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#2026-12-01" class="md-nav__link">
+    <span class="md-ellipsis">
+      <span class="md-typeset">
+        2026-12-01
+      </span>
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#2026-11-25" class="md-nav__link">
     <span class="md-ellipsis">
       <span class="md-typeset">
@@ -4937,6 +5013,10 @@
 
 <h1 id="cbenext-change-notes">CBE.next change notes<a class="headerlink" href="#cbenext-change-notes" title="Permanent link">&para;</a></h1>
 <p>This page records user-facing changes to CBE.next: system configuration, software stack, maintenance outcomes, and the documentation. The newest entries come first. Maintenance windows are announced ahead of time; this page records what changed afterwards.</p>
+<h2 id="2026-12-01">2026-12-01<a class="headerlink" href="#2026-12-01" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Hint for the partition <code>m</code>.</strong> The submit hook suggests the partition <code>m</code> only for jobs on <code>c</code> that request more than 14,336 MB per core and at least 200 GB per node (128 GB for interactive sessions), so <code>m</code> accepts every job it suggests <code>m</code> for. Before, it suggested <code>m</code> from 10,000 MB per core, also for jobs that <code>m</code> then rejected. Its messages for rejected <code>m</code> jobs now link to <a href="../cluster-resources/#submission-rules">Submission rules</a>. See <a href="../slurm-jobs/#messages-at-submission">Messages at submission</a>.</li>
+</ul>
 <h2 id="2026-11-25">2026-11-25<a class="headerlink" href="#2026-11-25" title="Permanent link">&para;</a></h2>
 <ul>
 <li><strong>Transparent hugepages.</strong> All CBE.next nodes now use transparent hugepages only for memory that a program asks for (<code>madvise</code>), not for all memory (<code>always</code>, the Red Hat default). A job's memory use stays closer to what it touches, so it reaches its <code>--mem</code> limit later, and the kernel no longer compacts memory in the background for jobs that did not ask for hugepages. CryoSPARC no longer warns about transparent hugepages at job start. Programs that gain from hugepages can still request them; see <a href="../slurm-jobs/#use-hugepages">Use hugepages</a>.</li>
@@ -5084,10 +5164,10 @@
   · <a href="../../../agent-access/">Agent access</a>
   · <a href="../../../poster/">Poster</a>
   
-    · Version: v1.3.5 (a7ff4459f8ae)
+    · Version: v1.3.6 (867e9dc79d7a)
   
   
-      · page last updated: 2026-11-25
+      · page last updated: 2026-12-01
   
 
 </div>

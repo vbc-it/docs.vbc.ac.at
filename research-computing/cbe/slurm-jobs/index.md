@@ -3,7 +3,7 @@ title: Submit and manage Slurm jobs
 description: Write, submit, monitor, cancel, and troubleshoot batch, interactive, and array jobs on CBE.next.
 canonical_url: https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/
 markdown_url: https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md
-last_updated: '2026-11-25'
+last_updated: '2026-12-01'
 section: Research computing
 audience:
 - hpc-users
@@ -104,7 +104,7 @@ A submit hook checks every job before Slurm accepts it. It prints these messages
 | Message | Meaning |
 | --- | --- |
 | `WARNING: No --time specified.` | The job runs with the maximum time of its QOS, which makes backfill less likely. Add `--time`. |
-| `WARNING: Job requested a high memory/core ratio` | A single-node job on `c` requests more than 10,000 MB per core. Consider the partition `m`, if the job needs more memory than a `c` node has. |
+| `WARNING: Job requested a high memory/core ratio` | A single-node job on `c` requests more than 14,336 MB per core and at least 200 GB per node (128 GB for interactive sessions). Such a job fits the `m` nodes better than the `c` nodes; consider the partition `m`. |
 | `NOTICE: Job script is missing, assuming an interactive job` | The job comes from `salloc` or `srun` without a batch script. Its time limit is set to at most 4 hours, and without `--qos` it runs in the QOS `interactive`. |
 | `NOTICE: --exclusive allocates all memory of each node, the memory request is ignored` | The job uses `--exclusive` and also requests memory. It gets all memory of each node. |
 | `NOTICE: QOS ... replaced by interactive for interactive sessions` | The job requested an interactive reservation with another QOS. It runs with the QOS `interactive`. |

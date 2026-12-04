@@ -3,7 +3,7 @@ title: What's new in the documentation
 description: Notable changes to this documentation site, newest first.
 canonical_url: https://docs.vbc.ac.at/support/documentation-changes/
 markdown_url: https://docs.vbc.ac.at/support/documentation-changes/index.md
-last_updated: '2026-12-01'
+last_updated: '2026-12-03'
 section: Support
 audience:
 - campus-users
@@ -19,10 +19,19 @@ This page lists notable changes to this documentation: new pages, reworked guide
 
 For changes to the CBE.next cluster itself, such as configuration, software, and maintenance outcomes, see the [CBE.next change notes](<https://docs.vbc.ac.at/research-computing/cbe/change-notes/index.md>).
 
+## 2026-12-03
+
+- **Azure Storage links for external transfers:** [Transfer data with an Azure Storage link](<https://docs.vbc.ac.at/data-services/azure-transfer-links/index.md>) shows how you and your external partners use a link from IT in Azure Storage Explorer to upload and download data, without a VBC account. Send external partners the section [Use a link you received](<https://docs.vbc.ac.at/data-services/azure-transfer-links/index.md#use-a-link-you-received>).
+
+## 2026-12-02
+
+- **Claude Science and CBE.next:** [Connect Claude Science to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/claude-science/index.md>) shows how to add CBE.next as compute on a managed Mac, and what to check when a session times out. Outside the campus network, connect through the jump host or with VPN.
+
 ## 2026-12-01
 
 - **Azure archive address corrected:** your group's archive container is named after your group, `<group>archive`, so the address is `https://<group>vbc.blob.core.windows.net/<group>archive`. Earlier today the [Azure archive](<https://docs.vbc.ac.at/data-services/azure-archive/index.md>) guides showed `.../archive`; use the corrected address in AzCopy commands.
 - **Azure archive reworked:** [Azure archive](<https://docs.vbc.ac.at/data-services/azure-archive/index.md>) now explains when uploaded files move to the archive tier, what deleting and restoring cost, how to get access, and how to request a restore. [Use AzCopy on CBE.next](<https://docs.vbc.ac.at/data-services/use-azcopy-on-cbe/index.md>) starts with a quick start that ends with comparing your folder with the archive before you delete it, and covers common tasks. You must now run `azcopy login` before a transfer; without it, AzCopy stops with `Autologin not specified`. [Use Azure Storage Explorer](<https://docs.vbc.ac.at/data-services/use-azure-storage-explorer/index.md>) also covers installing it on your own computer.
+- **Partition `m` on CBE.next:** [Cluster resources](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#compute-nodes>) now says to use `m` for jobs that need at least 200 GB of memory per node, instead of only for jobs that need more memory than a `c` node has.
 
 ## 2026-11-27
 

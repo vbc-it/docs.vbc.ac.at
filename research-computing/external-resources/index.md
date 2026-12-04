@@ -3,7 +3,7 @@ title: External research computing resources
 description: Find authoritative upstream documentation for common research computing tools and workflows.
 canonical_url: https://docs.vbc.ac.at/research-computing/external-resources/
 markdown_url: https://docs.vbc.ac.at/research-computing/external-resources/index.md
-last_updated: '2026-11-10'
+last_updated: '2026-12-02'
 section: Research computing
 audience:
 - hpc-users
@@ -43,6 +43,7 @@ Use these upstream resources for tool concepts, command references, and portable
 ## Workflows and development
 
 - [Nextflow documentation](<https://docs.seqera.io/nextflow>): Develop and run portable data-analysis workflows, including execution through batch schedulers.
+- [Claude Science remote compute clusters](<https://claude.com/docs/claude-science/remote-compute-clusters>): Add an SSH host as compute in Claude Science. See also [Connect Claude Science to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/claude-science/index.md>).
 
 ## Grid computing and data transfer
 

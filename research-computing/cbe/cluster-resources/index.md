@@ -3,7 +3,7 @@ title: CBE.next cluster resources and scheduling
 description: Reference for CBE.next compute nodes, GPUs, network, scratch storage, partitions, QOS, job priority, backfill, the interactive QOS and reservations, and maintenance.
 canonical_url: https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/
 markdown_url: https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md
-last_updated: '2026-11-11'
+last_updated: '2026-12-01'
 section: Research computing
 audience:
 - hpc-users
@@ -39,7 +39,7 @@ Further CPU nodes form the partition `grid` for grid experiment jobs; see [Parti
 
 The `c`, `m`, and G5 nodes do not use simultaneous multithreading (SMT), so one CPU in Slurm is one physical core. The G4 and G3 GPU nodes use SMT with two hardware threads per core: Slurm counts 64 CPUs on their 32 cores, and `--cpus-per-task` counts hardware threads.
 
-Use the partition `m` only for jobs that need more memory than a `c` node has. Slurm rejects `m` batch jobs that do not request memory, or that request less than 200 GB (204,800 MB) per node. Interactive sessions on `m` need at least 128 GB (131,072 MB). Request the memory per node with `--mem`, for example `--mem=2T`.
+Use the partition `m` only for jobs that need at least 200 GB (204,800 MB) of memory per node. Slurm rejects `m` batch jobs that do not request memory, or that request less than that. Interactive sessions on `m` need at least 128 GB (131,072 MB). Request the memory per node with `--mem`, for example `--mem=2T`.
 
 Every job gets a private `/tmp` (`$TMPDIR`) on the fast BeeGFS filesystem and a private `/dev/shm` in its memory. Slurm deletes both when the job ends. See [Per-job temporary storage](<https://docs.vbc.ac.at/research-computing/cbe/storage-and-data/index.md#per-job-temporary-storage>).
 

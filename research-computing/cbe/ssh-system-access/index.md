@@ -3,7 +3,7 @@ title: Access CBE.next with SSH
 description: Set up SSH on a managed or personal device and connect to CBE.next, on the campus network and from anywhere else.
 canonical_url: https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/
 markdown_url: https://docs.vbc.ac.at/research-computing/cbe/ssh-system-access/index.md
-last_updated: '2026-11-19'
+last_updated: '2026-12-02'
 section: Research computing
 audience:
 - hpc-users
@@ -222,6 +222,7 @@ ssh cbe.next
 - **Graphical applications:** add `-Y`, for example `ssh -Y cbe.next`.
 - **Hardware keys:** to register one, ask in the CBE.next MS Teams channel or open a support ticket. See [Use hardware keys for SSH](<https://docs.vbc.ac.at/research-computing/ssh-hardware-keys/index.md>).
 - **Other clusters:** if you also use `step` for MUSICA/ASC, switch between them as described in [Context switching](<https://docs.vbc.ac.at/research-computing/ssh-certificates-and-jump-hosts/index.md#context-switching>).
+- **Claude Science:** to use CBE.next as compute in Claude Science, see [Connect Claude Science to CBE.next](<https://docs.vbc.ac.at/research-computing/cbe/claude-science/index.md>).
 - **Problems:** see [SSH access fails](<https://docs.vbc.ac.at/research-computing/cbe/troubleshooting-and-support/index.md#ssh-access-fails>).
 
 Next: run your first job with the [CBE.next quick start](<https://docs.vbc.ac.at/research-computing/cbe/quick-start/index.md#2-inspect-the-scheduler-and-software>).

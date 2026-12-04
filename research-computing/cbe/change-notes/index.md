@@ -3,7 +3,7 @@ title: CBE.next change notes
 description: Track user-facing changes to CBE.next, including system configuration, maintenance outcomes, and documentation.
 canonical_url: https://docs.vbc.ac.at/research-computing/cbe/change-notes/
 markdown_url: https://docs.vbc.ac.at/research-computing/cbe/change-notes/index.md
-last_updated: '2026-11-25'
+last_updated: '2026-12-01'
 section: Research computing
 audience:
 - hpc-users
@@ -18,6 +18,10 @@ status: current
 # CBE.next change notes
 
 This page records user-facing changes to CBE.next: system configuration, software stack, maintenance outcomes, and the documentation. The newest entries come first. Maintenance windows are announced ahead of time; this page records what changed afterwards.
+
+## 2026-12-01
+
+- **Hint for the partition `m`.** The submit hook suggests the partition `m` only for jobs on `c` that request more than 14,336 MB per core and at least 200 GB per node (128 GB for interactive sessions), so `m` accepts every job it suggests `m` for. Before, it suggested `m` from 10,000 MB per core, also for jobs that `m` then rejected. Its messages for rejected `m` jobs now link to [Submission rules](<https://docs.vbc.ac.at/research-computing/cbe/cluster-resources/index.md#submission-rules>). See [Messages at submission](<https://docs.vbc.ac.at/research-computing/cbe/slurm-jobs/index.md#messages-at-submission>).
 
 ## 2026-11-25
 
